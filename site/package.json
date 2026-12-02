@@ -7,7 +7,7 @@
     "data": "node ../scripts/build_data.mjs",
     "data:sample": "node ../scripts/build_data.mjs --sample",
     "dev": "vite",
-    "build": "node ../scripts/build_data.mjs && node ../scripts/summary.mjs && vite build",
+    "build": "node ../scripts/build_data.mjs --strict && node ../scripts/summary.mjs && vite build",
     "build:sample": "node ../scripts/build_data.mjs --sample && vite build",
     "preview": "vite preview --host 127.0.0.1 --port 4173"
   },

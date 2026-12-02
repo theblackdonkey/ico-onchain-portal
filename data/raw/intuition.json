@@ -69,7 +69,7 @@
  ],
  "vesting_summary": "Initial supply 1B TRUST. Investors: 1-year cliff + 2-year linear. Core contributors: 1-year cliff + 3-year linear. Labs and Foundation treasury on multi-year locks. Sale: CoinList Option 1 ($0.075) 50% at TGE + 12 months linear, Option 2 ($0.085) fully unlocked; Legion round 5M of 13.33M TRUST at TGE, rest over 24 months.",
  "governance_type": "hybrid",
- "governance_notes": "Governança otimista: o multisig de administração (4 de 8) propõe mudanças em contratos, que executam a menos que detentores de veTRUST as vetem (veto exige 50% do poder de voto de veTRUST, janela mínima de 7 dias). O executor é uma DAO Aragon OSx. A Fundação mantém a autoridade sobre parâmetros, tesouraria e administração do token.",
+ "governance_notes": "Optimistic governance: the admin multisig (4 of 8) proposes contract changes, which execute unless veTRUST holders veto them (a veto requires 50% of veTRUST voting power, with a minimum window of 7 days). The executor is an Aragon OSx DAO. The Foundation retains authority over parameters, treasury and token administration.",
  "dao_url": "https://www.docs.intuition.systems/docs/intuition-smart-contracts/governance",
  "treasury_controlled_by_dao": null,
  "coingecko_id": "intuition",

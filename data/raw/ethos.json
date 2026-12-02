@@ -79,7 +79,7 @@
  ],
  "vesting_summary": "Fixed 10M $WHUF supply, no emissions beyond the pre-allocated contributor-rewards pool. Team tokens: 4-year schedule with 1-year cliff. Early supporters: 24 months with 6-month cliff. Sale tokens locked 30 days from TGE (until 2026-10-08), usable only for vouching meanwhile. Treasury 8% on 12-month cliff + 24 months linear.",
  "governance_type": "foundation",
- "governance_notes": "Sem DAO. A Ethos Foundation (Ilhas Cayman) detém a propriedade intelectual; upgrades e parâmetros críticos exigem multisig 3 de 5 e detentores de $WHUF não têm direitos de voto. Segundo o white paper, a propriedade do contrato é renunciada após 08/10/2026.",
+ "governance_notes": "No DAO. The Ethos Foundation (Cayman Islands) holds the intellectual property; upgrades and critical parameters require a 3-of-5 multisig, and $WHUF holders have no voting rights. According to the white paper, contract ownership is renounced after October 8, 2026.",
  "dao_url": null,
  "treasury_controlled_by_dao": false,
  "coingecko_id": "whuffie",

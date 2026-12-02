@@ -7,7 +7,7 @@ const state = { q: '', lp: '', ch: '', gv: '', ct: '', yr: '', st: '', view: loc
 const val = (r, k) => (k === '_year' ? r._derived.year : k === '_chain' ? r._derived.chain_main : k === '_lp' ? r._derived.launchpad_main || '__none' : r[k]);
 const SORTS = {
   name: (r) => r.name.toLowerCase(), launchpad: (r) => (r._derived.launchpad_main || '~').toLowerCase(), chain: (r) => (r._derived.chain_main || '~').toLowerCase(),
-  date: (r) => r.sale_start || r.tge_date || '', raised: (r) => r.raise_amount_usd, price: (r) => r.sale_price_usd, roi: (r) => r._derived.roi_x,
+  date: (r) => r.sale_start || r.tge_date || null, raised: (r) => r.raise_amount_usd, price: (r) => r.sale_price_usd, roi: (r) => r._derived.roi_x,
   gov: (r) => r.governance_type || '~', status: (r) => (r.current_status || '~').toLowerCase(),
 };
 
@@ -36,6 +36,9 @@ function sorted(list) {
 }
 
 const roiCls = (x) => (x == null ? '' : x >= 1 ? 'pos' : 'neg');
+const STALE_MS = 45 * 86400000;
+const isStale = (r) => !!(r._derived.has_prices && r._derived.price_as_of && Date.parse(app.data.generated_at) - Date.parse(r._derived.price_as_of) > STALE_MS);
+const roiCell = (r, F) => { const v = F.x(r._derived.roi_x); return r._derived.roi_x != null && isStale(r) ? `<span title="${esc(t().stale_tip(F.date(r._derived.price_as_of)))}">${v}*</span>` : v; };
 const govBadge = (r) => (r.governance_type ? `<span class="badge g-${esc(r.governance_type)}">${esc(t().gov[r.governance_type])}</span>` : '—');
 const stLabel = (v) => (v ? t().st_vals[v] || v : '—');
 const lpName = (r) => esc(r._derived.launchpad_main || t().no_launchpad);
@@ -47,16 +50,16 @@ function table(list) {
     <td><a class="pname" href="#/p/${esc(r.slug)}"><strong>${esc(r.name)}</strong><span class="sym">${esc(r.token_symbol)}</span></a></td>
     <td>${lpName(r)}</td><td>${esc(r._derived.chain_main || '—')}</td><td>${F.date(r.sale_start || r.tge_date)}</td>
     <td class="r">${F.money(r.raise_amount_usd)}</td><td class="r">${F.price(r.sale_price_usd)}</td>
-    <td class="r ${roiCls(r._derived.roi_x)}">${F.x(r._derived.roi_x)}</td><td>${govBadge(r)}</td><td>${esc(stLabel(r.current_status))}</td></tr>`).join('')}</tbody></table></div>`;
+    <td class="r ${roiCls(r._derived.roi_x)}">${roiCell(r, F)}</td><td>${govBadge(r)}</td><td>${esc(stLabel(r.current_status))}</td></tr>`).join('')}</tbody></table></div>`;
 }
 function cards(list) {
   const F = f();
   return `<div class="cards">${list.map((r) => `<a class="card proj" href="#/p/${esc(r.slug)}">
     <div class="ph"><strong>${esc(r.name)}</strong><span class="sym">${esc(r.token_symbol)}</span></div>
-    <p class="sm">${esc((app.lang === 'pt' ? r.summary_pt || r.summary_en : r.summary_en || r.summary_pt) || '')}</p>
+    <p class="sm">${esc(r.summary_en || '')}</p>
     <div class="tags">${r.category ? `<span class="badge">${esc(r.category)}</span>` : ''}${r._derived.chain_main ? `<span class="badge">${esc(r._derived.chain_main)}</span>` : ''}${govBadge(r)}</div>
     <dl class="mini"><div><dt>${esc(t().col_launchpad)}</dt><dd>${lpName(r)}</dd></div><div><dt>${esc(t().col_date)}</dt><dd>${F.date(r.sale_start || r.tge_date)}</dd></div>
-    <div><dt>${esc(t().col_raised)}</dt><dd>${F.money(r.raise_amount_usd)}</dd></div><div><dt>${esc(t().col_roi)}</dt><dd class="${roiCls(r._derived.roi_x)}">${F.x(r._derived.roi_x)}</dd></div></dl></a>`).join('')}</div>`;
+    <div><dt>${esc(t().col_raised)}</dt><dd>${F.money(r.raise_amount_usd)}</dd></div><div><dt>${esc(t().col_roi)}</dt><dd class="${roiCls(r._derived.roi_x)}">${roiCell(r, F)}</dd></div></dl></a>`).join('')}</div>`;
 }
 
 function charts(list) {
@@ -66,9 +69,9 @@ function charts(list) {
   const yr = [...sumBy((r) => r._derived.year)].sort((a, b) => a[0] - b[0]);
   const lp = [...sumBy((r) => r._derived.launchpad_main || tt.no_launchpad_short)].sort((a, b) => b[1] - a[1]).slice(0, 10);
   const gv = new Map(); list.forEach((r) => { const k = r.governance_type ? tt.gov[r.governance_type] : tt.gov_unknown; gv.set(k, (gv.get(k) || 0) + 1); });
-  const tipMoney = { callbacks: { label: (c) => ' ' + F.moneyFull(c.parsed.y ?? c.parsed.x) } };
+  const tipMoney = (horizontal) => ({ callbacks: { label: (c) => ' ' + F.moneyFull(horizontal ? c.parsed.x : c.parsed.y) } });
   const bar = (id, rows, horizontal) => mk(document.getElementById(id), { type: 'bar', data: { labels: rows.map((x) => x[0]), datasets: [{ data: rows.map((x) => x[1]), backgroundColor: '#1f4e79', borderRadius: 3 }] },
-    options: { indexAxis: horizontal ? 'y' : 'x', maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: tipMoney }, scales: { [horizontal ? 'x' : 'y']: { ticks: { callback: (v) => F.money(v) } }, [horizontal ? 'y' : 'x']: { grid: { display: false } } } } });
+    options: { indexAxis: horizontal ? 'y' : 'x', maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: tipMoney(horizontal) }, scales: { [horizontal ? 'x' : 'y']: { ticks: { callback: (v) => F.money(v) } }, [horizontal ? 'y' : 'x']: { grid: { display: false } } } } });
   bar('c-year', yr, false); bar('c-lp', lp, true);
   mk(document.getElementById('c-gov'), { type: 'doughnut', data: { labels: [...gv.keys()], datasets: [{ data: [...gv.values()], backgroundColor: PALETTE, borderWidth: 2, borderColor: '#fff' }] }, options: { maintainAspectRatio: false, cutout: '58%', plugins: { legend: { position: 'right', labels: { boxWidth: 12 } } } } });
 }
@@ -85,15 +88,16 @@ export function renderHome(root) {
   };
   const lpCount = new Set(recs.map((r) => r._derived.launchpad_main).filter(Boolean)).size;
   const rois = median(recs.map((r) => r._derived.roi_x));
+  const nRaised = recs.filter((r) => r.raise_amount_usd != null).length, nRoi = recs.filter((r) => r._derived.roi_x != null).length;
   root.innerHTML = `
   <section class="hero"><h1>${esc(tt.hero_title)}</h1><p>${esc(tt.hero_sub)}</p>
     <div class="stats">
       <div class="stat"><b>${F.int(recs.length)}</b><span>${esc(tt.st_projects)}</span></div>
-      <div class="stat"><b>${F.moneyBig(app.data.total_raised_usd)}</b><span>${esc(tt.st_raised)}</span></div>
+      <div class="stat" title="${esc(tt.st_raised_tip(nRaised, recs.length))}"><b>${F.moneyBig(app.data.total_raised_usd)}</b><span>${esc(tt.st_raised)}</span></div>
       <div class="stat"><b>${lpCount}</b><span>${esc(tt.st_launchpads)}</span></div>
-      <div class="stat"><b>${F.x(rois)}</b><span>${esc(tt.st_roi)}</span></div>
+      <div class="stat" title="${esc(tt.st_roi_tip(nRoi, recs.length))}"><b>${F.x(rois)}</b><span>${esc(tt.st_roi)}</span></div>
     </div></section>
-  <section class="filters" aria-label="filtros">
+  <section class="filters" aria-label="Filters">
     <input id="q" type="search" placeholder="${esc(tt.search)}" value="${esc(state.q)}" aria-label="${esc(tt.search)}" />
     <div class="selects">${FILTERS.map(([k, l, fld]) => `<label><span>${esc(tt[l])}</span><select data-f="${k}">${opts(k, fld)}</select></label>`).join('')}</div>
     <div class="row"><span id="count" class="muted"></span><span class="grow"></span>
@@ -109,7 +113,7 @@ export function renderHome(root) {
 
   const update = (redrawCharts = true) => {
     const list = sorted(filtered());
-    root.querySelector('#count').textContent = tt.results(list.length, recs.length);
+    root.querySelector('#count').textContent = tt.results(list.length, recs.length) + (list.some((r) => r._derived.roi_x != null && isStale(r)) ? ' · ' + tt.stale_note : '');
     root.querySelector('#list').innerHTML = list.length ? (state.view === 'table' ? table(list) : cards(list)) : `<p class="muted pad">${esc(tt.no_results)}</p>`;
     if (redrawCharts) charts(list);
     writeHash();

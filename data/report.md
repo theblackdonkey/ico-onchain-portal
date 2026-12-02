@@ -1,14 +1,14 @@
-# Relatório de qualidade dos dados
+# Data quality report
 
-Gerado em 2026-12-02T14:09:44.059Z
+Generated at 2026-12-02T15:16:36.601Z
 
-- Arquivos lidos: 84
-- Registros válidos: 84
-- Erros de validação: 0
-- Avisos: 0
-- Com série de preços: 76
+- Files read: 84
+- Valid records: 84
+- Validation errors: 0
+- Warnings: 0
+- With a price series: 76
 
-## Campos ausentes (por campo)
+## Missing fields (by field)
 - **sale_start**: 21/84 — chaingpt, earnm, galaxy-fight-club, gam3s-gg, iguverse, infinex, ink-finance, intuition, kingdomx, lombard, momentum, okletsplay…
 - **treasury_controlled_by_dao**: 17/84 — almanak, aztec, espresso, falcon-finance, flying-tulip, fogo, infinex, intuition, lombard, momentum, openmind, sahara-ai…
 - **tge_date**: 12/84 — assangedao, autonolas, camelot, kima-network, lightlink, minterest, moondao, shutter, sport-fun, squid, theoriq, usd-ai
@@ -23,7 +23,7 @@ Gerado em 2026-12-02T14:09:44.059Z
 - **founders**: 2/84 — futardio-cult, superclaw
 - **sale_type**: 1/84 — overlay-protocol
 
-## Completude por projeto
+## Completeness by project
 - earnm: 85% (low)
 - ink-finance: 85% (low)
 - patex: 85% (low)

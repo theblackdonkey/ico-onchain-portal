@@ -74,7 +74,7 @@
  ],
  "vesting_summary": "Fixed supply of 1B QUID, no further minting. Public sale 100% unlocked at TGE; investors, team and strategic partners have a 12-month cliff (25% unlock) with no TGE unlock, followed by linear vesting enforced on-chain.",
  "governance_type": "multisig",
- "governance_notes": "No lançamento, a governança é limitada a sinalização comunitária não vinculante; upgrades do protocolo são geridos por um Security Council (multisig 3 de 5) e a tesouraria da Fundação por outro multisig 3 de 5. Votação on-chain vinculante, ponderada por $QUID em stake, está prevista a partir do 4º trimestre de 2026 (não verificada).",
+ "governance_notes": "At launch, governance is limited to non-binding community signaling; protocol upgrades are managed by a Security Council (3-of-5 multisig) and the Foundation treasury by another 3-of-5 multisig. Binding on-chain voting, weighted by staked $QUID, is planned from Q4 2026 (not verified).",
  "dao_url": null,
  "treasury_controlled_by_dao": false,
  "coingecko_id": "squid-3",

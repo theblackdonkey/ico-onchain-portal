@@ -1,25 +1,27 @@
+// Screenshots and smoke checks of the built portal (English UI).
+//   node tools/shoot.mjs [baseUrl] [outDir]    default: http://127.0.0.1:4173/ico-onchain-portal/  ->  screens/
 import { chromium } from 'playwright';
-const base = process.argv[2] || 'http://127.0.0.1:4173/';
-const out = '/workspace/ico-portal/screens/';
+import fs from 'node:fs';
+const base = (process.argv[2] || 'http://127.0.0.1:4173/ico-onchain-portal/').replace(/\/?$/, '/');
+const out = (process.argv[3] || '/workspace/ico-portal/screens/').replace(/\/?$/, '/');
+const prefix = process.env.SHOT_PREFIX || '';
+fs.mkdirSync(out, { recursive: true });
 const b = await chromium.launch();
 const errs = [];
-const mk = async (w, h) => { const p = await (await b.newContext({ viewport: { width: w, height: h }, locale: 'pt-BR' })).newPage(); p.on('pageerror', (e) => errs.push(e.message)); p.on('console', (m) => m.type() === 'error' && errs.push(m.text())); return p; };
+const mk = async (w, h) => { const p = await (await b.newContext({ viewport: { width: w, height: h }, locale: 'en-US' })).newPage(); p.on('pageerror', (e) => errs.push(e.message)); p.on('console', (m) => m.type() === 'error' && errs.push(m.text())); return p; };
 let p = await mk(1360, 900);
-await p.goto(base); await p.waitForSelector('.tbl tbody tr'); await p.waitForTimeout(800);
-await p.screenshot({ path: out + 'home-desktop.png', fullPage: true });
+await p.goto(base); await p.waitForSelector('.tbl tbody tr'); await p.waitForTimeout(1000);
+await p.screenshot({ path: out + prefix + 'home.png', fullPage: true });
+console.log('h1:', await p.textContent('h1'), '| lang attr:', await p.getAttribute('html', 'lang'), '| title:', await p.title());
+console.log('lang toggle present:', await p.locator('#lang').count());
 await p.click('.seg button[data-v=cards]'); await p.waitForTimeout(300);
-await p.screenshot({ path: out + 'home-cards.png' });
-await p.goto(base + '#/p/fake-alpha'); await p.waitForSelector('#c-price'); await p.waitForTimeout(1200);
-await p.screenshot({ path: out + 'project-desktop.png', fullPage: true });
-await p.goto(base + '#/launchpads'); await p.waitForTimeout(400); await p.screenshot({ path: out + 'launchpads.png', fullPage: true });
-await p.goto(base + '#/sobre'); await p.waitForTimeout(400); await p.screenshot({ path: out + 'sobre.png', fullPage: true });
-await p.goto(base + '#/p/fake-gamma'); await p.waitForTimeout(500); await p.screenshot({ path: out + 'project-empty-state.png', fullPage: true });
-// search + filter test, EN toggle
+await p.screenshot({ path: out + prefix + 'home-cards.png' });
+const slug = process.env.SHOT_SLUG || 'megaeth';
+await p.goto(base + '#/p/' + slug); await p.waitForSelector('#c-price'); await p.waitForTimeout(1500);
+await p.screenshot({ path: out + prefix + 'project.png', fullPage: true });
+await p.goto(base + '#/launchpads'); await p.waitForTimeout(400); await p.screenshot({ path: out + prefix + 'launchpads.png', fullPage: true });
+await p.goto(base + '#/about'); await p.waitForTimeout(400); await p.screenshot({ path: out + prefix + 'about.png', fullPage: true });
 await p.goto(base + '#/'); await p.waitForSelector('#q'); await p.click('.seg button[data-v=table]'); await p.fill('#q', 'futarchy'); await p.waitForTimeout(400);
-console.log('rows after search:', await p.locator('.tbl tbody tr').count());
-await p.click('#lang'); await p.waitForTimeout(300); console.log('EN h1:', await p.textContent('h1'));
-let m = await mk(390, 800);
-await m.goto(base); await m.waitForSelector('.tbl'); await m.waitForTimeout(800); await m.screenshot({ path: out + 'home-mobile.png', fullPage: false });
-await m.goto(base + '#/p/fake-beta'); await m.waitForSelector('#c-price'); await m.waitForTimeout(1000); await m.screenshot({ path: out + 'project-mobile.png', fullPage: true });
-console.log('errors:', errs);
+console.log('rows after search "futarchy":', await p.locator('.tbl tbody tr').count());
+console.log('console/page errors:', errs);
 await b.close();

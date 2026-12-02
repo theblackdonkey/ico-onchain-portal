@@ -84,7 +84,7 @@
  ],
  "vesting_summary": "Genesis supply 10B FOGO (inflationary, 2% per year via validator rewards). 63.74% locked at launch, unlocking over 4 years. Core contributors, advisors and Echo-sale tokens: 12-month cliff then linear over four years from 26 Sep 2025. Institutional investors unlock from 26 Sep 2026. 2% of genesis supply burned.",
  "governance_type": "foundation",
- "governance_notes": "A Fogo Foundation, independente da equipe, oferece um \"framework inicial de governança\" rápido e coordenado, evitando descentralização prematura. Um relatório de terceiros (Kairos Research) recomenda Fogo Improvement Proposals com voto ponderado por stake; a adoção não foi confirmada em fonte primária.",
+ "governance_notes": "The Fogo Foundation, independent of the team, offers a fast, coordinated \"initial governance framework\" that avoids premature decentralization. A third-party report (Kairos Research) recommends Fogo Improvement Proposals with stake-weighted voting; adoption was not confirmed in a primary source.",
  "dao_url": null,
  "treasury_controlled_by_dao": null,
  "coingecko_id": "fogo",

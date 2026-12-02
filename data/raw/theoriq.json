@@ -70,7 +70,7 @@
  ],
  "vesting_summary": "Fixed supply of 1B THQ. Insider vesting (investors, team and advisors): 33.33% at a 1-year cliff, then monthly 1/24 for 2 years. Public-sale tokens: 25% at TGE, 37.5% after 12 months, 37.5% linear over months 13-24 (Kaito sale terms).",
  "governance_type": "foundation",
- "governance_notes": "O THQ e a tesouraria são geridos pela Theoriq Foundation, e as recompras são reportadas com rastro on-chain. Votação de detentores (supermaioria de αTHQ) é citada apenas para mudanças futuras, como a Fase 2 de lock e slashing. Nenhum multisig ou DAO em operação foi divulgado. Confiança baixa.",
+ "governance_notes": "THQ and the treasury are managed by the Theoriq Foundation, and buybacks are reported with an on-chain trail. Holder voting (supermajority of αTHQ) is mentioned only for future changes, such as Phase 2 of locking and slashing. No operating multisig or DAO has been disclosed. Low confidence.",
  "dao_url": null,
  "treasury_controlled_by_dao": null,
  "coingecko_id": "theoriq",

@@ -83,7 +83,7 @@
  ],
  "vesting_summary": "Team 12-month cliff + 54-month linear; VC investors and advisors 12-month cliff + 48-month linear; Community and Innovation & Development 45% at TGE then 36-month linear. Legion Round 2 (Aug 2025) sale tokens 100% unlocked at TGE; Round 1 (Dec 2024) 30% at TGE then 24 months linear with 6-month cliff.",
  "governance_type": null,
- "governance_notes": "Governança por veALMANAK (lock de ALMANAK) prevista no white paper MiCA: votação on-chain sobre emissões, taxas e tesouraria, com \"governança descentralizada\" no roadmap de março/2026. A plataforma foi descontinuada (sunset) e nenhuma votação ativa foi encontrada em fontes primárias. Tipo mantido como não determinado.",
+ "governance_notes": "veALMANAK governance (ALMANAK locked for voting power) is provided for in the MiCA white paper: on-chain voting on emissions, fees and treasury, with \"decentralized governance\" on the March 2026 roadmap. The platform was discontinued (sunset) and no active vote was found in primary sources. Type kept as undetermined.",
  "dao_url": null,
  "treasury_controlled_by_dao": null,
  "coingecko_id": "almanak",

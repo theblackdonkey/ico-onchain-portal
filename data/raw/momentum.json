@@ -64,7 +64,7 @@
  ],
  "vesting_summary": "Total supply 1B MMT; 20.41% unlocked at TGE (11.41% from public sale and community allocations). No team or investor supply unlocked at TGE: investors vest over 48 months after a 12-month cliff, team fully locked for 48 months.",
  "governance_type": "token_voting",
- "governance_notes": "Modelo declarado na documentação e nos Termos: detentores de MMT travam para veMMT e votam propostas, parâmetros e emissões (ve(3,3)). Ainda não há votação ativa documentada: o DEX ve(3,3) está em testnet, com mainnet prevista para janeiro/2027, e a documentação não identifica fórum, Snapshot nem quem controla as chaves de upgrade. Classificação baseada no modelo declarado.",
+ "governance_notes": "Model stated in the documentation and the Terms: MMT holders lock into veMMT and vote on proposals, parameters and emissions (ve(3,3)). No active vote is documented yet: the ve(3,3) DEX is on testnet, with mainnet planned for January 2027, and the documentation identifies neither a forum, nor Snapshot, nor who controls the upgrade keys. Classification is based on the stated model.",
  "dao_url": null,
  "treasury_controlled_by_dao": null,
  "coingecko_id": "momentum-3",

@@ -75,7 +75,7 @@
  ],
  "vesting_summary": "Team, RISC Zero and investor tokens: 1-year cliff then 24 months linear (investors 25% after 1 year). Community sale tokens 50% at TGE and 50% after six months; airdrop 100% at TGE. Inflation 7% in year 1 tapering to 3% from year 8 (later changed by governance toward fixed supply). Allocation as announced Aug 2025.",
  "governance_type": "multisig",
- "governance_notes": "A DAO Aragon (boundless.dao.eth, Ethereum) lista apenas o plugin \"Boundless Multisig\", sem propostas. O modelo planejado dá a quem faz stake de ZKC (veZKC, interface IVotes) poder de veto sobre upgrades e subsídios, com meta de set/2026 segundo a documentação; hoje o controle é de multisigs da equipe e da Fundação. Reverificar a transição.",
+ "governance_notes": "The Aragon DAO (boundless.dao.eth, Ethereum) lists only the \"Boundless Multisig\" plugin, with no proposals. The planned model gives ZKC stakers (veZKC, IVotes interface) a veto over upgrades and grants, targeted for September 2026 according to the documentation; today control sits with team and Foundation multisigs. Re-verify the transition.",
  "dao_url": "https://app.aragon.org/dao/ethereum-mainnet/boundless.dao.eth/dashboard",
  "treasury_controlled_by_dao": false,
  "coingecko_id": "boundless",

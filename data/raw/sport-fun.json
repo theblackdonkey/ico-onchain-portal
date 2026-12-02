@@ -70,7 +70,7 @@
  ],
  "vesting_summary": "Fixed supply of 1B FUN; 18.12% unlocked at TGE (31 Jan 2026). Public sale 50% at TGE, rest linear over 6 months; team 6-month cliff then 42 months; investors 36-month non-linear vest. Source: Blockworks Token Transparency filing (project-supplied).",
  "governance_type": "multisig",
- "governance_notes": "Sem DAO. Upgrades, pausas e execução da tesouraria são feitos por um Safe multisig 3 de 5 (rede Base) administrado pela equipe; a Sport.Fun Panama Foundation é a controladora final. $FUN não dá direito a voto hoje; votação via \"Scouting\" (inclusão de atletas) está planejada.",
+ "governance_notes": "No DAO. Upgrades, pauses and treasury execution are performed by a 3-of-5 Safe multisig (Base network) run by the team; the Sport.Fun Panama Foundation is the ultimate controller. $FUN carries no voting rights today; voting via \"Scouting\" (athlete inclusion) is planned.",
  "dao_url": null,
  "treasury_controlled_by_dao": false,
  "coingecko_id": "football-fun",

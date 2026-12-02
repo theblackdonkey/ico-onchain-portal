@@ -74,7 +74,7 @@
  ],
  "vesting_summary": "Max supply 1B UPT. Per Tokenomics.com: community 10% at TGE then 3 months linear; team and advisors 18-month cliff then 12 months linear. A PANews report of Jupiter's announcement gives treasury 10%, VC/DAO/angels 10%, exchanges and market makers 4%; the Tokenomics.com split (which matches CryptoRank) was kept.",
  "governance_type": null,
- "governance_notes": "Tipo de governança não determinado: nenhuma fonte primária encontrada documenta uma DAO ou votação on-chain, mas também não afirma sua ausência. Selected by a Jupiter DAO (JUP token) vote for the LFG Launchpad; the Jupiter DAO received 0.75% of the token supply. No onchain DAO governance documented in sources reviewed. raise_target_usd is the Alpha Vault cap; final raised amount not verified.",
+ "governance_notes": "Governance type undetermined: no primary source found documents a DAO or on-chain voting, but none states its absence either. Selected by a Jupiter DAO (JUP token) vote for the LFG Launchpad; the Jupiter DAO received 0.75% of the token supply. No onchain DAO governance documented in sources reviewed. raise_target_usd is the Alpha Vault cap; final raised amount not verified.",
  "dao_url": null,
  "treasury_controlled_by_dao": false,
  "coingecko_id": "uprock",

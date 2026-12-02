@@ -99,7 +99,7 @@
  ],
  "vesting_summary": "Team allocation (20%) got a 12-month cliff added at TGE; airdrop (7.5%) paid in two waves. Vesting for the other buckets is not published. Allocation percentages come from a Coincu review; Sharky itself did not publish a tokenomics table on the Jupiter forum.",
  "governance_type": null,
- "governance_notes": "Tipo de governança não determinado: nenhuma fonte primária encontrada documenta uma DAO ou votação on-chain, mas também não afirma sua ausência. Selected by a Jupiter DAO (JUP token) vote for the LFG Launchpad; the Jupiter DAO received 0.75% of the token supply. No onchain DAO governance documented in sources reviewed. Sale figures from secondary aggregators (CoinCarp), low confidence.",
+ "governance_notes": "Governance type undetermined: no primary source found documents a DAO or on-chain voting, but none states its absence either. Selected by a Jupiter DAO (JUP token) vote for the LFG Launchpad; the Jupiter DAO received 0.75% of the token supply. No onchain DAO governance documented in sources reviewed. Sale figures from secondary aggregators (CoinCarp), low confidence.",
  "dao_url": null,
  "treasury_controlled_by_dao": false,
  "coingecko_id": "sharky-fi",

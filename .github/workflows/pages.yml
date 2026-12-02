@@ -1,14 +1,14 @@
-# Constrói e publica o portal no GitHub Pages.
-# - push em main: só constrói e publica
-# - cron mensal (dia 1, 09:00 UTC = 06:00 em Brasília) e workflow_dispatch:
-#   atualiza preços, reconstrói, commita os dados e publica
+# Builds and publishes the portal to GitHub Pages.
+# - push to main: builds and publishes only
+# - monthly cron (1st, 09:00 UTC = 06:00 in Brasília) and workflow_dispatch:
+#   refreshes prices, rebuilds, commits the data and publishes
 name: Deploy portal
 
 on:
   push:
     branches: [main]
   schedule:
-    - cron: '0 9 1 * *'   # dia 1 de cada mês, 09:00 UTC (06:00 America/Sao_Paulo)
+    - cron: '0 9 1 * *'   # 1st of each month, 09:00 UTC (06:00 America/Sao_Paulo)
   workflow_dispatch:
 
 permissions:
@@ -35,37 +35,37 @@ jobs:
           cache: npm
           cache-dependency-path: site/package-lock.json
 
-      - name: Atualizar preços (agendamento ou disparo manual)
+      - name: Refresh prices (schedule or manual run)
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
         run: |
           set -e
           if [ -n "$COINGECKO_API_KEY" ]; then
-            echo "Usando CoinGecko (chave presente) + DefiLlama para lacunas"
+            echo "Using CoinGecko (key present) + DefiLlama for gaps"
             node scripts/refresh_prices.mjs
           else
-            echo "Sem COINGECKO_API_KEY — usando só a DefiLlama (histórico completo, sem chave)"
+            echo "No COINGECKO_API_KEY: using DefiLlama only (full history, no key)"
             node scripts/refresh_prices.mjs --source llama
           fi
         continue-on-error: true
 
-      - name: Instalar dependências e construir o site
+      - name: Install dependencies and build the site
         working-directory: site
         env:
           VITE_BASE: /ico-onchain-portal/
         run: npm ci && npm run build
 
-      - name: Commitar dados atualizados
+      - name: Commit updated data
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/prices data/icos.json data/report.md data/report_summary.md
           if git diff --cached --quiet; then
-            echo "Nenhuma alteração nos dados."
+            echo "No data changes."
           else
-            git commit -m "chore: atualiza preços e métricas [skip ci]"
+            git commit -m "chore: refresh prices and metrics [skip ci]"
             git push
           fi
 

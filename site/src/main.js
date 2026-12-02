@@ -18,20 +18,18 @@ async function load() {
     if (!r.ok) throw new Error(r.status);
     app.data = await r.json();
     const dr = app.data.records;
-    for (const x of dr) x._search = [x.name, x.token_symbol, x.summary_pt, x.summary_en, x.category, x.chain, x._derived.chain_main, x.launchpad, x._derived.launchpad_main, ...(x.founders || []).map((y) => y.name)].filter(Boolean).join(' ').toLowerCase();
+    for (const x of dr) x._search = [x.name, x.token_symbol, x.summary_en, x.category, x.chain, x._derived.chain_main, x.launchpad, x._derived.launchpad_main, x.governance_type ? x.governance_type.replace('_', ' ') : '', x.current_status, ...(x.founders || []).map((y) => y.name)].filter(Boolean).join(' ').toLowerCase();
   } catch (e) { main.innerHTML = `<p class="err pad">${esc(t().error)} (${esc(e.message)})</p>`; throw e; }
 }
 
 function chrome() {
   const tt = t();
-  document.documentElement.lang = app.lang === 'pt' ? 'pt-BR' : 'en';
-  const route = location.hash.split('?')[0];
-  const cur = route.startsWith('#/launchpads') ? 'lp' : route.startsWith('#/sobre') ? 'about' : 'home';
-  $('#nav').innerHTML = [['home', '#/', tt.nav_home], ['lp', '#/launchpads', tt.nav_launchpads], ['about', '#/sobre', tt.nav_about]].map(([k, h, l]) => `<a href="${h}" class="${cur === k ? 'on' : ''}">${esc(l)}</a>`).join('');
-  $('#lang').textContent = tt.lang_btn;
+    const route = location.hash.split('?')[0];
+  const cur = route.startsWith('#/launchpads') ? 'lp' : route.startsWith('#/about') ? 'about' : 'home';
+  $('#nav').innerHTML = [['home', '#/', tt.nav_home], ['lp', '#/launchpads', tt.nav_launchpads], ['about', '#/about', tt.nav_about]].map(([k, h, l]) => `<a href="${h}" class="${cur === k ? 'on' : ''}">${esc(l)}</a>`).join('');
   $('#banner').innerHTML = app.data?.is_sample ? `<div class="sample">⚠ ${esc(tt.sample_banner)}</div>` : '';
   $('#footer').innerHTML = `<p>${esc(tt.foot)}</p>`;
-  document.title = app.lang === 'pt' ? 'Portal de ICOs On-chain · UDESC/ESAG' : 'On-chain ICO Portal · UDESC/ESAG';
+  document.title = 'On-chain ICO Portal · UDESC/ESAG';
 }
 
 export function route() {
@@ -43,11 +41,10 @@ export function route() {
   const m = path.match(/^#\/p\/([\w-]+)/);
   if (m) renderProject(main, m[1]);
   else if (path.startsWith('#/launchpads')) renderLaunchpads(main);
-  else if (path.startsWith('#/sobre')) renderAbout(main);
+  else if (path.startsWith('#/about')) renderAbout(main);
   else renderHome(main);
   if (!window.__keepScroll) window.scrollTo(0, 0);
 }
 
-$('#lang').addEventListener('click', () => { app.lang = app.lang === 'pt' ? 'en' : 'pt'; localStorage.setItem('lang', app.lang); window.__keepScroll = true; route(); window.__keepScroll = false; });
 window.addEventListener('hashchange', route);
 load().then(route);

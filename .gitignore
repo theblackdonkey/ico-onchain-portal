@@ -1,4 +1,4 @@
-# Dependências e caches
+# Dependencies and caches
 node_modules/
 **/__pycache__/
 *.pyc
@@ -11,11 +11,11 @@ npm-debug.log*
 .vscode/
 *.swp
 
-# Saída de build (gerada no CI / npm run build)
+# Build output (generated in CI / npm run build)
 public-site/
 site/public/data/
 
-# Ambientes e segredos — nunca commitar
+# Environments and secrets: never commit
 .env
 .env.*
 !.env.example
@@ -23,11 +23,11 @@ site/public/data/
 id_rsa
 id_rsa.pub
 
-# Trabalho local dos coletores e screenshots (não fazem parte do site publicado)
+# Local collector work and screenshots (not part of the published site)
 work/
 work_*/
 screens/
 tools/node_modules/
 
-# Workflow canônico: .github/workflows/pages.yml
-# (cópia antiga em deploy/ não vai para o repositório)
+# Canonical workflow: .github/workflows/pages.yml
+# (the old copy in deploy/ is not committed)

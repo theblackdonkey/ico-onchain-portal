@@ -80,7 +80,7 @@
  ],
  "vesting_summary": "Max supply 1B ZEUS; 167.5M (16.75%) circulating at TGE. 3% of supply (30M ZEUS) was airdropped to Jupiter voters, zuPoint holders and Dappie Gang holders from the community allocation. All scheduled vesting has since completed.",
  "governance_type": null,
- "governance_notes": "Tipo de governança não determinado: nenhuma fonte primária encontrada documenta uma DAO ou votação on-chain, mas também não afirma sua ausência. Selected by a Jupiter DAO (JUP token) vote for the LFG Launchpad; the Jupiter DAO received 0.75% of the token supply. No onchain DAO governance documented in the sources reviewed (field low confidence). Raise amount (~$27.5M) is the reported sell-out value of the curve, not an audited figure.",
+ "governance_notes": "Governance type undetermined: no primary source found documents a DAO or on-chain voting, but none states its absence either. Selected by a Jupiter DAO (JUP token) vote for the LFG Launchpad; the Jupiter DAO received 0.75% of the token supply. No onchain DAO governance documented in the sources reviewed (field low confidence). Raise amount (~$27.5M) is the reported sell-out value of the curve, not an audited figure.",
  "dao_url": null,
  "treasury_controlled_by_dao": false,
  "coingecko_id": "zeus-network",

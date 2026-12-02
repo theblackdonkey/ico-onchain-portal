@@ -71,7 +71,7 @@
  ],
  "vesting_summary": "Public-sale tokens 100% unlocked at TGE.",
  "governance_type": "hybrid",
- "governance_notes": "A governança do ROBO é conduzida pela Fabric Foundation (não pela OpenMind): votação via Snapshot ponderada por ROBO (Fase 1, lançada em 03/07/2026), com revisão e implementação por um Foundation Security Council. Fases futuras prevêem assentos do conselho eleitos pela comunidade.",
+ "governance_notes": "ROBO governance is run by the Fabric Foundation (not by OpenMind): Snapshot voting weighted by ROBO (Phase 1, launched July 3, 2026), with review and implementation by a Foundation Security Council. Future phases foresee council seats elected by the community.",
  "dao_url": "https://snapshot.box/#/s:roboecosystem.eth",
  "treasury_controlled_by_dao": null,
  "coingecko_id": "robo-token-2",

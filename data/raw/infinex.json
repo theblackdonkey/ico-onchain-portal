@@ -66,7 +66,7 @@
   ],
   "vesting_summary": "All INX bought in the Sonar sale locked 1 year; early unlock available by paying the difference to a declining early-unlock price ($300M FDV at TGE falling to sale price over 1 year).",
   "governance_type": "hybrid",
-  "governance_notes": "Modelo de \"amplo input, execução estreita\": um líder de projeto decide no dia a dia; detentores de Patron (NFT) votam referendos (IR) de meta-governança e podem substituir o líder por maioria. O referendo IR-7 \"Establish Patron NFT Governance\" consta como aprovado. Governança por NFT Patron, não por votação direta com o token INX.",
+  "governance_notes": "\"Broad input, narrow execution\" model: a project lead decides day to day; Patron (NFT) holders vote on meta-governance referendums (IR) and can replace the lead by majority. Referendum IR-7 \"Establish Patron NFT Governance\" is recorded as approved. Governance is by Patron NFT, not by direct voting with the INX token.",
   "dao_url": "https://proposals.infinex.xyz/irs",
   "treasury_controlled_by_dao": null,
   "coingecko_id": "infinex-2",
