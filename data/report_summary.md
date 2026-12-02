@@ -1,6 +1,6 @@
 # Resumo da base de ICOs on-chain
 
-Gerado em 2026-12-02T14:06:48.731Z a partir de `data/icos.json`. Regerar: `node scripts/summary.mjs` (também roda em `npm run build`).
+Gerado em 2026-12-02T14:09:44.059Z a partir de `data/icos.json`. Regerar: `node scripts/summary.mjs` (também roda em `npm run build`).
 
 ## Totais
 

@@ -1,6 +1,6 @@
 # Relatório de qualidade dos dados
 
-Gerado em 2026-12-02T14:06:48.731Z
+Gerado em 2026-12-02T14:09:44.059Z
 
 - Arquivos lidos: 84
 - Registros válidos: 84
