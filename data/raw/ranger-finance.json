@@ -1,0 +1,105 @@
+{
+ "slug": "ranger-finance",
+ "name": "Ranger Finance",
+ "token_symbol": "RNGR",
+ "summary_pt": "A Ranger Finance era um agregador de trading de perpétuos na Solana e foi o primeiro ICO da MetaDAO com investidores e cap table anteriores. Levantou US$ 8 milhões em janeiro de 2026 (US$ 86,4 milhões comprometidos), mas em março de 2026 os detentores aprovaram por futarquia a liquidação do tesouro.",
+ "summary_en": "Ranger Finance was a perps trading aggregator on Solana and the first MetaDAO ICO with prior investors and an existing cap table. It raised $8M in January 2026 ($86.4M committed), but in March 2026 holders voted via futarchy to liquidate the treasury.",
+ "category": "DeFi",
+ "website": "https://ranger.finance/",
+ "x_handle": "ranger_finance",
+ "founders": [
+  {
+   "name": "Fathurrahman Faizal",
+   "role": "Co-founder",
+   "x_or_linkedin": "https://linkedin.com/in/fathurrahman-faizal-a2b62b202"
+  },
+  {
+   "name": "Barrett Williams",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO",
+ "launchpad_url": "https://metadao.fi/companies/ranger",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-01-06",
+ "sale_end": "2026-01-06",
+ "tge_date": "2026-01-06",
+ "raise_target_usd": 6000000,
+ "raise_amount_usd": 8000000,
+ "sale_price_usd": 0.8,
+ "fdv_at_sale_usd": 20502306.4,
+ "tokens_sold": 10000000,
+ "total_supply": 25627883,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 39.02,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 11.32,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 29.66,
+   "vesting": "Performance package (7.6M RNGR): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2027-07-04"
+  },
+  {
+   "bucket": "Investor",
+   "pct": 20,
+   "vesting": "Pre-existing investors; terms per project disclosure (see sources)"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (7.6M RNGR) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2027-07-04.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $86,398,012.123099; contributors: 8,761.",
+ "dao_url": "https://www.01resolved.com/ranger/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "ranger",
+ "contract_address": "RNGRtJMbCveqCp7AC6U95KmrdKecFckaJZiWbPGmeta",
+ "current_status": "liquidated",
+ "timeline": [
+  {
+   "date": "2026-01-06",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://metadao.fi/companies/ranger"
+  },
+  {
+   "date": "2026-01-06",
+   "event": "Sale closes: $86,398,012.123099 committed by 8,761 wallets, $8,000,000 accepted at $0.8 per token",
+   "source_url": "https://www.01resolved.com/ranger/overview"
+  },
+  {
+   "date": "2026-01-16",
+   "event": "Decision market approved: RNGR $2M Buyback",
+   "source_url": "https://www.01resolved.com/ranger/proposals/6cdhy4j6CAAJjE1z2iQDsFda2BrqJkhtHrRWT9QasSoa"
+  },
+  {
+   "date": "2026-03-05",
+   "event": "Decision market approved: Liquidate Ranger Finance",
+   "source_url": "https://www.01resolved.com/ranger/proposals/DPATwR2HLcGZCBZCTffzagV4r7dp5FF2C9aJmiuCDUpS"
+  },
+  {
+   "date": "2026-05",
+   "event": "Ranger announces wind-down after treasury liquidation",
+   "source_url": "https://solanafloor.com/news/ranger-finance-winds-down"
+  }
+ ],
+ "sources": [
+  "https://metadao.fi/companies/ranger",
+  "https://www.01resolved.com/ranger/overview",
+  "https://www.01resolved.com/ai/projects/ranger.md",
+  "https://metadao.fi/decisions/rngr-003",
+  "https://solanafloor.com/news/ranger-finance-winds-down",
+  "http://www.rootdata.com/projects/detail/Ranger?k=MTU0NjM%3D"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

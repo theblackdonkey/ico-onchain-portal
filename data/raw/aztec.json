@@ -1,0 +1,130 @@
+{
+ "slug": "aztec",
+ "name": "Aztec Network",
+ "token_symbol": "AZTEC",
+ "summary_pt": "Aztec é uma L2 do Ethereum focada em privacidade programável, com contratos privados baseados em provas de conhecimento zero. Em dezembro de 2025 vendeu AZTEC em um leilão de compensação contínua (CCA) da Uniswap, totalmente on-chain e acessível via CoinList e interface própria. A venda captou cerca de 19.476 ETH (~US$ 60 milhões) de 16.741 participantes.",
+ "summary_en": "Aztec is a privacy-focused Ethereum L2 with ZK-based private smart contracts. In December 2025 it sold AZTEC through Uniswap's fully on-chain Continuous Clearing Auction (CCA), accessible via CoinList and its own frontend, raising ~19,476 ETH (~$60M) from 16,741 participants.",
+ "category": "L2",
+ "website": "https://aztec.network/",
+ "x_handle": "aztecnetwork",
+ "founders": [
+  {
+   "name": "Zac Williamson",
+   "role": "Co-founder & CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Joe Andrews",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum"
+ ],
+ "launchpad": "direct (Uniswap CCA) + CoinList",
+ "launchpad_url": "https://sale.aztec.network",
+ "sale_type": "continuous clearing auction (Uniswap CCA)",
+ "sale_start": "2025-12-02",
+ "sale_end": "2025-12-06",
+ "tge_date": "2026-02-12",
+ "raise_target_usd": null,
+ "raise_amount_usd": 61300000,
+ "sale_price_usd": null,
+ "fdv_at_sale_usd": null,
+ "tokens_sold": 1547000000,
+ "total_supply": 10350000000,
+ "tokenomics": [
+  {
+   "bucket": "Investors & Early Backers",
+   "pct": 27.25,
+   "vesting": "12-month cliff, then 24-month linear vesting"
+  },
+  {
+   "bucket": "Core Team",
+   "pct": 21.06,
+   "vesting": "12-month cliff, then 24-month linear vesting"
+  },
+  {
+   "bucket": "Open Auction (public sale)",
+   "pct": 14.95,
+   "vesting": "Tokens non-transferable until TGE governance vote; unlocked at TGE (12 Feb 2026)"
+  },
+  {
+   "bucket": "Foundation",
+   "pct": 11.71,
+   "vesting": "Partly unlocked at TGE; remainder 12-month cliff then linear (per Tokenomics.com)"
+  },
+  {
+   "bucket": "Ecosystem Grants",
+   "pct": 10.73,
+   "vesting": "Unlocked at TGE per Tokenomics.com; held by Foundation / ATP vesting contracts"
+  },
+  {
+   "bucket": "Future Incentives",
+   "pct": 4.88,
+   "vesting": "Locked in Future Incentives contract; 12-month cliff then linear (per Tokenomics.com)"
+  },
+  {
+   "bucket": "Uniswap v4 Liquidity Pool",
+   "pct": 2.64,
+   "vesting": "Unlocked at TGE"
+  },
+  {
+   "bucket": "Bilateral Sales",
+   "pct": 2.44,
+   "vesting": "Held by Foundation; schedule undisclosed"
+  },
+  {
+   "bucket": "Year-1 Network Rewards",
+   "pct": 2.41,
+   "vesting": "Rewards contract; released as block rewards"
+  },
+  {
+   "bucket": "Genesis Sequencer Sale",
+   "pct": 1.93,
+   "vesting": "12-month cliff then linear (per Tokenomics.com)"
+  }
+ ],
+ "vesting_summary": "Sale tokens non-transferable until the TGE governance vote (TGE 2026-02-12). Team and investor tokens: 12-month cliff then 24-month linear vesting; they cannot stake or vote for 12 months. Whitepaper allocation percentages from the official Aztec circulating-supply repo.",
+ "governance_type": "token_voting",
+ "governance_notes": "On-chain governance by staked/locked AZTEC; TGE itself triggered by a holder vote (quorum 100M tokens, 2/3 yes).",
+ "dao_url": null,
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "aztec",
+ "contract_address": "0xA27EC0006e59f245217Ff08CD52A7E8b169E62D2",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-12-02",
+   "event": "CCA auction opens; floor at $350M FDV",
+   "source_url": "https://www.theblock.co/news/ecosystems/2025-12-07-aztec-network-raises-over-60-million-in-eth-with-community-first-token-sale-testing-new-auction-model-381618"
+  },
+  {
+   "date": "2025-12-06",
+   "event": "Auction closes ~59% above floor, 19,476 ETH",
+   "source_url": "https://www.theblock.co/news/ecosystems/2025-12-07-aztec-network-raises-over-60-million-in-eth-with-community-first-token-sale-testing-new-auction-model-381618"
+  },
+  {
+   "date": "2026-02-12",
+   "event": "TGE after governance vote; trading opens",
+   "source_url": "https://aztec.network/blog/aztec-tge-next-steps"
+  }
+ ],
+ "sources": [
+  "https://www.theblock.co/news/ecosystems/2025-12-07-aztec-network-raises-over-60-million-in-eth-with-community-first-token-sale-testing-new-auction-model-381618",
+  "https://blog.uniswap.org/aztec-cca",
+  "https://docs.aztec.network/participate/token",
+  "https://aztec.network/blog/the-aztec-tge-vote-what-you-need-to-know",
+  "https://aztec.network/blog/aztec-tge-next-steps",
+  "https://sale.aztec.network/auction?view=auction",
+  "https://api.coingecko.com/api/v3/coins/aztec",
+  "https://github.com/AztecProtocol/circulating-supply-api",
+  "https://app.tokenomics.com/tokenomics/aztec",
+  "https://iq.wiki/wiki/aztec"
+ ],
+ "last_verified": "2026-12-01",
+ "confidence": "medium",
+ "_collector": "curated"
+}

@@ -1,0 +1,116 @@
+{
+ "slug": "zeus-network",
+ "name": "Zeus Network",
+ "token_symbol": "ZEUS",
+ "summary_pt": "A Zeus Network é uma camada de comunicação permissionless entre Bitcoin e Solana, voltada a trazer liquidez de BTC para a Solana. Foi o primeiro projeto escolhido por voto da Jupiter DAO para o LFG Launchpad, em abril de 2024, vendendo 50 milhões de ZEUS (5% do supply) numa curva de US$ 0,30 a US$ 0,855.",
+ "summary_en": "Zeus Network is a permissionless communication layer between Bitcoin and Solana, bringing BTC liquidity to Solana. It was the first project voted by the Jupiter DAO onto the LFG Launchpad in April 2024, selling 50M ZEUS (5% of supply) on a $0.30-$0.855 curve.",
+ "category": "infra",
+ "website": "https://zeusnetwork.xyz",
+ "x_handle": "ZeusNetworkHQ",
+ "founders": [
+  {
+   "name": "Justin Wang",
+   "role": "Founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Jim Chiu",
+   "role": "CTO & Co-Founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Dean Little",
+   "role": "Co-founder & Chief Scientist",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana",
+  "BNB Chain"
+ ],
+ "launchpad": "Jupiter LFG Launchpad",
+ "launchpad_url": "https://vote.jup.ag/proposal/6txWyf3guJrhnNJXcAHxnV2oVxBcvebuSbfYsgB3yUKc",
+ "sale_type": "DLMM launch pool (Meteora, price curve $0.30-$0.855)",
+ "sale_start": "2024-04-04",
+ "sale_end": "2024-04-04",
+ "tge_date": "2024-04-04",
+ "raise_target_usd": null,
+ "raise_amount_usd": 27500000,
+ "sale_price_usd": 0.3,
+ "fdv_at_sale_usd": null,
+ "tokens_sold": 50000000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Ecosystem and community growth",
+   "pct": 40,
+   "vesting": "10% at TGE, then 24 months linear"
+  },
+  {
+   "bucket": "Foundation reserve",
+   "pct": 20,
+   "vesting": "10% at TGE, then 24 months linear"
+  },
+  {
+   "bucket": "Team",
+   "pct": 15,
+   "vesting": "0% at TGE; 15-month cliff, then 15 months vesting"
+  },
+  {
+   "bucket": "Early backers",
+   "pct": 10,
+   "vesting": "5% at TGE; 3-month cliff, then 15 months vesting"
+  },
+  {
+   "bucket": "Jupiter LFG launchpad",
+   "pct": 5,
+   "vesting": "100% at TGE"
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 5,
+   "vesting": "5% at TGE; 6-month cliff, then 15 months vesting"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 5,
+   "vesting": "100% at TGE"
+  }
+ ],
+ "vesting_summary": "Max supply 1B ZEUS; 167.5M (16.75%) circulating at TGE. 3% of supply (30M ZEUS) was airdropped to Jupiter voters, zuPoint holders and Dappie Gang holders from the community allocation. All scheduled vesting has since completed.",
+ "governance_type": null,
+ "governance_notes": "Tipo de governança não determinado: nenhuma fonte primária encontrada documenta uma DAO ou votação on-chain, mas também não afirma sua ausência. Selected by a Jupiter DAO (JUP token) vote for the LFG Launchpad; the Jupiter DAO received 0.75% of the token supply. No onchain DAO governance documented in the sources reviewed (field low confidence). Raise amount (~$27.5M) is the reported sell-out value of the curve, not an audited figure.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "zeus-network",
+ "contract_address": "ZEUS1aR7aX8DFFJf5QjWj2ftDDdNTroMNGo8YoQm3Gq",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2024-03-10",
+   "event": "Zeus wins LFG voting round #1 with 58% of votes",
+   "source_url": "https://vote.jup.ag/proposal/6txWyf3guJrhnNJXcAHxnV2oVxBcvebuSbfYsgB3yUKc"
+  },
+  {
+   "date": "2024-04-03",
+   "event": "Seed round of $8M (Spartan Group) reported",
+   "source_url": "https://chainwire.org/2024/04/04/zeus-network-secures-8-million-in-funding-to-enhance-the-solana-blockchain/"
+  },
+  {
+   "date": "2024-04-04",
+   "event": "ZEUS launches on LFG; 50M-token pool reportedly sells out in about 20 minutes",
+   "source_url": "https://www.techflowpost.com/en-US/newsletter/44878"
+  }
+ ],
+ "sources": [
+  "https://vote.jup.ag/proposal/6txWyf3guJrhnNJXcAHxnV2oVxBcvebuSbfYsgB3yUKc",
+  "https://www.techflowpost.com/en-US/newsletter/44878",
+  "https://naut.so/projects/zeus-network",
+  "https://solanafloor.com/news/zeus-network-announces-to-distribute-3-of-zeus-supply-in-airdrop-here-are-the-eligibility-and-allocation-details",
+  "https://web.archive.org/web/20250618055224/https://docs.zeusnetwork.xyz/usdzeus-tokenomics/token-distribution",
+  "https://app.tokenomics.com/tokenomics/zeus-network"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

@@ -1,0 +1,89 @@
+{
+ "slug": "avici",
+ "name": "Avici",
+ "token_symbol": "AVICI",
+ "summary_pt": "A Avici é um neobanco cripto que oferece cartões de gasto, um score de confiança nativo da internet e, no futuro, crédito sem garantia e hipotecas on-chain. Levantou US$ 3,5 milhões em outubro de 2025 na MetaDAO, com US$ 34,2 milhões comprometidos por mais de 7 mil carteiras.",
+ "summary_en": "Avici is a crypto neobank offering spend cards, an internet-native trust score and, on its roadmap, unsecured loans and onchain mortgages. It raised $3.5M on MetaDAO in October 2025, with $34.2M committed by over 7,000 wallets.",
+ "category": "consumer",
+ "website": "https://avici.money/",
+ "x_handle": "AviciMoney",
+ "founders": [
+  {
+   "name": "Sitaram Kakarlamudi",
+   "role": "Co-founder & CEO",
+   "x_or_linkedin": "https://linkedin.com/in/sitaramkakarlamudi"
+  },
+  {
+   "name": "Abhishek Tiwari",
+   "role": "Co-founder & COO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Varun Lohade",
+   "role": "Co-founder & founding engineer",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO",
+ "launchpad_url": "https://metadao.fi/projects/avici/fundraise",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2025-10-14",
+ "sale_end": "2025-10-18",
+ "tge_date": "2025-10-18",
+ "raise_target_usd": 2000000,
+ "raise_amount_usd": 3500000,
+ "sale_price_usd": 0.35,
+ "fdv_at_sale_usd": 4514963.95,
+ "tokens_sold": 10000000,
+ "total_supply": 12899897,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 77.52,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 22.48,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close; no team allocation at genesis (77.5% sale / 22.5% liquidity). In March-April 2026 proposal AVICI-001 created a team performance package of up to 8.24M AVICI tied to price milestones.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $34,230,976; contributors: 7,352.",
+ "dao_url": "https://www.01resolved.com/avici/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "avici",
+ "contract_address": "BANKJmvhT8tiJRsBSS1n2HryMBPvT5Ze4HU95DUAmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-10-14",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://metadao.fi/projects/avici/fundraise"
+  },
+  {
+   "date": "2025-10-18",
+   "event": "Sale closes: $34,230,976 committed by 7,352 wallets, $3,500,000 accepted at $0.35 per token",
+   "source_url": "https://www.01resolved.com/avici/overview"
+  },
+  {
+   "date": "2026-04-04",
+   "event": "Decision market approved: #1 - Go Big Or Go Home",
+   "source_url": "https://www.01resolved.com/avici/proposals/6UimhcMfgLM3fH3rxqXgLxs6cJwmfGLCLQEZG9jjA3Ry"
+  }
+ ],
+ "sources": [
+  "https://metadao.fi/projects/avici/fundraise",
+  "https://www.01resolved.com/avici/overview",
+  "https://www.01resolved.com/ai/projects/avici.md",
+  "https://blockworks.com/token-transparency/filing/avici",
+  "https://metadao.com/companies/avici"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

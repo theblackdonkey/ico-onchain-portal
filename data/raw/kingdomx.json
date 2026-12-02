@@ -1,0 +1,105 @@
+{
+ "slug": "kingdomx",
+ "name": "KingdomX",
+ "token_symbol": "KT",
+ "summary_pt": "KingdomX é um jogo metaverso medieval GameFi na BNB Chain. Fez venda pública na DAO Maker no início de 2022, a US$ 0,012 por KT (FDV de US$ 12 milhões). O token perdeu praticamente todo o valor, típico dos projetos GameFi da época.",
+ "summary_en": "KingdomX is a medieval metaverse GameFi game on BNB Chain. It held a DAO Maker public sale in early 2022 at $0.012 per KT ($12M FDV). The token lost virtually all its value, typical of GameFi projects of that era.",
+ "category": "gaming",
+ "website": "https://kingdomx.co",
+ "x_handle": "KingdomXGame",
+ "founders": [
+  {
+   "name": "Wilson (surname not disclosed)",
+   "role": "COO (public spokesperson; founders not publicly named)",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "BNB Chain",
+ "token_chains": [
+  "BNB Chain"
+ ],
+ "launchpad": "DAO Maker",
+ "launchpad_url": "https://daomaker.com/company/kingdomx",
+ "sale_type": "fixed price",
+ "sale_start": null,
+ "sale_end": "2022-02",
+ "tge_date": "2022-02-09",
+ "raise_target_usd": null,
+ "raise_amount_usd": 260400,
+ "sale_price_usd": 0.012,
+ "fdv_at_sale_usd": 12000000,
+ "tokens_sold": 21700000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Staking Reward",
+   "pct": 25,
+   "vesting": "Vesting for 5 years based on community voting"
+  },
+  {
+   "bucket": "Private Sale",
+   "pct": 21,
+   "vesting": "25% unlocked 14 days after TGE, then every 90 days for 12 months"
+  },
+  {
+   "bucket": "Play to Earn",
+   "pct": 21,
+   "vesting": "Not specified"
+  },
+  {
+   "bucket": "Team & Advisor",
+   "pct": 14,
+   "vesting": "6-month cliff, then 18 months vesting"
+  },
+  {
+   "bucket": "Ecosystem Fund",
+   "pct": 8,
+   "vesting": "6-month cliff, then 24 months vesting"
+  },
+  {
+   "bucket": "Liquidity & Marketing",
+   "pct": 5,
+   "vesting": "20% at day 0, 3-month cliff, then 20 months vesting"
+  },
+  {
+   "bucket": "Seed",
+   "pct": 4,
+   "vesting": "15% unlocked 14 days after TGE, then every 90 days for 12 months"
+  },
+  {
+   "bucket": "IGO / IEO (DAO Maker, Huobi, Gate.io)",
+   "pct": 1,
+   "vesting": "33% at TGE, 3-month cliff, then 6 months vesting"
+  },
+  {
+   "bucket": "Airdrop",
+   "pct": 1,
+   "vesting": "Not specified"
+  }
+ ],
+ "vesting_summary": "Public IGO (DAO Maker): 33% at TGE, 3-month cliff, then 6 months vesting. Private sale 25% at TGE+14 days then quarterly for 12 months; team and advisors 6-month cliff + 18 months; staking rewards over 5 years. Allocation as published by the project on HTX (Feb 2022); replaces earlier partial list from ICO Drops.",
+ "governance_type": "foundation",
+ "governance_notes": "Company-led.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "kingdomx",
+ "contract_address": "0x52da44b5e584f730005dac8d2d2acbdee44d4ba3",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2022-02-09",
+   "event": "TGE after DAO Maker public sale",
+   "source_url": "https://icodrops.com/kingdomx/"
+  }
+ ],
+ "sources": [
+  "https://icodrops.com/kingdomx/",
+  "https://daomaker.com/company/kingdomx",
+  "https://www.coingecko.com/en/coins/kingdomx",
+  "https://www.htx.com/support/104898392219274/",
+  "https://www.coincarp.com/currencies/kingdomx/project-info/",
+  "https://synapsenetwork.medium.com/kingdomx-ama-summary-761339e140a1"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "low"
+}

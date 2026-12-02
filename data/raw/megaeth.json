@@ -1,0 +1,122 @@
+{
+ "slug": "megaeth",
+ "name": "MegaETH",
+ "token_symbol": "MEGA",
+ "summary_pt": "MegaETH é uma L2 do Ethereum focada em desempenho em tempo real, com meta de mais de 100 mil transações por segundo. Realizou um leilão inglês na Sonar em outubro de 2025, vendendo 5% da oferta no preço-teto de US$ 0,0999 (FDV de US$ 999 milhões). O leilão atingiu o teto de cerca de US$ 50 milhões com forte sobredemanda.",
+ "summary_en": "MegaETH is a real-time Ethereum L2 targeting 100k+ TPS. Its October 2025 English auction on Sonar sold 5% of supply at the $0.0999 ceiling price ($999M FDV), filling the ~$50M cap with heavy oversubscription.",
+ "category": "L2",
+ "website": "https://megaeth.com/",
+ "x_handle": "megaeth",
+ "founders": [
+  {
+   "name": "Lei Yang",
+   "role": "Co-founder & CTO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Shuyao Kong",
+   "role": "Co-founder & CBO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum",
+  "MegaETH"
+ ],
+ "launchpad": "Sonar (Echo)",
+ "launchpad_url": "https://echo.xyz/sonar",
+ "sale_type": "English auction (capped, $0.0001 start to $0.0999 ceiling)",
+ "sale_start": "2025-10-27",
+ "sale_end": "2025-10-30",
+ "tge_date": "2026-04-30",
+ "raise_target_usd": 50000000,
+ "raise_amount_usd": 49950000,
+ "sale_price_usd": 0.0999,
+ "fdv_at_sale_usd": 999000000,
+ "tokens_sold": 500000000,
+ "total_supply": 10000000000,
+ "tokenomics": [
+  {
+   "bucket": "KPI staking rewards",
+   "pct": 53.3,
+   "vesting": null
+  },
+  {
+   "bucket": "VC investors",
+   "pct": 14.7,
+   "vesting": null
+  },
+  {
+   "bucket": "Team/advisors",
+   "pct": 9.5,
+   "vesting": "1-year cliff then 3 years linear"
+  },
+  {
+   "bucket": "Foundation reserve",
+   "pct": 7.5,
+   "vesting": null
+  },
+  {
+   "bucket": "Echo community round",
+   "pct": 5,
+   "vesting": null
+  },
+  {
+   "bucket": "Sonar public sale",
+   "pct": 5,
+   "vesting": "10% discount option for 1-year lock; US accredited mandatory 1-year lock"
+  },
+  {
+   "bucket": "Sonar bonus",
+   "pct": 2.5,
+   "vesting": null
+  },
+  {
+   "bucket": "Fluffle NFT purchasers",
+   "pct": 2.5,
+   "vesting": null
+  }
+ ],
+ "vesting_summary": "Sale buyers could take a 10% discount for a 1-year lock (mandatory for US accredited). Team: 1-year cliff + 3 years linear.",
+ "governance_type": "foundation",
+ "governance_notes": null,
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "megaeth",
+ "contract_address": "0x28b7e77f82b25b95953825f1e3ea0e36c1c29861",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2024-12",
+   "event": "$10M community round via Echo",
+   "source_url": "https://static.megaeth.com/MiCA%20Crypto-Asset%20White%20Paper%20-%20MEGA%20Token.pdf"
+  },
+  {
+   "date": "2025-10-22",
+   "event": "Public sale terms published",
+   "source_url": "https://www.bankless.com/read/news/megaeth-publishes-specifics-for-upcoming-public-token-sale"
+  },
+  {
+   "date": "2025-10-30",
+   "event": "Sonar auction closes at ceiling price, ~$450M bids, 14,491 wallets",
+   "source_url": "https://static.megaeth.com/MiCA%20Crypto-Asset%20White%20Paper%20-%20MEGA%20Token.pdf"
+  },
+  {
+   "date": "2026-04-30",
+   "event": "MEGA TGE and exchange trading after first KPI met",
+   "source_url": "https://www.theblock.co/news/defi/2026-04-30-megaeth-token-goes-live-as-major-exchanges-open-mega-trading-399563"
+  }
+ ],
+ "sources": [
+  "https://static.megaeth.com/MiCA%20Crypto-Asset%20White%20Paper%20-%20MEGA%20Token.pdf",
+  "https://www.bankless.com/read/news/megaeth-publishes-specifics-for-upcoming-public-token-sale",
+  "https://www.theblock.co/news/defi/2026-04-30-megaeth-token-goes-live-as-major-exchanges-open-mega-trading-399563",
+  "https://www.theblock.co/news/ecosystems/2025-10-23-megaeths-mica-whitepaper-tokenomics-team-allocation-sequencer-features-375871",
+  "https://megaeth-co.gitbook.io/mega-docs/introduction/megalabs",
+  "https://api.coingecko.com/api/v3/coins/megaeth"
+ ],
+ "last_verified": "2026-12-01",
+ "confidence": "high",
+ "_collector": "curated"
+}

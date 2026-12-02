@@ -1,0 +1,117 @@
+{
+ "slug": "lightlink",
+ "name": "LightLink",
+ "token_symbol": "LL",
+ "summary_pt": "LightLink é uma L2 de Ethereum voltada a empresas, com o \"Enterprise Mode\" que permite transações sem gás para usuários de dApps. O token LL foi distribuído por um LBP de 5 dias na Fjord Foundry em abril de 2024, com 50 milhões de tokens (5% do supply), arrecadando cerca de US$ 5,28 milhões.",
+ "summary_en": "LightLink is an enterprise-focused Ethereum L2 whose Enterprise Mode lets dApp users transact gaslessly. The LL token was distributed through a 5-day Fjord Foundry LBP in April 2024 offering 50M tokens (5% of supply), raising about $5.28M.",
+ "category": "L2",
+ "website": "https://lightlink.io",
+ "x_handle": "lightlinkchain",
+ "founders": [
+  {
+   "name": "Roy Hui",
+   "role": "Co-founder and CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Olivia Romero",
+   "role": "Co-founder and COO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum",
+  "LightLink",
+  "Base"
+ ],
+ "launchpad": "Fjord Foundry",
+ "launchpad_url": "https://lightlink.io/blog/everything-you-need-to-know-about-lightlinks-token-launch",
+ "sale_type": "LBP",
+ "sale_start": "2024-04-18",
+ "sale_end": "2024-04-23",
+ "tge_date": null,
+ "raise_target_usd": null,
+ "raise_amount_usd": 5280000,
+ "sale_price_usd": 0.209,
+ "fdv_at_sale_usd": 209040000,
+ "tokens_sold": 49820000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Ecosystem Growth Fund",
+   "pct": 40,
+   "vesting": "2 months after TGE, then linear over 60 months"
+  },
+  {
+   "bucket": "Private Seed Raise (VC)",
+   "pct": 14,
+   "vesting": "12-month lock-up, then 18 months linear"
+  },
+  {
+   "bucket": "LightLink Team",
+   "pct": 14,
+   "vesting": "15-month lock-up, then 18 months linear"
+  },
+  {
+   "bucket": "Staking Reserve",
+   "pct": 10,
+   "vesting": "6-month lock-up, then 60 months linear"
+  },
+  {
+   "bucket": "Airdrop",
+   "pct": 6,
+   "vesting": "20% initial unlock, 3 months lock-up, variable vesting"
+  },
+  {
+   "bucket": "Token Generation Event (public LBP on Fjord Foundry)",
+   "pct": 6,
+   "vesting": "Variable; LBP tokens fully unlocked at TGE, unsold LBP tokens returned to the Ecosystem Growth Fund"
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 5,
+   "vesting": "12-month lock-up, then 18 months linear"
+  },
+  {
+   "bucket": "Liquidity / Market Making",
+   "pct": 5,
+   "vesting": "50% initial unlock, then 12 months linear"
+  }
+ ],
+ "vesting_summary": "LBP tokens fully unlocked at TGE (24 Apr 2024); unsold LBP tokens returned to the Ecosystem Growth Fund. Team: 15-month lock-up + 18 months vesting; private seed and advisors: 12-month lock-up + 18 months vesting; Ecosystem Growth Fund: 60 months linear; Staking reserve: 6-month lock-up + 60 months. Allocation per LightLink's official token page (Dec 2023 update).",
+ "governance_type": "foundation",
+ "governance_notes": "Developed by Pellar Technology with a LightLink foundation; site lists a governance portal but no evidence of DAO-controlled treasury was verified.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "lightlink",
+ "contract_address": "0x0921799cb1d702148131024d18fcde022129dc73",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2023-01",
+   "event": "Mainnet launch",
+   "source_url": "https://lightlink.io/blog/everything-you-need-to-know-about-lightlinks-token-launch"
+  },
+  {
+   "date": "2024-04-18",
+   "event": "LL LBP opens on Fjord Foundry (99/1 to 1/99 weights)",
+   "source_url": "https://lightlink.io/blog/everything-you-need-to-know-about-lightlinks-token-launch"
+  },
+  {
+   "date": "2024-04-23",
+   "event": "LBP closes; ~US$5.28M raised from 3,581 wallets",
+   "source_url": "https://blockapex.io/strategic-alliance-between-blockapex-and-lightlink/"
+  }
+ ],
+ "sources": [
+  "https://lightlink.io/blog/everything-you-need-to-know-about-lightlinks-token-launch",
+  "https://blockapex.io/strategic-alliance-between-blockapex-and-lightlink/",
+  "https://icodrops.com/lightlink/",
+  "https://www.coingecko.com/en/coins/lightlink",
+  "https://lightlink.io/token",
+  "https://lightlink.io/blog/lightlink-tokenomics"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

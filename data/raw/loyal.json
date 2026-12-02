@@ -1,0 +1,114 @@
+{
+ "slug": "loyal",
+ "name": "Loyal",
+ "token_symbol": "LOYAL",
+ "summary_pt": "A Loyal constrói infraestrutura de IA privada e ferramentas financeiras para agentes, com prompts criptografados processados em computação confidencial na Solana. Vendeu 10 milhões de LOYAL a US$ 0,25 na MetaDAO em outubro de 2025, levantando US$ 2,5 milhões com US$ 75,9 milhões comprometidos.",
+ "summary_en": "Loyal builds private AI infrastructure and agentic financial tools, processing encrypted prompts in confidential compute on Solana. It sold 10M LOYAL at $0.25 on MetaDAO in October 2025, raising $2.5M against $75.9M committed.",
+ "category": "AI",
+ "website": "https://askloyal.com/",
+ "x_handle": "loyal_hq",
+ "founders": [
+  {
+   "name": "Chris Cherniakov",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Rodion Aleksandrov",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Basil Tiselko",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Vasiliy Kondyrev",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO",
+ "launchpad_url": "https://metadao.fi/projects/loyal/fundraise",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2025-10-18",
+ "sale_end": "2025-10-22",
+ "tge_date": "2025-10-22",
+ "raise_target_usd": 500000,
+ "raise_amount_usd": 2500000,
+ "sale_price_usd": 0.25,
+ "fdv_at_sale_usd": 5244388.5,
+ "tokens_sold": 10000000,
+ "total_supply": 20977554,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 47.67,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 13.83,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 38.5,
+   "vesting": "Performance package (8.07M LOYAL): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2027-04-15"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (8.07M LOYAL) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2027-04-15.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $75,898,233; contributors: 5,058.",
+ "dao_url": "https://www.01resolved.com/loyal/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "loyal",
+ "contract_address": "LYLikzBQtpa9ZgVrJsqYGQpR3cC1WMJrBHaXGrQmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-10-18",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://metadao.fi/projects/loyal/fundraise"
+  },
+  {
+   "date": "2025-10-22",
+   "event": "Sale closes: $75,898,233 committed by 5,058 wallets, $2,500,000 accepted at $0.25 per token",
+   "source_url": "https://www.01resolved.com/loyal/overview"
+  },
+  {
+   "date": "2025-11-29",
+   "event": "Decision market approved: Buyback Loyal Up To NAV",
+   "source_url": "https://www.01resolved.com/loyal/proposals/2VjKHNQdkLfHtoH1GtPVseJv1kP3VUoLGcZLc29SttgS"
+  },
+  {
+   "date": "2025-12-26",
+   "event": "Decision market approved: Liquidity Adjustment Proposal",
+   "source_url": "https://www.01resolved.com/loyal/proposals/GXdWao4Cy6EsvvS9atMb1kCPEAFwPXBe5kKCeLDtRJNm"
+  },
+  {
+   "date": "2026-07-26",
+   "event": "Decision market approved: Autonomous treasury vaults, OTC, incentives and governance updates",
+   "source_url": "https://www.01resolved.com/loyal/proposals/98zXsz1RtvYw4zHrxaZDdGBU3BgqfsX9XJbXBLSJUBST"
+  },
+  {
+   "date": "2026-11-03",
+   "event": "Decision market approved: Withdraw half of the DAO's futarchy AMM liquidity to the treasury",
+   "source_url": "https://www.01resolved.com/loyal/proposals/FdH8ypaerttJ6A8AoeVDVCt44JQLCYU1qY6SbTmm2wZN"
+  }
+ ],
+ "sources": [
+  "https://metadao.fi/projects/loyal/fundraise",
+  "https://www.01resolved.com/loyal/overview",
+  "https://www.01resolved.com/ai/projects/loyal.md",
+  "https://blockworks.com/token-transparency/filing/loyal",
+  "https://icodrops.com/loyal/"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

@@ -1,0 +1,104 @@
+{
+ "slug": "rip-cars",
+ "name": "Rip Cars",
+ "token_symbol": "CARS",
+ "summary_pt": "A Rip Cars é uma plataforma de \"gacha\" de miniaturas Hot Wheels: o usuário abre pacotes digitais lastreados em estoque físico e pode resgatar, manter ou revender o carrinho. Levantou apenas US$ 250 mil na MetaDAO em julho de 2026, apesar de cerca de US$ 32 milhões comprometidos, num modelo de captação em etapas.",
+ "summary_en": "Rip Cars is a Hot Wheels gacha platform: users open digital mystery packs backed by real inventory and can redeem, hold or sell back the car. It accepted only $250K on MetaDAO in July 2026 despite about $32M committed, in a staged-raise approach.",
+ "category": "consumer",
+ "website": "https://ripcars.io",
+ "x_handle": null,
+ "founders": [
+  {
+   "name": "David Khosroshvili",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Ioseb Khutsishvili",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO",
+ "launchpad_url": "https://metadao.fi/companies/ripcars",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-07-21",
+ "sale_end": "2026-07-25",
+ "tge_date": "2026-07-25",
+ "raise_target_usd": 250000,
+ "raise_amount_usd": 250000,
+ "sale_price_usd": 0.025,
+ "fdv_at_sale_usd": 644994.85,
+ "tokens_sold": 10000000,
+ "total_supply": 25799794,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 38.76,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 11.24,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 50,
+   "vesting": "Team allocation per 01Resolved distribution; see governance notes"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. No team performance package recorded at launch on 01Resolved.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $31,968,872; contributors: 723.",
+ "dao_url": "https://www.01resolved.com/rip-cars/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "rip-cars",
+ "contract_address": "CARSsxWPkpQWvfyRBwfGMGvysJBHdHGfE46X5MNgmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-07-21",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://metadao.fi/companies/ripcars"
+  },
+  {
+   "date": "2026-07-25",
+   "event": "Sale closes: $31,968,872 committed by 723 wallets, $250,000 accepted at $0.025 per token",
+   "source_url": "https://www.01resolved.com/rip-cars/overview"
+  },
+  {
+   "date": "2026-08-17",
+   "event": "Decision market approved: Rip Cars — Additional Capital for Launch",
+   "source_url": "https://www.01resolved.com/rip-cars/proposals/Bxdwr1xjvYvVFtXGxyXynH4ZHeKHhGmf78ssGM53nj5B"
+  },
+  {
+   "date": "2026-09-06",
+   "event": "Decision market approved: Reconfigure Founder Liquidity",
+   "source_url": "https://www.01resolved.com/rip-cars/proposals/72aLDtyaw75QCVg92qFFnoErNxZfXVBEmfTq8b9VVN92"
+  },
+  {
+   "date": "2026-09-28",
+   "event": "Decision market approved: Sell up to 12.9M CARS at market price or premium",
+   "source_url": "https://www.01resolved.com/rip-cars/proposals/HuVPzh1ECSvuJ5bELraGBVT97HEAATys4fhg4v8u2Mtn"
+  },
+  {
+   "date": "2026-10-05",
+   "event": "Decision market approved: Unlock $250K for Inventory",
+   "source_url": "https://www.01resolved.com/rip-cars/proposals/Ccj44rzUxSGxYtojj3xgcFqg4AkQFUcUqxRhxavZD6uP"
+  }
+ ],
+ "sources": [
+  "https://metadao.fi/companies/ripcars",
+  "https://www.01resolved.com/rip-cars/overview",
+  "https://www.01resolved.com/ai/projects/rip-cars.md",
+  "https://app.dealroom.co/companies/rip_cars",
+  "https://01resolved.com/research/ownership-coin-monthly-research-report-august-2026/"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

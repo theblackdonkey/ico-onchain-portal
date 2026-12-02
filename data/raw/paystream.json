@@ -1,0 +1,94 @@
+{
+ "slug": "paystream",
+ "name": "Paystream",
+ "token_symbol": "PAYS",
+ "summary_pt": "A Paystream era um protocolo de empréstimos e liquidez na Solana com matching peer-to-peer e provisão de liquidez alavancada. Levantou US$ 750 mil na MetaDAO em outubro de 2025 (US$ 6,1 milhões comprometidos); após vários pivôs, um mercado de decisão aprovou em setembro de 2026 encerrar as operações e liquidar o tesouro.",
+ "summary_en": "Paystream was a Solana lending and liquidity protocol with peer-to-peer matching and leveraged LP. It raised $750K on MetaDAO in October 2025 ($6.1M committed); after several pivots, a decision market in September 2026 approved ceasing operations and liquidating the treasury.",
+ "category": "DeFi",
+ "website": "https://paystream.finance/",
+ "x_handle": "paystreamlabs",
+ "founders": [
+  {
+   "name": "Maushish Yadav",
+   "role": "Founder",
+   "x_or_linkedin": "https://linkedin.com/in/maushishyadav"
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO",
+ "launchpad_url": "https://icodrops.com/paystream/",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2025-10-23",
+ "sale_end": "2025-10-27",
+ "tge_date": "2025-10-27",
+ "raise_target_usd": 550000,
+ "raise_amount_usd": 750000,
+ "sale_price_usd": 0.075,
+ "fdv_at_sale_usd": 1856435.62,
+ "tokens_sold": 10000000,
+ "total_supply": 24752475,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 40.4,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 11.72,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 47.88,
+   "vesting": "Performance package (11.85M PAYS): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2027-04-20"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (11.85M PAYS) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2027-04-20.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $6,149,247; contributors: 1,837.",
+ "dao_url": "https://www.01resolved.com/paystream/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "paystream",
+ "contract_address": "PAYZP1W3UmdEsNLJwmH61TNqACYJTvhXy8SCN4Tmeta",
+ "current_status": "liquidated",
+ "timeline": [
+  {
+   "date": "2025-10-23",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://icodrops.com/paystream/"
+  },
+  {
+   "date": "2025-10-27",
+   "event": "Sale closes: $6,149,247 committed by 1,837 wallets, $750,000 accepted at $0.075 per token",
+   "source_url": "https://www.01resolved.com/paystream/overview"
+  },
+  {
+   "date": "2026-01-19",
+   "event": "Decision market approved: PAYS $225k Buyback",
+   "source_url": "https://www.01resolved.com/paystream/proposals/7nBSHmeTi2KXZMYmcynZVNm38KvaLP7FUuGSsU7nxG17"
+  },
+  {
+   "date": "2026-05-29",
+   "event": "Decision market approved: Restructure Paystream",
+   "source_url": "https://www.01resolved.com/paystream/proposals/2VmEeSdSfwDBWUYHH61iJCz8TwdmEqhTSmXWBgpHrWzN"
+  },
+  {
+   "date": "2026-09-08",
+   "event": "Decision market approved: Liquidate Paystream",
+   "source_url": "https://www.01resolved.com/paystream/proposals/7dDZKPT7RG8W8pm2sejwzDBbSP8iR7jHq4Kh1ch4TVJS"
+  }
+ ],
+ "sources": [
+  "https://icodrops.com/paystream/",
+  "https://www.01resolved.com/paystream/overview",
+  "https://www.01resolved.com/ai/projects/paystream.md",
+  "https://docs.paystream.finance/paystream-dao",
+  "https://cryptopress.site/articles/unruggable-icos-metadao-and-the-5-million-exemption/"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

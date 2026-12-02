@@ -1,0 +1,123 @@
+{
+ "slug": "mtncapital",
+ "name": "mtnCapital",
+ "token_symbol": "MTN",
+ "summary_pt": "O mtnCapital foi o primeiro fundo de investimento governado por futarquia, criado pela comunidade mtndao para investir no ecossistema Solana. Foi também o primeiro ICO da MetaDAO (abril de 2025, cerca de US$ 5,8 milhões), mas, sem executar investimentos, os detentores aprovaram em setembro de 2025 o resgate do tesouro em USDC.",
+ "summary_en": "mtnCapital was the first futarchy-governed investment fund, created by the mtndao community to deploy capital into the Solana ecosystem. It was MetaDAO's first ICO (April 2025, about $5.8M), but after failing to execute investments, holders approved redeeming the treasury for USDC in September 2025.",
+ "category": "other",
+ "website": "https://www.mtncapital.xyz/",
+ "x_handle": "mtndao",
+ "founders": [
+  {
+   "name": "Edgar Pavlovsky",
+   "role": "Co-founder (mtnDAO); founder and former CEO of marginfi",
+   "x_or_linkedin": "https://x.com/edgarpavlovsky"
+  },
+  {
+   "name": "Barrett Williams",
+   "role": "Co-founder (mtnDAO)",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO",
+ "launchpad_url": "https://metadao.fi/companies/mtncapital",
+ "sale_type": "futarchy raise (uncapped USDC commitment; price set by total raised)",
+ "sale_start": "2025-04-02",
+ "sale_end": "2025-04-09",
+ "tge_date": "2025-04-09",
+ "raise_target_usd": 0,
+ "raise_amount_usd": 5758964,
+ "sale_price_usd": 0.5758964,
+ "fdv_at_sale_usd": 7429004.24,
+ "tokens_sold": 10000000,
+ "total_supply": 12899897,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 77.52,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 22.48,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  }
+ ],
+ "vesting_summary": "All tokens issued to sale participants and liquidity at launch; no team allocation recorded on 01Resolved.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $5,758,964; contributors: 1,930.",
+ "dao_url": "https://www.01resolved.com/mtncapital/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": null,
+ "contract_address": "mtnc7NNSpAJuvYNmayXU63WhWZGgFzwQ2yeYWqemeta",
+ "current_status": "liquidated",
+ "timeline": [
+  {
+   "date": "2025-04-02",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://metadao.fi/companies/mtncapital"
+  },
+  {
+   "date": "2025-04-09",
+   "event": "Sale closes: $5,758,964 committed by 1,930 wallets, $5,758,964 accepted at $0.5758964 per token",
+   "source_url": "https://www.01resolved.com/mtncapital/overview"
+  },
+  {
+   "date": "2025-04-28",
+   "event": "Decision market rejected: Should mtnCapital Deploy $4M Idle USDC",
+   "source_url": "https://www.01resolved.com/mtncapital/proposals/68auBXt4sVbs23SZLW8DzJFJBwRVMDEKhWXQ9a9Ar2X7"
+  },
+  {
+   "date": "2025-05-04",
+   "event": "Decision market rejected: Should mtnCap invest $200k into Menace Finance?",
+   "source_url": "https://www.01resolved.com/mtncapital/proposals/3hhWb9eWaGmPPaCJ8TCb9ZEyogpJT9NXNmPWL3YsFuyh"
+  },
+  {
+   "date": "2025-05-07",
+   "event": "Decision market approved: Bid up $MTN to NAV?",
+   "source_url": "https://www.01resolved.com/mtncapital/proposals/25bHitCexf2zbPXifqsANgEX28V5Bhn3HzK85zPVJ73n"
+  },
+  {
+   "date": "2025-06-06",
+   "event": "Decision market approved: Buyback MTN with 1.5M USDC?",
+   "source_url": "https://www.01resolved.com/mtncapital/proposals/CV5gPgHMyJQV3a9m5FZnAxvRXsAn65dMScsANTCydHrX"
+  },
+  {
+   "date": "2025-06-20",
+   "event": "Decision market rejected: Buy $1M RAY OTC at Discounted Terms?",
+   "source_url": "https://www.01resolved.com/mtncapital/proposals/H2ZD9qpixYRLLDtSaSyN7GaMX3jLWwVLwHPmyxPbJGQw"
+  },
+  {
+   "date": "2025-08-01",
+   "event": "Decision market rejected: Allocate 250k USDC to invest at mtndao?",
+   "source_url": "https://www.01resolved.com/mtncapital/proposals/xgWF4u76zLFE8z2KN8VYLxWYanEB836K9fVqe8uF35j"
+  },
+  {
+   "date": "2025-09-05",
+   "event": "Decision market approved: Redeem MTN for Treasury?",
+   "source_url": "https://www.01resolved.com/mtncapital/proposals/DMvjMUJ9ePr9NYJjzMemJqVzWqyz1SECxWHpDtRXgbJ"
+  },
+  {
+   "date": "2025-09-05",
+   "event": "Treasury moved into a redemption contract; MTN redeemable for USDC (fund wound down)",
+   "source_url": "https://metadao.fi/decisions/mtn-007"
+  }
+ ],
+ "sources": [
+  "https://metadao.fi/companies/mtncapital",
+  "https://www.01resolved.com/mtncapital/overview",
+  "https://www.01resolved.com/ai/projects/mtncapital.md",
+  "https://metadao.fi/decisions/mtn-007",
+  "https://cryptopress.site/articles/unruggable-icos-metadao-and-the-5-million-exemption/",
+  "http://www.rootdata.com/projects/detail/mtnCapital?k=MTczNjE%3D",
+  "https://solanafloor.com/news/mtn-capital-raises-5-7-m-to-bootstrap-futarchy-investment-dao",
+  "https://app.blockworks.com/report/meta-dao-self-enforced-tokenholder-rights",
+  "https://linkedin.com/in/edgarpavlovsky"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

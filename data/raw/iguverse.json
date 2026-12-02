@@ -1,0 +1,112 @@
+{
+ "slug": "iguverse",
+ "name": "IguVerse",
+ "token_symbol": "IGU",
+ "summary_pt": "IguVerse é um app GameFi/SocialFi que transforma fotos de pets em NFTs gerados por IA. Fez IDO na DAO Maker em fevereiro de 2023 a US$ 0,08 por IGU. O token principal (IGU) não aparece mais entre os ativos ativos do CoinGecko.",
+ "summary_en": "IguVerse is a GameFi/SocialFi app that turns pet photos into AI-generated NFTs. It held its IDO on DAO Maker in February 2023 at $0.08 per IGU. The main IGU token no longer appears among CoinGecko active assets.",
+ "category": "gaming",
+ "website": "https://iguverse.com",
+ "x_handle": "iguverse",
+ "founders": [
+  {
+   "name": "Andriy Tkachiv",
+   "role": "Co-founder & CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Alex Kalinkov",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "BNB Chain",
+ "token_chains": [
+  "BNB Chain"
+ ],
+ "launchpad": "DAO Maker",
+ "launchpad_url": "https://daomaker.com/company/iguverse",
+ "sale_type": "fixed price",
+ "sale_start": null,
+ "sale_end": "2023-02-14",
+ "tge_date": "2023-02-16",
+ "raise_target_usd": null,
+ "raise_amount_usd": 150000,
+ "sale_price_usd": 0.08,
+ "fdv_at_sale_usd": null,
+ "tokens_sold": 1880000,
+ "total_supply": 400000000,
+ "tokenomics": [
+  {
+   "bucket": "In-game economy",
+   "pct": 25,
+   "vesting": null
+  },
+  {
+   "bucket": "Treasury & ecosystem",
+   "pct": 24.5,
+   "vesting": null
+  },
+  {
+   "bucket": "Private round",
+   "pct": 18,
+   "vesting": "5% TGE, 1m cliff, 12m linear"
+  },
+  {
+   "bucket": "Team",
+   "pct": 12.5,
+   "vesting": null
+  },
+  {
+   "bucket": "Strategic reserve",
+   "pct": 9.53,
+   "vesting": null
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 5,
+   "vesting": null
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 4.96,
+   "vesting": null
+  },
+  {
+   "bucket": "IDO DAO Maker",
+   "pct": 0.47,
+   "vesting": "20% TGE, 12m linear"
+  },
+  {
+   "bucket": "IDO Gate.io",
+   "pct": 0.04,
+   "vesting": "No lock-up"
+  }
+ ],
+ "vesting_summary": "DAO Maker IDO: 20% at TGE, 12 months linear. Total supply inferred from 72M IGU = 18% (ICO Drops / whitepaper).",
+ "governance_type": "foundation",
+ "governance_notes": "Company-led.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": null,
+ "contract_address": "0x201bc9f242f74c47bbd898a5dc99cdcd81a21943",
+ "current_status": "unknown",
+ "timeline": [
+  {
+   "date": "2023-02-14",
+   "event": "DAO Maker IDO ends",
+   "source_url": "https://icodrops.com/iguverse/"
+  },
+  {
+   "date": "2023-02-16",
+   "event": "TGE",
+   "source_url": "https://icodrops.com/iguverse/"
+  }
+ ],
+ "sources": [
+  "https://icodrops.com/iguverse/",
+  "https://whitepaper.iguverse.com/tokenomics/igu/token-distribution",
+  "https://www.coindesk.com/price/igu"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "low"
+}

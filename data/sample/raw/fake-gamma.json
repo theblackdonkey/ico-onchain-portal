@@ -1,0 +1,43 @@
+{
+  "_fake": true,
+  "x_handle": "@fake",
+  "website": "https://example.com",
+  "coingecko_id": null,
+  "contract_address": null,
+  "dao_url": null,
+  "last_verified": "2026-12-01",
+  "confidence": "low",
+  "sources": [
+    "https://example.com/fake"
+  ],
+  "slug": "fake-gamma",
+  "name": "[FAKE] Gamma Labs",
+  "token_symbol": "GAMMA",
+  "category": "Infraestrutura",
+  "chain": "Base",
+  "token_chains": [
+    "Base"
+  ],
+  "launchpad": null,
+  "launchpad_url": null,
+  "sale_type": "Venda direta (sem launchpad)",
+  "summary_pt": "REGISTRO FICTÍCIO. Projeto sem dados de preço e vários campos vazios, para testar estados vazios da interface.",
+  "summary_en": "FAKE RECORD. No price data and many empty fields, to test UI empty states.",
+  "founders": [],
+  "sale_start": "2023-08-01",
+  "sale_end": null,
+  "tge_date": null,
+  "raise_target_usd": null,
+  "raise_amount_usd": 3000000,
+  "sale_price_usd": null,
+  "fdv_at_sale_usd": null,
+  "tokens_sold": null,
+  "total_supply": null,
+  "tokenomics": [],
+  "vesting_summary": null,
+  "governance_type": "foundation",
+  "governance_notes": null,
+  "treasury_controlled_by_dao": false,
+  "current_status": "Inativo",
+  "timeline": []
+}

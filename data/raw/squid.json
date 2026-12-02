@@ -1,0 +1,113 @@
+{
+ "slug": "squid",
+ "name": "Squid",
+ "token_symbol": "QUID",
+ "summary_pt": "Squid é um roteador de swaps e liquidez cross-chain construído sobre a Axelar. Vendeu QUID em julho de 2026 via Kraken Launch e Legion: 5% da oferta a US$ 0,045 (FDV de US$ 45 milhões), com teto de US$ 2,25 milhões. Recebeu US$ 26,7 milhões em compromissos (11,9x).",
+ "summary_en": "Squid is a cross-chain swap and liquidity router built on Axelar. It sold QUID in July 2026 via Kraken Launch and Legion: 5% of supply at $0.045 ($45M FDV), $2.25M hard cap, with $26.7M committed (11.9x).",
+ "category": "infra",
+ "website": "https://www.squidrouter.com/",
+ "x_handle": "squidrouter",
+ "founders": [
+  {
+   "name": "Fig",
+   "role": "Co-founder",
+   "x_or_linkedin": "https://x.com/ecdsafu"
+  },
+  {
+   "name": "Christina (\"Xtina\")",
+   "role": "Co-founder (growth and operations)",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Koda",
+   "role": "Co-founder (engineering lead)",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Base",
+ "token_chains": [
+  "Base"
+ ],
+ "launchpad": "Kraken Launch + Legion",
+ "launchpad_url": "https://www.kraken.com/launch/squid",
+ "sale_type": "fixed price, merit-based allocation",
+ "sale_start": "2026-06-30",
+ "sale_end": "2026-07-03",
+ "tge_date": null,
+ "raise_target_usd": 2250000,
+ "raise_amount_usd": 2250000,
+ "sale_price_usd": 0.045,
+ "fdv_at_sale_usd": 45000000,
+ "tokens_sold": 50000000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Investors",
+   "pct": 30.39,
+   "vesting": "0% at TGE; 12-month cliff with 25% unlock, then linear to month 24"
+  },
+  {
+   "bucket": "Team & advisors",
+   "pct": 23.95,
+   "vesting": "0% at TGE; 12-month cliff with 25% unlock, then linear to month 36"
+  },
+  {
+   "bucket": "Foundation treasury",
+   "pct": 23.16,
+   "vesting": "10% at TGE; remainder linear over 36 months"
+  },
+  {
+   "bucket": "Strategic partners",
+   "pct": 10,
+   "vesting": "0% at TGE; 12-month cliff with 25% unlock, then linear to month 36"
+  },
+  {
+   "bucket": "Ecosystem growth",
+   "pct": 7.5,
+   "vesting": "About 93% at TGE (70M); 5M linear over months 1-12 for year-1 staking"
+  },
+  {
+   "bucket": "Public sale (Kraken Launch + Legion)",
+   "pct": 5,
+   "vesting": "100% unlocked at TGE"
+  }
+ ],
+ "vesting_summary": "Fixed supply of 1B QUID, no further minting. Public sale 100% unlocked at TGE; investors, team and strategic partners have a 12-month cliff (25% unlock) with no TGE unlock, followed by linear vesting enforced on-chain.",
+ "governance_type": "multisig",
+ "governance_notes": "No lançamento, a governança é limitada a sinalização comunitária não vinculante; upgrades do protocolo são geridos por um Security Council (multisig 3 de 5) e a tesouraria da Fundação por outro multisig 3 de 5. Votação on-chain vinculante, ponderada por $QUID em stake, está prevista a partir do 4º trimestre de 2026 (não verificada).",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "squid-3",
+ "contract_address": "0x1a44233fae8d50f1aeb3a5d58dd426ff4814cb53",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-06-30",
+   "event": "Public sale opens",
+   "source_url": "https://www.squidrouter.com/blog/quid-public-sale-recap"
+  },
+  {
+   "date": "2026-07-03",
+   "event": "Sale closes 11.9x oversubscribed",
+   "source_url": "https://www.squidrouter.com/blog/quid-public-sale-recap"
+  },
+  {
+   "date": "2026-07-10",
+   "event": "Recap published; TGE planned Q3 2026",
+   "source_url": "https://www.squidrouter.com/blog/quid-public-sale-recap"
+  }
+ ],
+ "sources": [
+  "https://www.squidrouter.com/blog/quid-public-sale-recap",
+  "https://www.squidrouter.com/blog/quid-sale-terms-tokenomics",
+  "https://www.kraken.com/launch/squid",
+  "https://www.squidrouter.com/squid-token-sale-disclosures.pdf",
+  "https://api.coingecko.com/api/v3/coins/squid-3",
+  "https://docs.squidrouter.com/usdquid-token/quid-token/quid-utility",
+  "https://www.squidrouter.com/about",
+  "https://www.squidrouter.com/blog/state-of-squid"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium",
+ "_collector": "curated"
+}

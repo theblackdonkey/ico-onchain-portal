@@ -1,0 +1,104 @@
+{
+ "slug": "omnipair",
+ "name": "Omnipair",
+ "token_symbol": "OMFG",
+ "summary_pt": "O Omnipair é um protocolo imutável de empréstimo e trading com margem sem oráculos nem listas de ativos, baseado num AMM generalizado que une swaps e crédito no mesmo pool. Foi o segundo ICO da MetaDAO, em julho de 2025, levantando cerca de US$ 1,12 milhão de 322 carteiras.",
+ "summary_en": "Omnipair is an immutable, oracle-less protocol for permissionless lending and margin trading, built on a Generalized AMM that unifies swaps and borrowing in one pool. It was MetaDAO's second ICO, raising about $1.12M from 322 wallets in July 2025.",
+ "category": "DeFi",
+ "website": "https://omnipair.fi",
+ "x_handle": "omnipair",
+ "founders": [
+  {
+   "name": "Rakka (pseudonym)",
+   "role": "Founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO",
+ "launchpad_url": "https://metadao.com/companies/omnipair",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2025-07-21",
+ "sale_end": "2025-07-28",
+ "tge_date": "2025-07-28",
+ "raise_target_usd": 300000,
+ "raise_amount_usd": 1118102,
+ "sale_price_usd": 0.1118102,
+ "fdv_at_sale_usd": 1341776.07,
+ "tokens_sold": 10000000,
+ "total_supply": 12000480,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 83.33,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 16.67,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. No team performance package recorded at launch on 01Resolved.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $1,118,102; contributors: 322.",
+ "dao_url": "https://www.01resolved.com/omnipair/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "omnipair",
+ "contract_address": "omfgRBnxHsNJh6YeGbGAmWenNkenzsXyBXm3WDhmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-07-21",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://metadao.com/companies/omnipair"
+  },
+  {
+   "date": "2025-07-28",
+   "event": "Sale closes: $1,118,102 committed by 322 wallets, $1,118,102 accepted at $0.1118102 per token",
+   "source_url": "https://www.01resolved.com/omnipair/overview"
+  },
+  {
+   "date": "2025-10-06",
+   "event": "Decision market approved: OMFG-001 - Increase Allowance To 50k/mo?",
+   "source_url": "https://www.01resolved.com/omnipair/proposals/8JqhQuZN52iiGirwrs6gamckBUCTLohhRjr2UpXL9CET"
+  },
+  {
+   "date": "2025-11-03",
+   "event": "Decision market approved: OMFG-002 - Fund Omnipair Security Audits?",
+   "source_url": "https://www.01resolved.com/omnipair/proposals/Eo4WZMiU6UHwxDh3Tn6ygX5Pmr5xMWeR1bYL1CSqhY1j"
+  },
+  {
+   "date": "2026-02-19",
+   "event": "Decision market approved: OMFG-003 Migrate To V0.6",
+   "source_url": "https://www.01resolved.com/omnipair/proposals/3zsLbaVTYkJb7a4ETyxLeedemkrFkFi3MiJketcRNXDS"
+  },
+  {
+   "date": "2026-03-16",
+   "event": "Decision market approved: OMFG-004 Strategic Ecosystem Investment",
+   "source_url": "https://www.01resolved.com/omnipair/proposals/8WcHZ6U5PPa98xwXwKJxNKAhgKNdYMrwoUSpEyMdSww9"
+  },
+  {
+   "date": "2026-05-08",
+   "event": "Decision market approved: OMFG-005: Strategic Raise via OTC Sale at a premium or higher",
+   "source_url": "https://www.01resolved.com/omnipair/proposals/B8LxDoqY4irmCLYxYskPdF24vGfETsX56NBoMYtXfu9c"
+  },
+  {
+   "date": "2026-09-20",
+   "event": "Decision market approved: Convert up to $130,000 of Omnipair Treasury USDC to USDv",
+   "source_url": "https://www.01resolved.com/omnipair/proposals/4oueUQbiTSm2UnqrjKyCJo4Lw4xGmByBirq2qbG9u3F9"
+  }
+ ],
+ "sources": [
+  "https://metadao.com/companies/omnipair",
+  "https://www.01resolved.com/omnipair/overview",
+  "https://www.01resolved.com/ai/projects/omnipair.md",
+  "https://www.rootdata.com/projects/detail/omnipair?k=MTg5MzI%3D",
+  "https://cryptopress.site/articles/unruggable-icos-metadao-and-the-5-million-exemption/"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

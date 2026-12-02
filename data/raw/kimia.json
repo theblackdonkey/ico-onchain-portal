@@ -1,0 +1,93 @@
+{
+ "slug": "kimia",
+ "name": "Kimia",
+ "token_symbol": "KIMIA",
+ "summary_pt": "A Kimia é um protocolo de renda fixa nativo da Solana que combina uma bolsa de perpétuos, um cofre de rendimento delta-neutro e uma camada de tokenização. Levantou US$ 60 mil na Futardio em agosto de 2026, com US$ 727 mil comprometidos.",
+ "summary_en": "Kimia is a Solana-native fixed-income protocol combining a perps exchange, a delta-neutral yield vault and a tokenization layer. It raised $60K on Futardio in August 2026 against $727K committed.",
+ "category": "DeFi",
+ "website": "https://kimia.live/",
+ "x_handle": "KimiaProtocol",
+ "founders": [
+  {
+   "name": "Tanmay",
+   "role": "Engineering",
+   "x_or_linkedin": "https://x.com/tanmayy4l"
+  },
+  {
+   "name": "Debanjan",
+   "role": "Product",
+   "x_or_linkedin": "https://x.com/DebanjannnYaps"
+  },
+  {
+   "name": "Abhirup",
+   "role": "Ops",
+   "x_or_linkedin": "https://x.com/AbhirupTweetOn"
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "Futardio / Backable (MetaDAO permissionless)",
+ "launchpad_url": "https://backable.biz/raises/FwCDgK9C8mjWr7wULPFzEv4QBt6koTnMQrKTC45TxWAk",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-08-01",
+ "sale_end": "2026-08-05",
+ "tge_date": "2026-08-05",
+ "raise_target_usd": 60000,
+ "raise_amount_usd": 60000,
+ "sale_price_usd": 0.006,
+ "fdv_at_sale_usd": 154800.0,
+ "tokens_sold": 10000000,
+ "total_supply": 25800000,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 38.76,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 11.24,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 50,
+   "vesting": "Performance package (12.9M KIMIA): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2028-01-27"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (12.9M KIMIA) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2028-01-27.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $727,114; contributors: 58.",
+ "dao_url": "https://www.01resolved.com/kimia/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": null,
+ "contract_address": "BGLJaGukwopAFUaVC9iJNqMYEeKwRf3LK65NttPVmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-08-01",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://backable.biz/raises/FwCDgK9C8mjWr7wULPFzEv4QBt6koTnMQrKTC45TxWAk"
+  },
+  {
+   "date": "2026-08-05",
+   "event": "Sale closes: $727,114 committed by 58 wallets, $60,000 accepted at $0.006 per token",
+   "source_url": "https://www.01resolved.com/kimia/overview"
+  },
+  {
+   "date": "2026-08-22",
+   "event": "Decision market rejected: Authorizes the orderly liquidation of the Kimia treasury and the return of IP to the original owners",
+   "source_url": "https://www.01resolved.com/kimia/proposals/Bb8gWoduPTsZ1Jqg2qazvgQq87xTaf1TyshjnWkEfSPY"
+  }
+ ],
+ "sources": [
+  "https://backable.biz/raises/FwCDgK9C8mjWr7wULPFzEv4QBt6koTnMQrKTC45TxWAk",
+  "https://www.01resolved.com/kimia/overview",
+  "https://www.01resolved.com/ai/projects/kimia.md",
+  "https://backable.biz/raises/FwCDgK9C8mjWr7wULPFzEv4QBt6koTnMQrKTC45TxWAk/agents.md"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

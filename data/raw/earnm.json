@@ -1,0 +1,103 @@
+{
+ "slug": "earnm",
+ "name": "Earn'M",
+ "token_symbol": "EARNM",
+ "summary_pt": "Earn'M é um app de recompensas mobile (mystery boxes) que paga usuários em tokens. Fez IDO na Polkastarter em novembro de 2024 (US$ 200 mil a US$ 0,01) e também no ChainGPT Pad e outros pads. O token caiu cerca de 99,5% desde a venda.",
+ "summary_en": "Earn'M is a mobile rewards app (mystery boxes) that pays users in tokens. It held a Polkastarter IDO in November 2024 ($200K at $0.01), plus ChainGPT Pad and other pads. The token is down about 99.5% since the sale.",
+ "category": "consumer",
+ "website": null,
+ "x_handle": null,
+ "founders": [
+  {
+   "name": "Dan Novaes",
+   "role": "Co-founder & CEO (Mode Mobile / EARN'M)",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Kiran Panesar",
+   "role": "Co-founder & CTO (Mode Mobile / EARN'M)",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": null,
+ "token_chains": [],
+ "launchpad": "Polkastarter",
+ "launchpad_url": "https://polkastarter.com/projects/earnm",
+ "sale_type": "fixed price",
+ "sale_start": null,
+ "sale_end": "2024-11-01",
+ "tge_date": "2024-12-19",
+ "raise_target_usd": null,
+ "raise_amount_usd": 200000,
+ "sale_price_usd": 0.01,
+ "fdv_at_sale_usd": 50000000,
+ "tokens_sold": 20000000,
+ "total_supply": 5000000000,
+ "tokenomics": [
+  {
+   "bucket": "Early Backers",
+   "pct": 35,
+   "vesting": "1.5% at TGE, 2-month cliff, 10 months linear"
+  },
+  {
+   "bucket": "User Rewards",
+   "pct": 20,
+   "vesting": "Distributed via Mystery Boxes / Fractal Box protocol over time"
+  },
+  {
+   "bucket": "Team & Advisors",
+   "pct": 15,
+   "vesting": "12-month cliff, 24 months linear"
+  },
+  {
+   "bucket": "Marketing",
+   "pct": 10,
+   "vesting": "10% at TGE, 2-month cliff, 9 months linear"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 10,
+   "vesting": "Not specified"
+  },
+  {
+   "bucket": "Node Airdrops",
+   "pct": 10,
+   "vesting": "20% at TGE, 24 months linear"
+  }
+ ],
+ "vesting_summary": "Fixed 5B EARNM. Early backers 1.5% at TGE, 2-month cliff, 10 months linear; team and advisors 12-month cliff + 24 months linear; marketing 10% at TGE + 2-month cliff + 9 months; node airdrops 20% at TGE + 24 months. Public sale rounds (Polkastarter, ChainGPT Pad): ChainGPT Pad round 12.5% at TGE, 1-month cliff, 6 months linear.",
+ "governance_type": "foundation",
+ "governance_notes": "Company-led.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": null,
+ "contract_address": null,
+ "current_status": "unknown",
+ "timeline": [
+  {
+   "date": "2024-11-01",
+   "event": "Polkastarter IDO ends",
+   "source_url": "https://icodrops.com/earnm/"
+  },
+  {
+   "date": "2024-12-18",
+   "event": "ChainGPT Pad IDO ends",
+   "source_url": "https://icodrops.com/earnm/"
+  },
+  {
+   "date": "2024-12-19",
+   "event": "TGE",
+   "source_url": "https://icodrops.com/earnm/"
+  }
+ ],
+ "sources": [
+  "https://icodrops.com/earnm/",
+  "https://coinlaunch.space/launchpads/polkastarter/",
+  "https://app.tokenomics.com/tokenomics/earnm",
+  "https://legacy.earnm.com/tokenomics",
+  "https://www.sec.gov/Archives/edgar/data/1748441/000164117225024991/ex-99.pdf",
+  "https://cryptototem.com/earn%27m-earnm/"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "low"
+}

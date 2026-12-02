@@ -1,0 +1,91 @@
+{
+ "slug": "shutter",
+ "name": "Shutter Network",
+ "token_symbol": "SHU",
+ "summary_pt": "Shutter é um protocolo anti-MEV baseado em criptografia de limiar (threshold encryption), usado para mempools criptografadas e votação blindada. O Shutter DAO 0x36 vendeu SHU em um LBP na Fjord Foundry em fevereiro de 2024, arrecadando 8,31 milhões de USDC de quase 2 mil participantes. O DAO controla a tesouraria e decidiu por votação toda a operação do LBP.",
+ "summary_en": "Shutter is an anti-MEV protocol based on threshold encryption, used for encrypted mempools and shielded voting. Shutter DAO 0x36 sold SHU through a Fjord Foundry LBP in February 2024, raising 8.31M USDC from nearly 2,000 participants. The DAO controls the treasury and approved the LBP through governance votes.",
+ "category": "infra",
+ "website": "https://shutter.network",
+ "x_handle": "ShutterNetwork",
+ "founders": [
+  {
+   "name": "Luis Bezzenberger",
+   "role": "Founder of Shutter Network (incubated by brainbot gmbh)",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum",
+  "Gnosis",
+  "Optimism",
+  "Base"
+ ],
+ "launchpad": "Fjord Foundry",
+ "launchpad_url": "https://blog.shutter.network/shutter-dao-0x36-deploys-liquidity-bootstrapping-pool-on-fjord-foundry/",
+ "sale_type": "LBP",
+ "sale_start": "2024-02-21",
+ "sale_end": "2024-02-25",
+ "tge_date": null,
+ "raise_target_usd": 2000000,
+ "raise_amount_usd": 8310000,
+ "sale_price_usd": 0.222,
+ "fdv_at_sale_usd": null,
+ "tokens_sold": null,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Shutter DAO treasury / reserve",
+   "pct": 58,
+   "vesting": "Controlled by Shutter DAO 0x36; about 10% of supply earmarked for future airdrops; 40M SHU seeded the Feb 2024 LBP"
+  },
+  {
+   "bucket": "SPT holders (incl. brainbot 15%, external financial contributors 7%)",
+   "pct": 22,
+   "vesting": "Per community forum summary: 10% unlocked 18 Mar 2024, rest linear over 2 years"
+  },
+  {
+   "bucket": "Early community members (incl. team 10%, other contributors/users 10%)",
+   "pct": 20,
+   "vesting": "Per community forum summary: 10% unlocked 18 Mar 2024, rest linear over 2 years"
+  }
+ ],
+ "vesting_summary": "Fixed supply of 1B SHU. Genesis allocation (official blog): ~58% DAO reserve, 22% to SPT holders, ~20% to early community members; the split of the 22% and 20% comes from a community forum thread. Per that thread most insider/investor allocations unlocked 10% on 18 Mar 2024 and the remainder linearly over 2 years (not an official statement).",
+ "governance_type": "token_voting",
+ "governance_notes": "Shutter DAO 0x36 governs with SHU token voting; LBP creation and funding, market-maker grant and Uniswap liquidity were approved via DAO proposals.",
+ "dao_url": "https://shutternetwork.discourse.group/",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "shutter",
+ "contract_address": "0xe485e2f1bab389c08721b291f6b59780fec83fd7",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2024-01-24",
+   "event": "Forum proposal to launch an LBP on Fjord Foundry",
+   "source_url": "https://shutternetwork.discourse.group/t/proposal-to-launch-a-liquidity-bootstrapping-pool-on-fjord-foundry/200/4"
+  },
+  {
+   "date": "2024-02-21",
+   "event": "LBP goes live on Fjord Foundry",
+   "source_url": "https://blog.shutter.network/shutter-dao-0x36-liquidity-bootstrapping-pool-is-live/"
+  },
+  {
+   "date": "2024-02-28",
+   "event": "LBP results: 8.31M USDC raised, US$12.01M volume, 1,996 participants",
+   "source_url": "https://blog.shutter.network/liquidity-bootstrapping-pool-by-shutter-dao-0x36-has-closed-the-numbers/"
+  }
+ ],
+ "sources": [
+  "https://blog.shutter.network/liquidity-bootstrapping-pool-by-shutter-dao-0x36-has-closed-the-numbers/",
+  "https://blog.shutter.network/shutter-dao-0x36-liquidity-bootstrapping-pool-is-live/",
+  "https://shutternetwork.discourse.group/t/proposal-to-unpause-shu-and-create-fund-the-lbp/266",
+  "https://www.coingecko.com/en/coins/shutter",
+  "https://blog.shutter.network/a-proposed-blueprint-for-launching-a-shutter-dao/",
+  "https://shutternetwork.discourse.group/t/aggressive-shu-emissions/347",
+  "https://discuss.octant.app/t/shielded-voting-by-shutter-network/175",
+  "https://eigenphi.substack.com/p/mev-space-2-offer-builders-cant-refuse",
+  "https://naut.so/projects/shutter"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

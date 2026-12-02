@@ -1,0 +1,127 @@
+{
+ "slug": "almanak",
+ "name": "Almanak",
+ "token_symbol": "ALMANAK",
+ "summary_pt": "Almanak é uma plataforma de finanças quantitativas on-chain com agentes de IA para criar e executar estratégias DeFi. Vendeu tokens na Legion em agosto de 2025 a um FDV de US$ 90 milhões, captando cerca de US$ 2,49 milhões.",
+ "summary_en": "Almanak is an on-chain quant finance platform using AI agents to build and run DeFi strategies. It sold tokens on Legion in August 2025 at a $90M FDV, raising ~$2.49M.",
+ "category": "AI",
+ "website": "https://almanak.co/",
+ "x_handle": "Almanak",
+ "founders": [
+  {
+   "name": "Michael Herzyk (Neo)",
+   "role": "Co-founder & CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Lars Suanet",
+   "role": "Co-founder & CTO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Lukas Napiorkowski (Panluq)",
+   "role": "Co-founder & COO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum",
+  "mantle",
+  "Base",
+  "BNB Chain",
+  "Arbitrum"
+ ],
+ "launchpad": "Legion",
+ "launchpad_url": "https://legion.cc",
+ "sale_type": "fixed price, merit-based",
+ "sale_start": "2025-08-21",
+ "sale_end": "2025-08-28",
+ "tge_date": "2025-12-11",
+ "raise_target_usd": null,
+ "raise_amount_usd": 2489076,
+ "sale_price_usd": 0.09,
+ "fdv_at_sale_usd": 90000000,
+ "tokens_sold": null,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Community",
+   "pct": 33,
+   "vesting": "45% at TGE (Early Participation Rewards), rest linear over 36 months"
+  },
+  {
+   "bucket": "Team",
+   "pct": 21,
+   "vesting": "12-month cliff, linear over 54 months"
+  },
+  {
+   "bucket": "VC Investors",
+   "pct": 20,
+   "vesting": "12-month cliff, linear over 48 months"
+  },
+  {
+   "bucket": "Innovation & Development",
+   "pct": 20,
+   "vesting": "45% at TGE, rest linear over 36 months"
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 1.5,
+   "vesting": "12-month cliff, linear over 48 months"
+  },
+  {
+   "bucket": "Legion Round 2 (public, Aug 2025)",
+   "pct": 2.4,
+   "vesting": "100% at TGE"
+  },
+  {
+   "bucket": "Legion Round 1 (public, Dec 2024)",
+   "pct": 2.1,
+   "vesting": "30% at TGE, rest linear over 24 months with 6-month cliff"
+  }
+ ],
+ "vesting_summary": "Team 12-month cliff + 54-month linear; VC investors and advisors 12-month cliff + 48-month linear; Community and Innovation & Development 45% at TGE then 36-month linear. Legion Round 2 (Aug 2025) sale tokens 100% unlocked at TGE; Round 1 (Dec 2024) 30% at TGE then 24 months linear with 6-month cliff.",
+ "governance_type": null,
+ "governance_notes": "Governança por veALMANAK (lock de ALMANAK) prevista no white paper MiCA: votação on-chain sobre emissões, taxas e tesouraria, com \"governança descentralizada\" no roadmap de março/2026. A plataforma foi descontinuada (sunset) e nenhuma votação ativa foi encontrada em fontes primárias. Tipo mantido como não determinado.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "almanak",
+ "contract_address": "0xdefa1d21c5f1cbeac00eeb54b44c7d86467cc3a3",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-08-21",
+   "event": "Legion round opens",
+   "source_url": "https://almanak.co/almanak-mica-wp-v2.pdf"
+  },
+  {
+   "date": "2025-08-28",
+   "event": "Legion round closes",
+   "source_url": "https://almanak.co/almanak-mica-wp-v2.pdf"
+  },
+  {
+   "date": "2025-12-11",
+   "event": "TGE",
+   "source_url": "https://icodrops.com/almanak/"
+  }
+ ],
+ "sources": [
+  "https://almanak.co/almanak-mica-wp-v2.pdf",
+  "https://app.tokenomics.com/tokenomics/almanak",
+  "https://icodrops.com/almanak/",
+  "https://legion.cc/llms.txt",
+  "https://api.coingecko.com/api/v3/coins/almanak",
+  "https://almanak.co/almanak-mica-wp.pdf",
+  "https://app.almanak.co/staking",
+  "https://almanak.co/almanak-token-economy.pdf",
+  "https://cryptorank.io/price/almanak/vesting",
+  "https://app.tokenomics.com/tokenomics/almanak/unlocks",
+  "https://www.coindesk.com/price/almanak",
+  "https://www.rootdata.com/projects/detail/Almanak?k=NTk4Nw%3D%3D",
+  "https://app.dealroom.co/companies/almanak_1"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "low",
+ "_collector": "curated"
+}

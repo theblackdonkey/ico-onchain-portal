@@ -1,0 +1,106 @@
+{
+ "slug": "uprock",
+ "name": "UpRock",
+ "token_symbol": "UPT",
+ "summary_pt": "A UpRock é uma rede DePIN que usa dispositivos reais em mais de 190 países para coletar dados da web para IA. Lançou o token UPT no LFG da Jupiter em 30 de maio de 2024, primeiro lançamento a usar o Alpha Vault da Meteora (teto de US$ 5 milhões) contra bots, com preço inicial de US$ 0,04 no pool.",
+ "summary_en": "UpRock is a DePIN network using real devices in 190+ countries to gather web data for AI. It launched UPT on Jupiter LFG on May 30, 2024, the first launch to use Meteora's anti-bot Alpha Vault ($5M cap), with a $0.04 initial pool price.",
+ "category": "infra",
+ "website": "https://uprock.com/",
+ "x_handle": "UpRockCom",
+ "founders": [
+  {
+   "name": "Jesse Adams",
+   "role": "Co-Founder",
+   "x_or_linkedin": "https://linkedin.com/in/jesseaaronadams"
+  },
+  {
+   "name": "Tufan Yildirim",
+   "role": "Co-Founder",
+   "x_or_linkedin": "https://linkedin.com/in/tfnyldrm"
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "Jupiter LFG Launchpad",
+ "launchpad_url": "https://vote.jup.ag/proposal/2c2Yg1E9BNQVxqg9ZpB2CTBa4GGT8CoeWH6JN7ZQ5FDw",
+ "sale_type": "DLMM launch pool + Meteora Alpha Vault (pro-rata, capped)",
+ "sale_start": "2024-05-30",
+ "sale_end": "2024-05-30",
+ "tge_date": "2024-05-30",
+ "raise_target_usd": 5000000,
+ "raise_amount_usd": null,
+ "sale_price_usd": 0.04,
+ "fdv_at_sale_usd": null,
+ "tokens_sold": null,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Community",
+   "pct": 50,
+   "vesting": "10% at TGE, then 3 months linear"
+  },
+  {
+   "bucket": "Treasury",
+   "pct": 15,
+   "vesting": null
+  },
+  {
+   "bucket": "Team",
+   "pct": 15,
+   "vesting": "18-month cliff, then 12 months linear; docs describe revenue-based distribution"
+  },
+  {
+   "bucket": "Token launch (Jupiter LFG)",
+   "pct": 10,
+   "vesting": "Alpha Vault tokens vested linearly over ~5.7 days after a ~1.7-day delay"
+  },
+  {
+   "bucket": "Exchanges & market makers",
+   "pct": 5,
+   "vesting": null
+  },
+  {
+   "bucket": "VC & DAO",
+   "pct": 4,
+   "vesting": null
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 1,
+   "vesting": "18-month cliff, then 12 months linear"
+  }
+ ],
+ "vesting_summary": "Max supply 1B UPT. Per Tokenomics.com: community 10% at TGE then 3 months linear; team and advisors 18-month cliff then 12 months linear. A PANews report of Jupiter's announcement gives treasury 10%, VC/DAO/angels 10%, exchanges and market makers 4%; the Tokenomics.com split (which matches CryptoRank) was kept.",
+ "governance_type": null,
+ "governance_notes": "Tipo de governança não determinado: nenhuma fonte primária encontrada documenta uma DAO ou votação on-chain, mas também não afirma sua ausência. Selected by a Jupiter DAO (JUP token) vote for the LFG Launchpad; the Jupiter DAO received 0.75% of the token supply. No onchain DAO governance documented in sources reviewed. raise_target_usd is the Alpha Vault cap; final raised amount not verified.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "uprock",
+ "contract_address": "UPTx1d24aBWuRgwxVnFmX4gNraj3QGFzL3QqBgxtWQG",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2024-04-20",
+   "event": "UpRock places 2nd in LFG voting round #2 (20%)",
+   "source_url": "https://vote.jup.ag/proposal/2c2Yg1E9BNQVxqg9ZpB2CTBa4GGT8CoeWH6JN7ZQ5FDw"
+  },
+  {
+   "date": "2024-05-30",
+   "event": "UPT launches on LFG with first Meteora Alpha Vault",
+   "source_url": "https://solanafloor.com/news/meteoras-alpha-vault-goes-live-to-combat-bots-in-up-rock-upt-launch"
+  }
+ ],
+ "sources": [
+  "https://solanafloor.com/news/meteoras-alpha-vault-goes-live-to-combat-bots-in-up-rock-upt-launch",
+  "https://solanafloor.com/news/up-rocks-upt-token-launches-may-30th-airdrop-checker-goes-live-today",
+  "https://vote.jup.ag/proposal/2c2Yg1E9BNQVxqg9ZpB2CTBa4GGT8CoeWH6JN7ZQ5FDw",
+  "https://app.tokenomics.com/tokenomics/uprock",
+  "https://docs.uprock.com/tokenomics-whitepaper.md",
+  "https://www.panewslab.com/zh/articles/5w3drs1r",
+  "https://www.coincarp.com/currencies/uprock/project-info/"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

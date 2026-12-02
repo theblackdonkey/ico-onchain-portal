@@ -1,0 +1,104 @@
+{
+ "slug": "intuition",
+ "name": "Intuition",
+ "token_symbol": "TRUST",
+ "summary_pt": "Intuition é um protocolo de 'camada de confiança' para dados e reputação verificáveis, voltado a IA e à web. Vendeu TRUST em 2025 na Legion (US$ 900 mil) e na CoinList, onde 2,5% da oferta foi oferecida a US$ 0,075 (com vesting) ou US$ 0,085 (liberado no TGE).",
+ "summary_en": "Intuition is a 'trust layer' protocol for verifiable data and reputation aimed at AI and the web. It sold TRUST in 2025 on Legion ($900K) and on CoinList, where 2.5% of supply was offered at $0.075 (vested) or $0.085 (unlocked at TGE).",
+ "category": "infra",
+ "website": "https://www.intuition.systems/",
+ "x_handle": "0xintuition",
+ "founders": [
+  {
+   "name": "Billy Luedtke",
+   "role": "Founder & CEO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Base"
+ ],
+ "launchpad": "Legion + CoinList",
+ "launchpad_url": "https://coinlist.co/intuition",
+ "sale_type": "fixed price, two options",
+ "sale_start": null,
+ "sale_end": null,
+ "tge_date": "2025-11-05",
+ "raise_target_usd": null,
+ "raise_amount_usd": 900481,
+ "sale_price_usd": 0.075,
+ "fdv_at_sale_usd": 75000000,
+ "tokens_sold": null,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Foundation Treasury",
+   "pct": 20.56,
+   "vesting": "Managed by Intuition Foundation; 12-month cliff then 36 months linear (per Tokenomics.com)"
+  },
+  {
+   "bucket": "Investors",
+   "pct": 20.49,
+   "vesting": "1-year cliff, 2-year linear vest"
+  },
+  {
+   "bucket": "Community & Ecosystem",
+   "pct": 20,
+   "vesting": "Airdrops, grants, liquidity incentives and contributor programs"
+  },
+  {
+   "bucket": "Labs & Strategic Reserves (Intuition Systems Inc.)",
+   "pct": 14.51,
+   "vesting": "12-month cliff then 36 months linear (per Tokenomics.com)"
+  },
+  {
+   "bucket": "Core Contributors",
+   "pct": 14,
+   "vesting": "1-year cliff, 3-year linear vest"
+  },
+  {
+   "bucket": "Additional Ecosystem Incentives",
+   "pct": 7.94,
+   "vesting": "Adaptive reserve for future participation rewards"
+  },
+  {
+   "bucket": "Liquidity & Market Operations",
+   "pct": 2.5,
+   "vesting": "Fully unlocked at TGE (per Tokenomics.com)"
+  }
+ ],
+ "vesting_summary": "Initial supply 1B TRUST. Investors: 1-year cliff + 2-year linear. Core contributors: 1-year cliff + 3-year linear. Labs and Foundation treasury on multi-year locks. Sale: CoinList Option 1 ($0.075) 50% at TGE + 12 months linear, Option 2 ($0.085) fully unlocked; Legion round 5M of 13.33M TRUST at TGE, rest over 24 months.",
+ "governance_type": "hybrid",
+ "governance_notes": "Governança otimista: o multisig de administração (4 de 8) propõe mudanças em contratos, que executam a menos que detentores de veTRUST as vetem (veto exige 50% do poder de voto de veTRUST, janela mínima de 7 dias). O executor é uma DAO Aragon OSx. A Fundação mantém a autoridade sobre parâmetros, tesouraria e administração do token.",
+ "dao_url": "https://www.docs.intuition.systems/docs/intuition-smart-contracts/governance",
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "intuition",
+ "contract_address": "0x6cd905df2ed214b22e0d48ff17cd4200c1c6d8a3",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-06",
+   "event": "Legion community sale ($900,481)",
+   "source_url": "https://legion.cc/llms.txt"
+  },
+  {
+   "date": "2025-11-05",
+   "event": "TRUST launch",
+   "source_url": "https://icodrops.com/intuition/"
+  }
+ ],
+ "sources": [
+  "https://blog.coinlist.co/announcing-the-intuition-token-sale-on-coinlist/",
+  "https://icodrops.com/intuition/",
+  "https://blockworks.com/token-transparency/filing/inuition",
+  "https://chainwire.org/2025/10/29/intuition-launches-mainnet-with-8-5m-to-build-the-trust-layer-for-ai-and-the-internet/",
+  "https://legion.cc/llms.txt",
+  "https://api.coingecko.com/api/v3/coins/intuition",
+  "https://www.docs.intuition.systems/docs/intuition-smart-contracts/governance",
+  "https://medium.com/0xintuition/intuition-trust-tokenomics-17af2ffeb138",
+  "https://app.tokenomics.com/tokenomics/intuition"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "low",
+ "_collector": "curated"
+}

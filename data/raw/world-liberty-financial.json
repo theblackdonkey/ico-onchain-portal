@@ -1,0 +1,107 @@
+{
+ "slug": "world-liberty-financial",
+ "name": "World Liberty Financial",
+ "token_symbol": "WLFI",
+ "summary_pt": "World Liberty Financial é um projeto DeFi ligado à família Trump, emissor da stablecoin USD1, cujo token WLFI é de governança. Vendeu WLFI diretamente em duas rodadas públicas entre outubro de 2024 e março de 2025, a US$ 0,015 e US$ 0,05, totalizando US$ 550 milhões. O token tornou-se negociável em 1º de setembro de 2025, após votação dos detentores.",
+ "summary_en": "World Liberty Financial is a Trump family-linked DeFi project and issuer of the USD1 stablecoin; WLFI is its governance token. It sold WLFI directly in two public rounds from October 2024 to March 2025 at $0.015 and $0.05, raising $550M. WLFI became tradable on September 1, 2025 after a holder vote.",
+ "category": "DeFi",
+ "website": "https://www.worldlibertyfinancial.com/",
+ "x_handle": "worldlibertyfi",
+ "founders": [
+  {
+   "name": "Zach Witkoff",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Zak Folkman",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Chase Herro",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum"
+ ],
+ "launchpad": "direct",
+ "launchpad_url": "https://worldlibertyfinancial.com",
+ "sale_type": "fixed price, two rounds",
+ "sale_start": "2024-10-15",
+ "sale_end": "2025-03-14",
+ "tge_date": "2025-09-01",
+ "raise_target_usd": null,
+ "raise_amount_usd": 550000000,
+ "sale_price_usd": null,
+ "fdv_at_sale_usd": null,
+ "tokens_sold": 25000000000,
+ "total_supply": 100000000000,
+ "tokenomics": [
+  {
+   "bucket": "Token sale (public 25B + other sales ~8.89B)",
+   "pct": 33.893,
+   "vesting": null
+  },
+  {
+   "bucket": "Community growth & incentives",
+   "pct": 32.6,
+   "vesting": null
+  },
+  {
+   "bucket": "Co-founder allocation (DT Marks, AMG, WC Digital Fi)",
+   "pct": 30,
+   "vesting": "Locked, schedule TBD"
+  },
+  {
+   "bucket": "Team and advisors",
+   "pct": 3.507,
+   "vesting": "Locked, schedule TBD"
+  }
+ ],
+ "vesting_summary": "Round 1 at $0.015 (20B tokens), Round 2 at $0.05 (5B tokens). Trading started 2025-09-01 with up to 20% of early-supporter holdings unlockable initially; rest subject to later governance.",
+ "governance_type": "token_voting",
+ "governance_notes": "WLFI holders vote on proposals (e.g., July 2025 vote to make WLFI tradable, ~99.94% yes). Co-founder entities hold a large allocation.",
+ "dao_url": "https://governance.worldlibertyfinancial.com",
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "world-liberty-financial",
+ "contract_address": "0xda5e1988097297dcdc1f90d4dfe7909e847cbef6",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2024-10-15",
+   "event": "Public sale Round 1 opens at $0.015",
+   "source_url": "https://docs.worldlibertyfinancial.com/wlfi-token/tokenomics"
+  },
+  {
+   "date": "2025-03-14",
+   "event": "Round 2 at $0.05 concludes; $550M total",
+   "source_url": "https://www.businesswire.com/news/home/20250317855322/en/Trump-Inspired-World-Liberty-Financial-Closes-%24550-Million-Across-Token-Sales"
+  },
+  {
+   "date": "2025-07-16",
+   "event": "Holders vote to make WLFI tradable",
+   "source_url": "https://www.reuters.com/business/trumps-world-liberty-crypto-tokens-become-tradable-2025-07-16/"
+  },
+  {
+   "date": "2025-09-01",
+   "event": "WLFI begins trading",
+   "source_url": "https://www.reuters.com/business/trumps-world-liberty-token-falls-first-day-trading-2025-09-01/"
+  }
+ ],
+ "sources": [
+  "https://docs.worldlibertyfinancial.com/wlfi-token/tokenomics",
+  "https://www.businesswire.com/news/home/20250317855322/en/Trump-Inspired-World-Liberty-Financial-Closes-%24550-Million-Across-Token-Sales",
+  "https://www.reuters.com/business/trumps-world-liberty-crypto-tokens-become-tradable-2025-07-16/",
+  "https://www.reuters.com/business/trumps-world-liberty-token-falls-first-day-trading-2025-09-01/",
+  "https://governance.worldlibertyfinancial.com/t/proposal-make-wlfi-token-tradable/17772",
+  "https://cointelegraph.com/news/world-liberty-financial-voting-governance-token-tradable",
+  "https://api.coingecko.com/api/v3/coins/world-liberty-financial"
+ ],
+ "last_verified": "2026-12-01",
+ "confidence": "high",
+ "_collector": "curated"
+}

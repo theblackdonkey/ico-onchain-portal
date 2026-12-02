@@ -1,0 +1,108 @@
+{
+ "slug": "futardio-cult",
+ "name": "Futardio Cult",
+ "token_symbol": "FUTARDIO",
+ "summary_pt": "O Futardio Cult se apresenta como a primeira memecoin governada por futarquia e foi o lançamento inaugural da Futardio, o lançador permissionless da MetaDAO, em março de 2026. Levantou US$ 50 mil com US$ 11,4 milhões comprometidos, e o tesouro é usado via propostas de mercado (ex.: parceria com a Blockformer).",
+ "summary_en": "Futardio Cult bills itself as the first futarchy-governed memecoin and was the inaugural launch of Futardio, MetaDAO's permissionless launchpad, in March 2026. It raised $50K against $11.4M committed, with treasury spending decided by decision markets.",
+ "category": "other",
+ "website": null,
+ "x_handle": "thefutardiocult",
+ "founders": [],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "Futardio / Backable (MetaDAO permissionless)",
+ "launchpad_url": "https://backable.biz/raises/3EZBeQPQNHYkxnbrMRXG56DK1QRG8DR7VhYAUyvUFBzK",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-03-03",
+ "sale_end": "2026-03-04",
+ "tge_date": "2026-03-04",
+ "raise_target_usd": 50000,
+ "raise_amount_usd": 50000,
+ "sale_price_usd": 0.005,
+ "fdv_at_sale_usd": 89500.0,
+ "tokens_sold": 10000000,
+ "total_supply": 17900000,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 74.63,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 21.64,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 3.73,
+   "vesting": "Performance package (500K FUTARDIO): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2027-08-26"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (500K FUTARDIO) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2027-08-26.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $11,402,898; contributors: 725.",
+ "dao_url": "https://www.01resolved.com/futardio-cult/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "futardio-cult",
+ "contract_address": "Cbjr1Nvcay3QWDriyRKtokJ7V4PMknesGxeK8z7Zmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-03-03",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://backable.biz/raises/3EZBeQPQNHYkxnbrMRXG56DK1QRG8DR7VhYAUyvUFBzK"
+  },
+  {
+   "date": "2026-03-04",
+   "event": "Sale closes: $11,402,898 committed by 725 wallets, $50,000 accepted at $0.005 per token",
+   "source_url": "https://www.01resolved.com/futardio-cult/overview"
+  },
+  {
+   "date": "2026-03-07",
+   "event": "Decision market approved: FUTARDIO-001 - Omnibus Proposal",
+   "source_url": "https://www.01resolved.com/futardio-cult/proposals/Hw4KF6uZxdu8demt2z1Z9ePSF9Bxuyqtt3nFgoLK9EHu"
+  },
+  {
+   "date": "2026-03-26",
+   "event": "Decision market approved: Allocate $10,000 to Create a FUTARDIO–USDC Meteora DLMM Liquidity Pool",
+   "source_url": "https://www.01resolved.com/futardio-cult/proposals/HiihSh8H6D1JAPpDeD8oNwqQ8AkTmYA9QS82p5NPSRhN"
+  },
+  {
+   "date": "2026-04-15",
+   "event": "Decision market rejected: HJWbYbt7v5gDmg8AmgcyCgf5F4S4MU2xrx2V2Ku4sBCA",
+   "source_url": "https://www.01resolved.com/futardio-cult/proposals/HJWbYbt7v5gDmg8AmgcyCgf5F4S4MU2xrx2V2Ku4sBCA"
+  },
+  {
+   "date": "2026-05-14",
+   "event": "Decision market approved: Proposal: Hire @vukan0x and His Team as Lead Content Creator / Social Media Manager",
+   "source_url": "https://www.01resolved.com/futardio-cult/proposals/E5AEP2hCTfYVq4Rnc1TKZjTauSSEYFFBr8g49ktoN3pU"
+  },
+  {
+   "date": "2026-08-02",
+   "event": "Decision market approved: Blockformer x Futardio Cult — 3-Month Growth Partnership Renewal",
+   "source_url": "https://www.01resolved.com/futardio-cult/proposals/BbGa5nx6owLwJ9Wt9Pr3FHccpove9uSvNX4C59Andxf3"
+  },
+  {
+   "date": "2026-10-01",
+   "event": "Decision market approved: Blockformer x Futardio Cult — Q4 2026 Growth Partnership Renewal",
+   "source_url": "https://www.01resolved.com/futardio-cult/proposals/7KyJt7qSHZTrq6Au8FPkzvANo3snViaCbzZmcdwDivi8"
+  },
+  {
+   "date": "2026-11-28",
+   "event": "Decision market approved: Acquire META, OMFG and SOLO by selling FUTARDIO above market",
+   "source_url": "https://www.01resolved.com/futardio-cult/proposals/5qQQqgJ6WcMQsvL8BCK9HDxnv36ggkMNx5UjuFb4BCKk"
+  }
+ ],
+ "sources": [
+  "https://backable.biz/raises/3EZBeQPQNHYkxnbrMRXG56DK1QRG8DR7VhYAUyvUFBzK",
+  "https://www.01resolved.com/futardio-cult/overview",
+  "https://www.01resolved.com/ai/projects/futardio-cult.md",
+  "https://backable.biz/raises/3EZBeQPQNHYkxnbrMRXG56DK1QRG8DR7VhYAUyvUFBzK/agents.md",
+  "https://01resolved.com/research/01resolved-decision-market-research-report-march-2026/"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

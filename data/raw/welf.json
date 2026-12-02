@@ -1,0 +1,117 @@
+{
+ "slug": "welf",
+ "name": "WELF",
+ "token_symbol": "WELF",
+ "summary_pt": "WELF é um ecossistema de private banking que conecta finanças tradicionais e ativos digitais para clientes de alta renda. Fez IDO na Polkastarter e na Ape Terminal em dezembro de 2024, a US$ 0,36 por token (FDV de US$ 18 milhões).",
+ "summary_en": "WELF is a private banking ecosystem bridging traditional finance and digital assets for high-net-worth clients. It held IDOs on Polkastarter and Ape Terminal in December 2024 at $0.36 per token ($18M FDV).",
+ "category": "consumer",
+ "website": "https://www.welf.com",
+ "x_handle": "WelfFinance",
+ "founders": [
+  {
+   "name": "Robin Ubaghs",
+   "role": "Co-founder of Welfare Group (WELF parent); Chairman",
+   "x_or_linkedin": "https://linkedin.com/in/robin-ubaghs-a04688135"
+  },
+  {
+   "name": "Alexander Ingwersen",
+   "role": "Co-founder of Welfare Group (WELF parent); Deputy Chairman",
+   "x_or_linkedin": "https://linkedin.com/in/alexander-ingwersen-5542b3175"
+  },
+  {
+   "name": "Christoph Tunkl",
+   "role": "CEO (not a founder)",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum"
+ ],
+ "launchpad": "Polkastarter",
+ "launchpad_url": "https://polkastarter.com/projects/welf",
+ "sale_type": "fixed price",
+ "sale_start": null,
+ "sale_end": "2024-12-19",
+ "tge_date": "2024-12-19",
+ "raise_target_usd": 100000,
+ "raise_amount_usd": null,
+ "sale_price_usd": 0.36,
+ "fdv_at_sale_usd": 18000000,
+ "tokens_sold": 277780,
+ "total_supply": 50000000,
+ "tokenomics": [
+  {
+   "bucket": "Seed",
+   "pct": 11.11,
+   "vesting": "5% at TGE; starts 2 months after listing, 18 months daily vesting"
+  },
+  {
+   "bucket": "Strategic/KOL",
+   "pct": 3.33,
+   "vesting": "10% at TGE; starts 1 month after listing, 12 months daily vesting"
+  },
+  {
+   "bucket": "Public (Polkastarter + Ape Terminal IDOs)",
+   "pct": 1.94,
+   "vesting": "30% at TGE; 3 months daily vesting"
+  },
+  {
+   "bucket": "Ecosystem growth",
+   "pct": 19,
+   "vesting": "Starts 6 months after listing, 36 months daily vesting"
+  },
+  {
+   "bucket": "Protocol development",
+   "pct": 19,
+   "vesting": "Starts 3 months after listing, 48 months daily vesting"
+  },
+  {
+   "bucket": "Treasury",
+   "pct": 14,
+   "vesting": "Starts 12 months after listing, 36 months daily vesting"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 21,
+   "vesting": "20% at TGE; 12 months daily vesting"
+  },
+  {
+   "bucket": "Community",
+   "pct": 12.28,
+   "vesting": "10% at TGE; 48 months daily vesting"
+  }
+ ],
+ "vesting_summary": "Official docs table: max supply 50,000,000 WELF (1,000 burned). Percentages are token amount divided by 50M; the docs table sums to about 50.33M tokens (100.7%), so the shares add to slightly more than 100%. Docs list Strategic/KOL as 1,666,666.67 tokens (3.33%), whereas CryptoTotem prints 1.67%.",
+ "governance_type": "foundation",
+ "governance_notes": "Company-led.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "welf",
+ "contract_address": "0x2a92525fda8d3ab481f8e2a913b64b64bd1c9fdd",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2024-12-18",
+   "event": "Ape Terminal IDO ends (US$200K)",
+   "source_url": "https://icodrops.com/welf/"
+  },
+  {
+   "date": "2024-12-19",
+   "event": "Polkastarter IDO and TGE",
+   "source_url": "https://icodrops.com/welf/"
+  }
+ ],
+ "sources": [
+  "https://icodrops.com/welf/",
+  "https://coinlaunch.space/launchpads/polkastarter/",
+  "https://www.coingecko.com/en/coins/welf",
+  "https://docs.welf.com/welf-utility-token/tokenomics",
+  "https://www.welfare.group/leadership.html",
+  "https://cryptototem.com/welf-finance/",
+  "https://linkedin.com/in/robin-ubaghs-a04688135",
+  "https://linkedin.com/in/alexander-ingwersen-5542b3175"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

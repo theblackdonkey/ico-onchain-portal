@@ -1,0 +1,83 @@
+{
+ "slug": "cope",
+ "name": "Cope",
+ "token_symbol": "COPE",
+ "summary_pt": "A Cope é uma DEX de perpétuos sintéticos na Solana com alavancagem de até 1000x, sem funding nem slippage, que devolve até 20% das perdas em cotas do pool. Levantou US$ 50 mil na Backable em novembro de 2026, com apoio da Spark como conselheira.",
+ "summary_en": "Cope is a synthetic perps DEX on Solana offering up to 1000x leverage with no funding or slippage, paying back up to 20% of losses as pool shares. It raised $50K on Backable in November 2026, advised by Spark.",
+ "category": "DeFi",
+ "website": "https://cope.market",
+ "x_handle": "try_cope",
+ "founders": [
+  {
+   "name": "0xDub (pseudonym)",
+   "role": "Founder/CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "0xSango (pseudonym)",
+   "role": "Co-founder/CTO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "Futardio / Backable (MetaDAO permissionless)",
+ "launchpad_url": "https://backable.biz/raises/PbXeyj6LK7zHcUpAo5NjVSmmmBbBNmRGCWgyrsKrYez",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-11-02",
+ "sale_end": "2026-11-03",
+ "tge_date": "2026-11-03",
+ "raise_target_usd": 50000,
+ "raise_amount_usd": 50000,
+ "sale_price_usd": 0.005,
+ "fdv_at_sale_usd": 129000.0,
+ "tokens_sold": 10000000,
+ "total_supply": 25800000,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 38.76,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 11.24,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 50,
+   "vesting": "Performance package (12.9M COPE): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2028-04-26"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (12.9M COPE) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2028-04-26.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $371,968.71; contributors: 41.",
+ "dao_url": "https://www.01resolved.com/cope/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": null,
+ "contract_address": "JCvQTE37BG4Ybn5nC7yWkFRpd2ACLaVyxM7KMM1mmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-11-02",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://backable.biz/raises/PbXeyj6LK7zHcUpAo5NjVSmmmBbBNmRGCWgyrsKrYez"
+  },
+  {
+   "date": "2026-11-03",
+   "event": "Sale closes: $371,968.71 committed by 41 wallets, $50,000 accepted at $0.005 per token",
+   "source_url": "https://www.01resolved.com/cope/overview"
+  }
+ ],
+ "sources": [
+  "https://backable.biz/raises/PbXeyj6LK7zHcUpAo5NjVSmmmBbBNmRGCWgyrsKrYez",
+  "https://www.01resolved.com/cope/overview",
+  "https://www.01resolved.com/ai/projects/cope.md",
+  "https://backable.biz/raises/PbXeyj6LK7zHcUpAo5NjVSmmmBbBNmRGCWgyrsKrYez/agents.md"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

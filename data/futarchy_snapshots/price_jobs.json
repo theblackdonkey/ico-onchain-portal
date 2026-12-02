@@ -1,0 +1,240 @@
+[
+ {
+  "slug": "solomon",
+  "cg": "solomon",
+  "network": "solana",
+  "address": "SoLo9oxzLDpcq1dpqAgMwgce5WqkRDtNXK7EPnbmeta",
+  "start_ms": 1763145002000
+ },
+ {
+  "slug": "p2p-protocol",
+  "cg": "p2p-protocol",
+  "network": "solana",
+  "address": "P2PXup1ZvMpCDkJn3PQxtBYgxeCSfH39SFeurGSmeta",
+  "start_ms": 1774483204000
+ },
+ {
+  "slug": "credible-finance",
+  "cg": "credible-finance",
+  "network": "solana",
+  "address": "CREDBHvVqREBCAxMihzr8D1nepHMr2gmQoZWpmgGmeta",
+  "start_ms": 1783962001000
+ },
+ {
+  "slug": "avici",
+  "cg": "avici",
+  "network": "solana",
+  "address": "BANKJmvhT8tiJRsBSS1n2HryMBPvT5Ze4HU95DUAmeta",
+  "start_ms": 1760457599000
+ },
+ {
+  "slug": "umbra",
+  "cg": "umbra",
+  "network": "solana",
+  "address": "PRVT6TB7uss3FrUd2D9xs2zqDBsa3GbMJMwCQsgmeta",
+  "start_ms": 1759759063000
+ },
+ {
+  "slug": "loyal",
+  "cg": "loyal",
+  "network": "solana",
+  "address": "LYLikzBQtpa9ZgVrJsqYGQpR3cC1WMJrBHaXGrQmeta",
+  "start_ms": 1760824807000
+ },
+ {
+  "slug": "omnipair",
+  "cg": "omnipair",
+  "network": "solana",
+  "address": "omfgRBnxHsNJh6YeGbGAmWenNkenzsXyBXm3WDhmeta",
+  "start_ms": 1753113496000
+ },
+ {
+  "slug": "laso-finance",
+  "cg": "laso-finance",
+  "network": "solana",
+  "address": "LASocYgQAo8GfypSjedNQgLft8y8DVGg1kSqR3smeta",
+  "start_ms": 1782838823000
+ },
+ {
+  "slug": "the-syndicate",
+  "cg": "the-syndicate",
+  "network": "solana",
+  "address": "syQqkspvb2PRr1meJ5pJDmhgxwc4hUou2TMjjrTmeta",
+  "start_ms": 1791394201000
+ },
+ {
+  "slug": "mori-finance",
+  "cg": null,
+  "network": "solana",
+  "address": "MoR1whCWjcLiUqAan4GHLRcn8wK4Jktk2DyDryNmeta",
+  "start_ms": 1794250810000
+ },
+ {
+  "slug": "mtncapital",
+  "cg": null,
+  "network": "solana",
+  "address": "mtnc7NNSpAJuvYNmayXU63WhWZGgFzwQ2yeYWqemeta",
+  "start_ms": 1743598805000
+ },
+ {
+  "slug": "ranger-finance",
+  "cg": "ranger",
+  "network": "solana",
+  "address": "RNGRtJMbCveqCp7AC6U95KmrdKecFckaJZiWbPGmeta",
+  "start_ms": 1767715203000
+ },
+ {
+  "slug": "rip-cars",
+  "cg": "rip-cars",
+  "network": "solana",
+  "address": "CARSsxWPkpQWvfyRBwfGMGvysJBHdHGfE46X5MNgmeta",
+  "start_ms": 1784653170000
+ },
+ {
+  "slug": "zklsol",
+  "cg": "zklsol",
+  "network": "solana",
+  "address": "ZKFHiLAfAFMTcDAuCtjNW54VzpERvoe7PBF9mYgmeta",
+  "start_ms": 1760936403000
+ },
+ {
+  "slug": "paystream",
+  "cg": "paystream",
+  "network": "solana",
+  "address": "PAYZP1W3UmdEsNLJwmH61TNqACYJTvhXy8SCN4Tmeta",
+  "start_ms": 1761238801000
+ },
+ {
+  "slug": "1609sat",
+  "cg": null,
+  "network": "solana",
+  "address": "BSwp4GjLnejXKqvmjueJmPXC7UZhNoF6RuMQJRpSmeta",
+  "start_ms": 1793905201000
+ },
+ {
+  "slug": "jurassic-finance",
+  "cg": "jurassic-finance",
+  "network": "solana",
+  "address": "4K1m7gAMDKzrxQn68yuZAd767w57Fw7Ykw69dG3umeta",
+  "start_ms": 1778241609000
+ },
+ {
+  "slug": "the-inner-table",
+  "cg": null,
+  "network": "solana",
+  "address": "GYYCX5q47qDU7ctwCjZv7KKgW2L3788f4vtdR3Kjmeta",
+  "start_ms": 1792517408000
+ },
+ {
+  "slug": "ordr-trade",
+  "cg": null,
+  "network": "solana",
+  "address": "FgVcn25UXf4MoNf4coaz2o5xDGPK1goMbUBfyUgrmeta",
+  "start_ms": 1785168015000
+ },
+ {
+  "slug": "hivebits",
+  "cg": null,
+  "network": "solana",
+  "address": "CMFmrTNfNEYNnauug1mi2LMkghaVT3Sx6CxJ8xLcmeta",
+  "start_ms": 1788796802000
+ },
+ {
+  "slug": "kimia",
+  "cg": null,
+  "network": "solana",
+  "address": "BGLJaGukwopAFUaVC9iJNqMYEeKwRf3LK65NttPVmeta",
+  "start_ms": 1785600001000
+ },
+ {
+  "slug": "final",
+  "cg": null,
+  "network": "solana",
+  "address": "4WSZkN6p4wfqGqQSwTnvpCTnjNMdazDebYQJu14nmeta",
+  "start_ms": 1793923224000
+ },
+ {
+  "slug": "cope",
+  "cg": null,
+  "network": "solana",
+  "address": "JCvQTE37BG4Ybn5nC7yWkFRpd2ACLaVyxM7KMM1mmeta",
+  "start_ms": 1793642410000
+ },
+ {
+  "slug": "superclaw",
+  "cg": "superclaw",
+  "network": "solana",
+  "address": "5TbDn1dFEcUTJp69Fxnu5wbwNec6LmoK42Sr5mmNmeta",
+  "start_ms": 1772639427000
+ },
+ {
+  "slug": "futardio-cult",
+  "cg": "futardio-cult",
+  "network": "solana",
+  "address": "Cbjr1Nvcay3QWDriyRKtokJ7V4PMknesGxeK8z7Zmeta",
+  "start_ms": 1772564006000
+ },
+ {
+  "slug": "jupiter",
+  "cg": "jupiter-exchange-solana",
+  "network": "solana",
+  "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+  "start_ms": 1706659200000
+ },
+ {
+  "slug": "zeus-network",
+  "cg": "zeus-network",
+  "network": "solana",
+  "address": "ZEUS1aR7aX8DFFJf5QjWj2ftDDdNTroMNGo8YoQm3Gq",
+  "start_ms": 1712188800000
+ },
+ {
+  "slug": "sharky",
+  "cg": "sharky-fi",
+  "network": "solana",
+  "address": "SHARKSYJjqaNyxVfrpnBN9pjgkhwDhatnMyicWPnr1s",
+  "start_ms": 1713139200000
+ },
+ {
+  "slug": "uprock",
+  "cg": "uprock",
+  "network": "solana",
+  "address": "UPTx1d24aBWuRgwxVnFmX4gNraj3QGFzL3QqBgxtWQG",
+  "start_ms": 1717027200000
+ },
+ {
+  "slug": "sanctum",
+  "cg": "sanctum-2",
+  "network": "solana",
+  "address": "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu",
+  "start_ms": 1721174400000
+ },
+ {
+  "slug": "debridge",
+  "cg": "debridge",
+  "network": "solana",
+  "address": "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5",
+  "start_ms": 1729123200000
+ },
+ {
+  "slug": "assangedao",
+  "cg": "assangedao",
+  "network": "eth",
+  "address": "0x59d1e836f7b7210a978b25a855085cc46fd090b5",
+  "start_ms": 1643846400000
+ },
+ {
+  "slug": "moondao",
+  "cg": "mooney",
+  "network": "eth",
+  "address": "0x20d4db1946859e2adb0e5acc2eac58047ad41395",
+  "start_ms": 1639526400000
+ },
+ {
+  "slug": "umia",
+  "cg": "umia",
+  "network": "base",
+  "address": "0x56ab53b77f07da3af732150e8aec4783eb5bba7d",
+  "start_ms": 1788307200000
+ }
+]

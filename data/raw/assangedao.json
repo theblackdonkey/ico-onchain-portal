@@ -1,0 +1,100 @@
+{
+ "slug": "assangedao",
+ "name": "AssangeDAO",
+ "token_symbol": "JUSTICE",
+ "summary_pt": "A AssangeDAO foi uma DAO criada para arrecadar fundos para a defesa de Julian Assange, emitindo o token de governança JUSTICE em troca de ETH via Juicebox. Em fevereiro de 2022 levantou 17.422 ETH (cerca de US$ 54 milhões) de cerca de 10 mil contribuintes, a maior captação da história do Juicebox, para disputar um NFT de Pak e Assange.",
+ "summary_en": "AssangeDAO was a DAO formed to fund Julian Assange's defense, issuing the JUSTICE governance token in exchange for ETH via Juicebox. In February 2022 it raised 17,422 ETH (about $54M) from roughly 10,000 contributors, the largest Juicebox raise ever, to bid on a Pak x Assange NFT.",
+ "category": "other",
+ "website": "https://assangedao.org/",
+ "x_handle": "AssangeDAO",
+ "founders": [
+  {
+   "name": "Amir Taaki",
+   "role": "Founding member / developer (core team that formed AssangeDAO)",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Rachel-Rose O'Leary",
+   "role": "Founding member / journalist (core team that formed AssangeDAO)",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Silke Noa",
+   "role": "Founding member / mathematician (core team that formed AssangeDAO)",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "McKenna",
+   "role": "Founding member (pseudonymous hacker activist)",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Fiskantes",
+   "role": "Founding member (pseudonymous hacker activist)",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Joshua Bate",
+   "role": "Community lead",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Gabriel Shipton",
+   "role": "Convened the Telegram group that became AssangeDAO (Julian Assange's brother)",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum"
+ ],
+ "launchpad": "Juicebox",
+ "launchpad_url": "https://old.juicebox.money/p/assangedao",
+ "sale_type": "Juicebox funding cycle (ETH contributions mint tokens at a fixed issuance rate)",
+ "sale_start": "2022-02-03",
+ "sale_end": "2022-02-09",
+ "tge_date": null,
+ "raise_target_usd": null,
+ "raise_amount_usd": 54000000,
+ "sale_price_usd": null,
+ "fdv_at_sale_usd": null,
+ "tokens_sold": null,
+ "total_supply": null,
+ "tokenomics": [
+  {
+   "bucket": "Contributors to the Juicebox raise (pro rata to ETH contributed)",
+   "pct": 100,
+   "vesting": "JUSTICE issued to contributors pro rata; no tokens reserved for founders; no further minting"
+  }
+ ],
+ "vesting_summary": "JUSTICE was issued during the Feb 2022 Juicebox raise pro rata to ETH contributed; none was reserved for founders and no more can be minted (official site). No vesting schedule documented.",
+ "governance_type": "hybrid",
+ "governance_notes": "Funds held by the DAO and used to bid on the Pak x Assange NFT; JUSTICE described as governance token. Exact governance stack (Snapshot/multisig) not verified in sources reviewed. Raise counted in ETH (17,422 ETH); USD is the press-reported value at close.",
+ "dao_url": "https://old.juicebox.money/p/assangedao",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "assangedao",
+ "contract_address": "0x59d1e836f7b7210a978b25a855085cc46fd090b5",
+ "current_status": "unknown",
+ "timeline": [
+  {
+   "date": "2022-02-03",
+   "event": "AssangeDAO opens Juicebox fundraise",
+   "source_url": "https://cryptopotato.com/assangedao-concludes-fundraise-after-securing-17422-eth-54-million/"
+  },
+  {
+   "date": "2022-02-09",
+   "event": "Fundraise concludes with 17,422 ETH from ~10,000 contributors",
+   "source_url": "https://cryptopotato.com/assangedao-concludes-fundraise-after-securing-17422-eth-54-million/"
+  }
+ ],
+ "sources": [
+  "https://old.juicebox.money/p/assangedao",
+  "https://cryptopotato.com/assangedao-concludes-fundraise-after-securing-17422-eth-54-million/",
+  "https://blockworks.com/news/assangedao-raises-55m-in-six-days-to-help-liberate-wikileaks-founder",
+  "https://assangedao.org/",
+  "https://news.artnet.com/market/pak-julian-assange-nft-54-million-2070993",
+  "https://assangedao.substack.com/p/assangedao-and-pak-nft-auction"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

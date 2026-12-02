@@ -1,0 +1,209 @@
+# Backable
+
+> Permissionless fundraising on Solana, built on MetaDAO's futarchy
+> infrastructure. Anyone can publish a raise for $15; nobody vets the
+> teams. Escrow, claimable refunds, and market governance protect backers —
+> judgment stays the backer's job.
+
+## API access
+
+- [Public read API](https://backable.biz/api.md): raise JSON and agent documents; no credentials required.
+- [API catalog](https://backable.biz/.well-known/api-catalog) and [OpenAPI specification](https://backable.biz/openapi.json).
+- [Authentication](https://backable.biz/auth.md): existing wallet sessions and their limits; no delegated agent tokens.
+- [MetaDAO external API](https://github.com/metaDAOproject/futarchy-external-api#readme):
+  broader market data and live launchpad raises. [Published API docs](https://api-docs.metadao.fi/introduction)
+  identify https://market-api.metadao.fi as its service base.
+
+## Mechanism facts (protocol-enforced, the standard for every raise)
+
+- Commitments sit in escrow; the team receives $0 unless the goal is met.
+- Goal missed → every backer can claim back 100%. Claims are transactions the
+  backer sends themselves; nothing arrives automatically and nothing expires.
+- Without a stated cap, the goal is a cap: an oversubscribed raise still hands the
+  company only the goal, and the excess stays claimable by its backers.
+- Every founder can set an optional maximum raise in whole dollars, strictly above
+  the goal and at most the smaller of 2x the goal and $2,000,000. Equal-to-goal is invalid;
+  at a $2,000,000 goal leave it unset. Unchecking the option clears a saved maximum.
+- A raise may state a cap above its goal. The goal is then the floor and the amount
+  the company takes is decided at close by the company and MetaDAO, anywhere from the
+  goal to the cap; the rest is claimable back. Nothing on the page predicts that amount.
+- Oversubscribed raises split the amount taken (the goal, without a cap) pro rata
+  by weight: time in escrow × an early-fill boost × an Ownership Score multiplier.
+  No score means no extra weight; the multiplier grows on a log scale up to a
+  fixed cap, and it is read from the committing wallet's combined score when the
+  raise closes (a main wallet carries its linked wallets; linked wallets score 0).
+  Nobody is approved for more than they committed. Approved Aligned Parties wallets are reserved outside it.
+- Ownership Score (https://metadao.fi/score, explained at https://backable.biz/docs/ownership-score):
+  after each UTC day ends, the prior score × 0.99 + that day's hourly-averaged dollar
+  value of eligible MetaDAO ownership tokens in the wallet (META at 25%). Holding at
+  a steady price raises it every day toward 100× the daily value. It falls only
+  after selling (halving about every 69 days) or when the tokens' price drops.
+- Every raise sells a fixed 10,000,000 tokens to backers; price = the amount taken ÷ 10M
+  (the goal, without a cap).
+- At close, 80% of what is taken funds the treasury and 20% seeds liquidity.
+- Goals range $10,000–$2,000,000; the published monthly budget is capped at goal ÷ 6
+  and enforced onchain. Spending above it needs a decision-market proposal.
+- The team package is 1–12,900,000 tokens. It unlocks in equal tranches at
+  2x/4x/8x/16x/32x the backers' entry price (typically a 3-month TWAP, unless otherwise stated on the raise page), after a lock of
+  18–60 months. No calendar unlocks.
+- Supply is fixed at launch; minting requires a market-approved proposal.
+- A raise with terms that differ from these says so in a "Special terms" section
+  at the top of its agents.md. Each agents.md also carries the raise terms the
+  page prints in full.
+- Raises are not expected to have prior investors. Any investor on a raise's
+  record is named in its agents.md, with the founder's stated share if any.
+
+## Docs
+
+- Legal preparation: Understand → Prepare → Review includes the IP checklist, editable service and team-budget defaults, and explicit ownership/restriction disclosures. Yes answers prompt contact with MetaDAO but do not block preparation or submission; they do not approve an exception. IP assignment follows successful fundraising, not a guessed date. Compact schedules and generated downloads share a layout; the eight Standard PDFs are unchanged. Changes require a new review; saved versions remain downloadable. Preparation records are not signatures and are not automatically attached to MetaLeX. See https://backable.biz/docs/your-legal-entity#formation-guide.
+- [What's new](https://backable.biz/docs/whats-new): Allocation, Ownership Score, Aligned Parties, the name, and the $15 draft fee.
+- [MetaDAO 2.0](https://backable.biz/docs/metadao-2): Seven proposal types with their own rules, and a performance package that both sides can renegotiate.
+- [How Backable protects you](https://backable.biz/docs/how-backable-protects-you): The whole system in one page, written for someone who has never used crypto.
+- [Doing your own research](https://backable.biz/docs/doing-your-own-research): Nobody vetted these teams. Here is the checklist we would use.
+- [Committed vs raised](https://backable.biz/docs/committed-vs-raised): Why a $15M raise can hand a company $240K, and where the rest goes.
+- [Ownership Score](https://backable.biz/docs/ownership-score): A wallet-level number that now weights your share of every oversubscribed raise.
+- [Monthly budgets and proposals](https://backable.biz/docs/monthly-budgets-and-proposals): What a funded team can spend without asking, and what needs a market's permission.
+- [Decision markets, minus the jargon](https://backable.biz/docs/decision-markets): Don't vote, trade, explained with a $10 example and no equations.
+- [How proposals go live](https://backable.biz/docs/how-proposals-go-live): Anyone can propose. A team signature or a backer stake is what opens the market.
+- [Reading a raise page](https://backable.biz/docs/reading-a-raise-page): What each part of a raise page shows, and what a sceptical backer checks in it.
+- [Reading tokenomics](https://backable.biz/docs/reading-tokenomics): FDV, supply, unlock ladders, TWAPs, the nutrition-label guide.
+- [Launching a raise](https://backable.biz/docs/launching-a-raise): From $15 to funded: the full walkthrough, including the odds.
+- [Go-to-market checklist](https://backable.biz/docs/go-to-market): Superteam, media, pre-commits, and launch-week cadence, from two weeks out to live.
+- [Your legal entity](https://backable.biz/docs/your-legal-entity): What the Cayman SPC is, what it holds, and what the B-1 filing means.
+- [The legal pack](https://backable.biz/docs/legal-pack): Read the founder agreements, download the Standard pack, and prepare for signing.
+- [Glossary](https://backable.biz/docs/glossary): Every term on the site, in plain language.
+- [Founder interview prompt](https://backable.biz/agents.md): paste-ready AGENTS.md for
+  helping a founder fill in a raise. It lists every field limit the raise builder
+  enforces and ends in a JSON block the builder imports.
+- [Raise-sizing skill](https://backable.biz/skills/raise-sizing.md): goal, budget, FDV and
+  package sizing with the checks a skeptical backer would run.
+- [GTM & pitch skill](https://backable.biz/skills/gtm-pitch.md): the long-form pitch on X
+  and the two-week launch cadence.
+
+## Raises
+
+Each raise has a machine-readable companion at /raises/<address>/agents.md
+with the full raise details, diligence signals, the founder's frozen pitch, and
+the raise terms. Each decision-market proposal has its own at
+/decision/<proposal>/agents.md.
+
+- [Bhumi Farm](https://backable.biz/raises/AskLVmFEkkUKyHMYL5rpDxCbUaQWXZxWZVPzEtNbXpLu/agents.md) — LIVE, goal $150,000, cap $250,000
+- [Clustell](https://backable.biz/raises/HPNsdjhoqJSG4ATRNMCBT43WdQdTf8ecGwegdEkgjsdE/agents.md) — LIVE, goal $10,000
+- [MnMPlex](https://backable.biz/raises/9FMUMzHEcaZe8m6U2Ji7NyQiGwXkPn8wN3x31eboSKm5/agents.md) — LIVE, goal $2,000,000
+- [LUNADA](https://backable.biz/raises/EigDkbSeZRmbQiK2szcRBrAgWRsscXo3kaVZZ2jLESGy/agents.md) — LIVE, goal $250,000, cap $300,000
+- [911 Game Labs](https://backable.biz/raises/3475S9Webvndq3h19ojXXhTJT66JA22spa7uVgJmP8gc/agents.md) — LIVE, goal $250,000, cap $500,000
+- [Salmon Wallet](https://backable.biz/raises/7R9mxaGtXKAj5Ft7NQb5V1xzzmUxRKBce3n9XYFWfq8Y/agents.md) — LIVE, goal $150,000, cap $300,000
+- [Pepper](https://backable.biz/raises/AXAG2hTfdb7kPjuVbdwNLZhKjgh3geiyX2Qw1xuUQ5fZ/agents.md) — OPENS SOON, goal $200,000, cap $300,000
+- [DeFi Drones](https://backable.biz/raises/BauKKwgxSzRTJPMYWFVCFQgAaspvPnCzX1RgyKr9SuQS/agents.md) — OVERSUBSCRIBED, goal $10,000
+- [Koturo](https://backable.biz/raises/ByzbmQ9Txzx95UZX7p9kjuxDTpuWEikkXY98KvnzkZC7/agents.md) — CLAIMABLE, goal $150,000
+- [Final](https://backable.biz/raises/6N8A8XhebDimbCBXamamSTPPFcpwAVWDPUVQmo3DC7MA/agents.md) — FUNDED, goal $50,000, cap $100,000
+- [Stook Street](https://backable.biz/raises/6ah1PEzuLqoaFjZY3dwqqdpwBrUCuJvXCfQWRCY3mDdj/agents.md) — CLAIMABLE, goal $35,000, cap $70,000
+- [Cope](https://backable.biz/raises/PbXeyj6LK7zHcUpAo5NjVSmmmBbBNmRGCWgyrsKrYez/agents.md) — OVERSUBSCRIBED, goal $50,000
+- [Hexncoin](https://backable.biz/raises/J9k3wKuWty2cAg6N9NKUG6YS5nNvz5x8B2VcupNweFFf/agents.md) — CLAIMABLE, goal $225,000
+- [Lithosphere](https://backable.biz/raises/5DJVSCFsesgg89RvYeSGctqtdivXZni3jEdQVZegGx1r/agents.md) — CLAIMABLE, goal $1,000,000
+- [The Inner Table](https://backable.biz/raises/BGyEf4Ew3VYhrfJBh7aAfr1CR73YivmsGNnaNC3JibRz/agents.md) — FUNDED, goal $150,000, cap $250,000
+- [Orendal](https://backable.biz/raises/GQnX6vt9VBtGpsLyyrXJkjpVroFAAtCQjySvx1hii6iT/agents.md) — FUNDED, goal $20,000
+- [DRAWUP](https://backable.biz/raises/6JchnoE9U6yVuKqCAc8EmDK5Y8KGaYyGhaXK9ACfcvDw/agents.md) — OVERSUBSCRIBED, goal $20,000
+- [Sendr](https://backable.biz/raises/7uM44sxdiQbzTQUh3JVVMtypDCScs8JLrDRqP9e8n9rd/agents.md) — CLAIMABLE, goal $250,000
+- [Polybaskets](https://backable.biz/raises/68AbJKmcZrgZNntuKbWWXE2ULSVTpGp8oUCXtRajjd3Y/agents.md) — CLAIMABLE, goal $40,000
+- [MimiKrew](https://backable.biz/raises/GNdWZYqnTZPLxAQ8VivUqQ3PE4i7KHnXL2TzjprbzTut/agents.md) — OVERSUBSCRIBED, goal $20,000
+- [Soldex](https://backable.biz/raises/E4P6QQHYXQSNrRvxY37rqwspima6gZN78oCgMLqEYQ3K/agents.md) — CLAIMABLE, goal $111,000
+- [STACCIndex](https://backable.biz/raises/6wot8WTk5WGoUQrSbFaTzMasUutYBfQDG3pNan3LG9sU/agents.md) — CLAIMABLE, goal $300,000
+- [Waldbier](https://backable.biz/raises/BFLcc7zC8cxWCBGBtNfMsHU1g1dgVjzSSBqHHdP6gdGM/agents.md) — CLAIMABLE, goal $90,000
+- [Kaboom](https://backable.biz/raises/GGTPQLuvzStq5J2Lj7jxig2jGTKiLRn5JDanq96zwsBo/agents.md) — CLAIMABLE, goal $75,000
+- [The Syndicate](https://backable.biz/raises/EFUKEM6oaUMdCtVvgaqeV2E9baZ1ikkLng1kTakvjU7k/agents.md) — OVERSUBSCRIBED, goal $250,000, cap $1,000,000
+- [PREDICT](https://backable.biz/raises/E4qjZxcFtC2dHmyq9GBZU1UeRQLbVVKkdNadjyCoSsyn/agents.md) — OVERSUBSCRIBED, goal $10,000
+- [Test - Spark](https://backable.biz/raises/J5Zft61ukYPF5vtS2sb4xhesBMKH3fmdVqr8XZtqv3UN/agents.md) — OVERSUBSCRIBED, goal $10,000
+- [ACCRUE](https://backable.biz/raises/9hB7X9mFCUGPFkuCFQmqzpR3vr54t63sqNnzRVbagog3/agents.md) — OVERSUBSCRIBED, goal $10,000
+- [Digg](https://backable.biz/raises/4bTzczBeysUL9MtHxXbQ9Xefd2MJHoMNRm8B6tg5hHUe/agents.md) — CLAIMABLE, goal $80,000
+- [LFOWN](https://backable.biz/raises/5Lfuib2f4NRqxRkqXDpuokbAbchxY947CRtjxZoawWm/agents.md) — OVERSUBSCRIBED, goal $10,000
+- [SPARK](https://backable.biz/raises/2SGPL7DSLX35WuBm4458xwctrSEHzUpe5884aoXL68WY/agents.md) — CLAIMABLE, goal $10,000
+- [Degen Terminal](https://backable.biz/raises/83fAjVrKqN3KN8UAFPunRNygTHMmkRRGd3KUKgeSXKx7/agents.md) — CLAIMABLE, goal $20,000
+- [HiveBits](https://backable.biz/raises/AbTuTsoBJS2jQggvfb7d1LA2SfbHa5NB5HbJqX8C2PnS/agents.md) — OVERSUBSCRIBED, goal $140,000
+- [GameByts](https://backable.biz/raises/FfadyEpRPJEbJHDvQ9ZeCBzkBjX1GZtEVNgMFogsfdq8/agents.md) — CLAIMABLE, goal $250,000
+- [Aeonian](https://backable.biz/raises/Bw4TNjEEf8WChwYJTQBZMCKZx9ErGeQLNr8hBzDpeDHG/agents.md) — CLAIMABLE, goal $50,000
+- [Mycorealms](https://backable.biz/raises/8cJavsmirre12VUvajmcT4UXqqfM25ShZ9ZMPCcnVSB5/agents.md) — CLAIMABLE, goal $70,000
+- [Markov](https://backable.biz/raises/F8FPTKDGdTFvqXX3Ff9sirYod5jWNQzJKbc5VXLzWjKc/agents.md) — CLAIMABLE, goal $35,000
+- [Coinflip](https://backable.biz/raises/7wiwmSgdVXhYyiMWdUz6vUxTjoiCPupFwvmGNzhPJvV9/agents.md) — CLAIMABLE, goal $100,000
+- [Ryvo Network](https://backable.biz/raises/9EVNa5SukB5szKECdWVWssfFtsQmjiijukyXztK6PbrY/agents.md) — CLAIMABLE, goal $150,000
+- [SuperPumped](https://backable.biz/raises/Cdc9b9AuwkbfjBWqYC8xkcoyMacF6G55wsdUK2gpPuzS/agents.md) — CLAIMABLE, goal $200,000
+- [CarryLend](https://backable.biz/raises/86cSK16y9FZBggdLcmZiPUCaBjB9TWyGdEzjmJoNe4tn/agents.md) — CLAIMABLE, goal $100,000
+- [Kimia](https://backable.biz/raises/FwCDgK9C8mjWr7wULPFzEv4QBt6koTnMQrKTC45TxWAk/agents.md) — OVERSUBSCRIBED, goal $60,000
+- [The collector suite](https://backable.biz/raises/Eyq92APYDt5tEsvmsSHuCtX3KFJuKgmhLiry3EUaScuh/agents.md) — CLAIMABLE, goal $50,000
+- [Bountive](https://backable.biz/raises/6YJbUyYug9nnj6ga83KSNBSNk46tpvxnAprQb1DPAoVp/agents.md) — CLAIMABLE, goal $12,000
+- [Basket](https://backable.biz/raises/AtBwB8fYsxLLSt3mwK9Ma4joCpG9yuPzxBEcSsEaiSAT/agents.md) — OVERSUBSCRIBED, goal $10,000
+- [ordr.trade](https://backable.biz/raises/HwvxqXHcRNKikH8RsqRRaV6NCpzxg1g5tHgnMfsdaaEj/agents.md) — OVERSUBSCRIBED, goal $150,000
+- [HIIE, from AL](https://backable.biz/raises/9oFattEBT5A34JHaCz4BJQHtSJuL8Wzaj2AszWxx3khW/agents.md) — CLAIMABLE, goal $250,000
+- [Clytheriq Chain](https://backable.biz/raises/BawJPh331hYBctANtrnky3Rof1jYtSE4ckoYLqQvmGd7/agents.md) — CLAIMABLE, goal $500,000
+- [Bountive](https://backable.biz/raises/DaBxHyopVqt52zzCPpxNiK6stDwdv6Zf9Ep9hndBPEE7/agents.md) — CLAIMABLE, goal $12,000
+- [GardenDAO](https://backable.biz/raises/HLCNhF5rsrcWJLTLJYuGaYDQXJSPorMERm3ZcQz17R29/agents.md) — CLAIMABLE, goal $2,000,000
+- [Areal Finance](https://backable.biz/raises/DGRgqaGL2sQnGM6WzBmvXTT5XhnEkTdKecGmF1mswtL5/agents.md) — FUNDED, goal $10,000
+- [GeSIM](https://backable.biz/raises/9qEQo5P6kwcWg1YhyPB5CEX6MAzufsT3a25HuxQg7WhC/agents.md) — OVERSUBSCRIBED, goal $28,000
+- [PRISM Protocol](https://backable.biz/raises/AJa28KvLBXjqiGzbVgeQZxn7bAnwZ2thscx8V3wvejWc/agents.md) — CLAIMABLE, goal $20,000
+- [Talaria](https://backable.biz/raises/D1zRtkZ8c5JajdkSDPvatpALf74KNQZtfjZvmh1sLZjc/agents.md) — CLAIMABLE, goal $50,000
+- [Arcade Cafe](https://backable.biz/raises/1AEZZsShFCnC8UUetqk9hGby66Q5mgyszDHdXjAmdYe/agents.md) — CLAIMABLE, goal $200,000
+- [PrivateDAO](https://backable.biz/raises/9zmeFEbtf5hLi7YtMckskfNffajdCq5FeSi5pNfVN361/agents.md) — CLAIMABLE, goal $50,000
+- [Rugpull Club](https://backable.biz/raises/5S3bKMvxMhixAowK6WkdH5iRapmhd2PiKHt2bBSNxDha/agents.md) — CLAIMABLE, goal $10,000
+- [Rugpull Club](https://backable.biz/raises/yyBEsbz9q3L1i5423kxUVTfGBK42KptRt6Jq6FngDix/agents.md) — CLAIMABLE, goal $10,000
+- [Kavex](https://backable.biz/raises/GkhJz5pRUd3vYc6K3MFYGaoomCVzLdrcGgwuLpnHMKcy/agents.md) — CLAIMABLE, goal $100,000
+- [Areal Finance](https://backable.biz/raises/BBHFc6prZ55DuvXcWSPG2uu816cjHCCzKZDcNMvt5oCP/agents.md) — CLAIMABLE, goal $20,000
+- [Tributary](https://backable.biz/raises/99vD3p7e5p4vStrn4mX5Uzrqg9A4bica3wisAUQygG6B/agents.md) — CLAIMABLE, goal $176,000
+- [sanctum done right fork](https://backable.biz/raises/3SWD1jNDe6C1qbuDefXng6DQA2DnM8WKPpgH6nL7cuDg/agents.md) — CLAIMABLE, goal $1,200,000
+- [Boltick](https://backable.biz/raises/p3f1RW1uWTjraL99dCmqQ3uCtSTfKhSWdRxxKoAoaWx/agents.md) — CLAIMABLE, goal $200,000
+- [Jurassic Finance](https://backable.biz/raises/F5A6BchpqGbbBABtgRycJZGkqy2i5AgVJP1VKW5AGotG/agents.md) — OVERSUBSCRIBED, goal $200,000
+- [Areal Finance](https://backable.biz/raises/8tT1npieq27dySTKFWJiMBRg5FbZRTuscYRq4wR4oLZo/agents.md) — CLAIMABLE, goal $10,000
+- [Diverg](https://backable.biz/raises/5mbLJavVEu9hRgEd9Sg2GCQSNMjRWc9t6ZzjamndU64q/agents.md) — CLAIMABLE, goal $25,000
+- [Bynomo](https://backable.biz/raises/2aJ7mzSagAVYr1hYFgJAYHCoDLbvkjTtRRe44knWidRc/agents.md) — CLAIMABLE, goal $50,000
+- [Solar](https://backable.biz/raises/5oyuNXQ8CpRn5oFGNszYGjrPknU1AMeQhuxwUdJpaMDT/agents.md) — CLAIMABLE, goal $150,000
+- [Nvision ](https://backable.biz/raises/6e3Xz2CUmXabyhMEQ3QpJUgPKP65HVzXP8X5qtb5a2YZ/agents.md) — CLAIMABLE, goal $50,000
+- [Universal Revenue Service](https://backable.biz/raises/6LRN6j1EdbkXkjQybpKbpb4xWc84Ps7LPNHwtQqA7cGC/agents.md) — CLAIMABLE, goal $50,000
+- [Quantum Waffle](https://backable.biz/raises/4Wm4NFVy9MKgSJe3ZT8aKwbL3dc5XxvnWdPhvC4Sinow/agents.md) — CLAIMABLE, goal $50,000
+- [Valgrid](https://backable.biz/raises/BY1uzGNg8Yb5kPEhXrXA9VA4geHSpEdzBcTvPt7qWnpY/agents.md) — CLAIMABLE, goal $150,000
+- [NFA.space](https://backable.biz/raises/FfPgTna1xXJJ43S7YkwgspJJMMnvTphMjotnczgegUgV/agents.md) — CLAIMABLE, goal $125,000
+- [ShopsBuilder AI](https://backable.biz/raises/6qtygHxrFzF3tucXcy6EzbwZJBRbiuZAZrsXapXZLxE3/agents.md) — CLAIMABLE, goal $420,000
+- [Git3](https://backable.biz/raises/6JSEvdUfQuo8rh3M18Wex5xmSacUuBozz9uQEgFC81pX/agents.md) — CLAIMABLE, goal $50,000
+- [Mycorealms](https://backable.biz/raises/zwVfLheTvbXN5Vn2tZxTc8KaaVnLoBFgbZzskdFnPUb/agents.md) — CLAIMABLE, goal $125,000
+- [Etnl.io](https://backable.biz/raises/4oiZeLhoDB9jGTFd28kJDKBYheL1Yg1XwR3qPTa69Rx9/agents.md) — CLAIMABLE, goal $500,000
+- [Seeker Vault](https://backable.biz/raises/7AMzZD3JZ15FCX2eoC17KgJD5Ywum9J5i7E9BAbgc2vi/agents.md) — CLAIMABLE, goal $50,000
+- [NexID](https://backable.biz/raises/9diK9jWj4vEbCw6mKaSekdn2vw2R62jFDhCgYerCo8jK/agents.md) — CLAIMABLE, goal $50,000
+- [Areal](https://backable.biz/raises/4mgSftMwb86RKe4P73b7iY1YzyNwGPtW8EmyGJyACykG/agents.md) — CLAIMABLE, goal $50,000
+- [LobsterFutarchy](https://backable.biz/raises/2d9RAui8BGYh8Jt7dc49WSFTuXVRT4nNE4Sy2mUtALNZ/agents.md) — CLAIMABLE, goal $500,000
+- [Ludex AI](https://backable.biz/raises/95HNkVuqzStFe7B6Aw32sgkbwkHEyEsA818izKKTz776/agents.md) — CLAIMABLE, goal $500,000
+- [You Get Nothing](https://backable.biz/raises/4xAEV1JHuNSLLdMCa8tiC6CdVYpEXttuZ8U9izv9ALjp/agents.md) — CLAIMABLE, goal $69,069
+- [FUTARDIO Boat](https://backable.biz/raises/rFdgjcZYHgcsGy44iyvN95JRjB3Yr8APps437cd2HEL/agents.md) — CLAIMABLE, goal $150,000
+- [Launchpet](https://backable.biz/raises/BWeT96hGV245sm6Ua4EhLPL8GngcBV2aKS2uvkaEkjBi/agents.md) — CLAIMABLE, goal $60,000
+- [BlockRock](https://backable.biz/raises/J7CmLqfMLVq67swRQa6xCWn7VcyfpyhFSiQdJYNwkP8k/agents.md) — CLAIMABLE, goal $500,000
+- [Phonon Studio AI](https://backable.biz/raises/x1yqPH8mutuiqkrz66DPwFw1ykQqT4v5KyUUtUzBgPA/agents.md) — CLAIMABLE, goal $88,888
+- [Areal Finance](https://backable.biz/raises/H6xSaDsnq9yUKpoLi3svozYGkRKbfKm4peX98CzDtmqp/agents.md) — CLAIMABLE, goal $50,000
+- [RunBookAI](https://backable.biz/raises/9DfNVpcDm6x1GXUa8wik8YVZhiw7dTmmhefVBWVZuAg8/agents.md) — CLAIMABLE, goal $350,000
+- [Insert Coin labs](https://backable.biz/raises/62Yxd8gLQ2YYmY2TifhChJG4tVdf4b1oAHcMfwTL2WUu/agents.md) — CLAIMABLE, goal $50,000
+- [Seyf](https://backable.biz/raises/2TK2hDtyNAY2hbV3yHDoVaAPSfaod2sHX7PtWPz8QfmQ/agents.md) — CLAIMABLE, goal $300,000
+- [Torch Market](https://backable.biz/raises/5ocdHgwhMwVDzUbE7ctjdkBmP4fauPsVfb2mfUsSmhRD/agents.md) — CLAIMABLE, goal $75,000
+- [TriDash](https://backable.biz/raises/5jK8akFVVkM9JAJKps6M9eECCBoSLM7meR2Kf5Kc47f7/agents.md) — CLAIMABLE, goal $50,000
+- [Git3](https://backable.biz/raises/HKRDmghovXSCMobiRCZ7BBdHopEizyKmnhJKywjk3vUa/agents.md) — CLAIMABLE, goal $100,000
+- [BitFuTard](https://backable.biz/raises/3jDrz2B6aDgjKSArkJPkqQPnYXqtihjAtGHf7tRohjj2/agents.md) — CLAIMABLE, goal $100,000
+- [Send Arcade](https://backable.biz/raises/ActRESLUCdMzU4BnEE5VtMM2JG5ghZuKWkjXfiB5GdS7/agents.md) — CLAIMABLE, goal $288,000
+- [Island](https://backable.biz/raises/FpFytak8JZwVntqDh9G95zqXXVJNXMxRFUYY959AXeZj/agents.md) — CLAIMABLE, goal $50,000
+- [i.rich](https://backable.biz/raises/87ZWGbregxaa7TMD3TgYg6n2ADdTN1vqXpVCtSvKjEjw/agents.md) — CLAIMABLE, goal $100,000
+- [Pli — Crêperie Ambulante](https://backable.biz/raises/GmNzSXzQ3q6UCVRpBf8PkvEqoo454Qr6twWc9zuzJzBa/agents.md) — CLAIMABLE, goal $350,000
+- [Proph3T](https://backable.biz/raises/316rXWmR84ppwS4FKfZQWPmwqQCQi4NRWCbeVwYqDPna/agents.md) — CLAIMABLE, goal $50,000
+- [one of sick token](https://backable.biz/raises/Gdyb1kNw26gve1VqU3zRxwZJhwJd5nAQ4goKNvAQBv9K/agents.md) — CLAIMABLE, goal $50,000
+- [SeekerVault](https://backable.biz/raises/7U7F3g1y81PJ97pQdA85moD732kctKGLizKgCHqnGW2d/agents.md) — CLAIMABLE, goal $75,000
+- [MONEY FOR STEAK](https://backable.biz/raises/ay6ZwDSGWma5AW9mnM69M8BbT9LNMimjbi7o4Uj4iVW/agents.md) — CLAIMABLE, goal $50,000
+- [FUTARA](https://backable.biz/raises/Gt9eVcwmH8mNVyCWWRfL3K1CFxaVNpSJGKtUujwRjFU6/agents.md) — CLAIMABLE, goal $50,000
+- [TEST](https://backable.biz/raises/9SzcHQzMbxBbCEtLyRsuUcQn8cMSzjxnDG9WuSZCMJM5/agents.md) — CLAIMABLE, goal $100,000
+- [Superclaw](https://backable.biz/raises/5BV8dmpaYz7Rj54EFisJiw2EjfgupqAELbjy5mV5sCrE/agents.md) — OVERSUBSCRIBED, goal $50,000
+- [lososdao](https://backable.biz/raises/Aji1A3Fu6iBSh6kAysG9TR5o4cPB1RxzYwWqw8Xkbc5o/agents.md) — CLAIMABLE, goal $50,000
+- [SizeMatters](https://backable.biz/raises/CtynMdGE4CwJuUSoYhRf4powwKwT8bWo5Dq2KiBVEiKm/agents.md) — CLAIMABLE, goal $75,000
+- [XorraBet](https://backable.biz/raises/24fzAzy51sUFSnRf4qpTqSrrugiKcJ8uVh2TSnQrDdoY/agents.md) — CLAIMABLE, goal $410,000
+- [Futarchy Arena](https://backable.biz/raises/8UjuYsm1m8uNNVSeA1NSwvV6ch9G2QC14yKvpXjrRgw/agents.md) — CLAIMABLE, goal $50,000
+- [Vervepay](https://backable.biz/raises/CrRTdZWr8iectFdEXi2FdDGNFSLT3LEX3i1xVNiJqEpc/agents.md) — CLAIMABLE, goal $200,000
+- [DigiFrens](https://backable.biz/raises/HTyjkYarxpf115vPqGXYpPpS9jFMXzLLjGNnVjEGWuBg/agents.md) — CLAIMABLE, goal $200,000
+- [Cloak](https://backable.biz/raises/9MqyiXXJUAXQ1Uy5j2EV8hq21UeR3ruukWkZ1XGNhg3R/agents.md) — CLAIMABLE, goal $300,000
+- [VERSUS](https://backable.biz/raises/97zmRbfpCR88KkFucJnUvMKEaFg5ay6GxQSWmyEsdi67/agents.md) — CLAIMABLE, goal $500,000
+- [Manna Finance](https://backable.biz/raises/5whxoTjxW4oKeSN4C8yf5JUur7pcSChkPWgmhSZQ8oD5/agents.md) — CLAIMABLE, goal $120,000
+- [Open Music](https://backable.biz/raises/4R1peXdUehAS1aWCdnrBfLRevGktsKH2euvBLdsYXbWu/agents.md) — CLAIMABLE, goal $250,000
+- [Milo AI Agent](https://backable.biz/raises/4EhLS9CWQ2dQQe1nexxvB6D3c5jGaRCirpQ5GJFS43nR/agents.md) — CLAIMABLE, goal $250,000
+- [Futardio cult](https://backable.biz/raises/3EZBeQPQNHYkxnbrMRXG56DK1QRG8DR7VhYAUyvUFBzK/agents.md) — OVERSUBSCRIBED, goal $50,000
+- [Mycorealms](https://backable.biz/raises/A88sGec3GcVfyRXNXr9DyWN6wNEwSaCqeyzrmmakKFqf/agents.md) — CLAIMABLE, goal $200,000
+- [Salmon Wallet](https://backable.biz/raises/Aakx1gdDoNQYqiv5uoqdXx56mGr6AbZh73SWpxHrk2qF/agents.md) — CLAIMABLE, goal $375,000

@@ -1,0 +1,116 @@
+{
+ "slug": "monad",
+ "name": "Monad",
+ "token_symbol": "MON",
+ "summary_pt": "Monad é uma blockchain de camada 1 compatível com EVM, com execução paralela e alto desempenho. Foi a primeira venda da plataforma de token sales da Coinbase, aberta inclusive a investidores de varejo dos EUA, vendendo 7,5% da oferta a US$ 0,025 (FDV de US$ 2,5 bilhões). Captou US$ 187,5 milhões, com cerca de 1,47x de sobredemanda.",
+ "summary_en": "Monad is a high-performance parallel-execution EVM Layer 1. It was the first sale on Coinbase's token sales platform, open to US retail, selling 7.5% of supply at $0.025 ($2.5B FDV) and raising $187.5M at ~1.47x oversubscription.",
+ "category": "L1",
+ "website": "https://www.monad.xyz/",
+ "x_handle": "monad",
+ "founders": [
+  {
+   "name": "Keone Hon",
+   "role": "Co-founder, Monad Foundation",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "James Hunsaker",
+   "role": "Co-founder & CEO, Category Labs",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Eunice Giarta",
+   "role": "Co-founder, Monad Foundation",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Coinbase (USDC, custodial platform; tokens distributed on Monad)",
+ "token_chains": [
+  "Monad"
+ ],
+ "launchpad": "Coinbase Token Sales",
+ "launchpad_url": "https://www.coinbase.com/token-sales",
+ "sale_type": "fixed price, 'fill from the bottom' allocation",
+ "sale_start": "2025-11-17",
+ "sale_end": "2025-11-23",
+ "tge_date": "2025-11-24",
+ "raise_target_usd": 187500000,
+ "raise_amount_usd": 187500000,
+ "sale_price_usd": 0.025,
+ "fdv_at_sale_usd": 2500000000,
+ "tokens_sold": 7500000000,
+ "total_supply": 100000000000,
+ "tokenomics": [
+  {
+   "bucket": "Ecosystem development",
+   "pct": 38.5,
+   "vesting": "Unlocked, stewarded by Monad Foundation"
+  },
+  {
+   "bucket": "Team",
+   "pct": 27,
+   "vesting": "Locked 1 year, released over following 3 years"
+  },
+  {
+   "bucket": "Investors",
+   "pct": 19.7,
+   "vesting": "4-year lock, 1-year cliff, 1/48 monthly"
+  },
+  {
+   "bucket": "Public sale",
+   "pct": 7.5,
+   "vesting": "Unlocked at mainnet"
+  },
+  {
+   "bucket": "Category Labs treasury",
+   "pct": 3.95,
+   "vesting": "4-year lock, 1-year cliff"
+  },
+  {
+   "bucket": "Airdrop",
+   "pct": 3.3,
+   "vesting": "Unlocked"
+  }
+ ],
+ "vesting_summary": "Public sale and airdrop unlocked at mainnet (Nov 2025); team, investors and Category Labs treasury locked minimum 1 year, fully unlocked by Q4 2029.",
+ "governance_type": "foundation",
+ "governance_notes": null,
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "monad",
+ "contract_address": null,
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-11-10",
+   "event": "Coinbase announces token sales platform with Monad as first sale",
+   "source_url": "https://www.coinbase.com/blog/the-ideal-way-to-launch-introducing-token-sales-on-coinbase"
+  },
+  {
+   "date": "2025-11-17",
+   "event": "Sale opens",
+   "source_url": "https://www.coinbase.com/token-sales/monad"
+  },
+  {
+   "date": "2025-11-23",
+   "event": "Sale closes (1.47x oversubscribed, 276.05M USDC requested)",
+   "source_url": "https://www.coinbase.com/token-sales/monad"
+  },
+  {
+   "date": "2025-11-24",
+   "event": "Monad public mainnet and MON launch",
+   "source_url": "https://www.coindesk.com/tech/2025/11/24/monad-blockchain-goes-live-with-100b-token-supply-and-airdrop"
+  }
+ ],
+ "sources": [
+  "https://www.coinbase.com/token-sales/monad",
+  "https://monad.xyz/blog/mon-tokenomics-overview",
+  "https://www.coinbase.com/blog/the-ideal-way-to-launch-introducing-token-sales-on-coinbase",
+  "https://monad.xyz/about",
+  "https://www.coindesk.com/tech/2025/11/24/monad-blockchain-goes-live-with-100b-token-supply-and-airdrop",
+  "https://api.coingecko.com/api/v3/coins/monad"
+ ],
+ "last_verified": "2026-12-01",
+ "confidence": "high",
+ "_collector": "curated"
+}

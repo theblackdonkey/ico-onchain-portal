@@ -1,0 +1,71 @@
+{
+ "slug": "moondao",
+ "name": "MoonDAO",
+ "token_symbol": "MOONEY",
+ "summary_pt": "A MoonDAO é um coletivo global que busca descentralizar o acesso à pesquisa e exploração espacial. Entre dezembro de 2021 e o início de 2022 arrecadou mais de 2.600 ETH (cerca de US$ 8,3 milhões) via Juicebox, emitindo o token MOONEY, para comprar dois bilhetes de voo da Blue Origin.",
+ "summary_en": "MoonDAO is a global collective aiming to decentralize access to space research and exploration. From December 2021 into early 2022 it raised 2,600+ ETH (about $8.3M) on Juicebox, minting MOONEY, to buy two Blue Origin flight tickets.",
+ "category": "other",
+ "website": "https://moondao.com/",
+ "x_handle": "OfficialMoonDAO",
+ "founders": [
+  {
+   "name": "Pablo (first name as cited)",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Kori (first name as cited)",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum"
+ ],
+ "launchpad": "Juicebox",
+ "launchpad_url": "https://docs.juicebox.money/blog/moondao-config/",
+ "sale_type": "Juicebox funding cycle (1 ETH = 1,000,000 MOONEY: 50% to contributor, 50% reserved)",
+ "sale_start": "2021-12",
+ "sale_end": null,
+ "tge_date": null,
+ "raise_target_usd": null,
+ "raise_amount_usd": 8300000,
+ "sale_price_usd": null,
+ "fdv_at_sale_usd": null,
+ "tokens_sold": null,
+ "total_supply": null,
+ "tokenomics": [
+  {
+   "bucket": "Contributors (Juicebox)",
+   "pct": 50,
+   "vesting": "Minted on contribution"
+  },
+  {
+   "bucket": "Reserved (DAO community wallet)",
+   "pct": 50,
+   "vesting": "Held for future use such as rewarding contributors"
+  }
+ ],
+ "vesting_summary": "Funding cycle #1: 50% of minted MOONEY to contributors, 50% reserved for a DAO-governed community wallet; owner minting disabled.",
+ "governance_type": "multisig",
+ "governance_notes": "100% of withdrawn funds distributed to the MoonDAO Treasury, a Safe multisig (per Juicebox configuration). Raise in ETH (2,600+ ETH); USD is approximate per Juicebox docs.",
+ "dao_url": "https://juicebox.money/",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "mooney",
+ "contract_address": "0x20d4db1946859e2adb0e5acc2eac58047ad41395",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2021-12",
+   "event": "MoonDAO creates Juicebox project and starts raising to buy Blue Origin tickets",
+   "source_url": "https://docs.juicebox.money/blog/moondao-config/"
+  }
+ ],
+ "sources": [
+  "https://docs.juicebox.money/blog/moondao-config/",
+  "https://docs.juicebox.money/blog/moondao-highlight/"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

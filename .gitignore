@@ -1,0 +1,33 @@
+# Dependências e caches
+node_modules/
+**/__pycache__/
+*.pyc
+.cache/
+.vite/
+*.log
+npm-debug.log*
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Saída de build (gerada no CI / npm run build)
+public-site/
+site/public/data/
+
+# Ambientes e segredos — nunca commitar
+.env
+.env.*
+!.env.example
+*.pem
+id_rsa
+id_rsa.pub
+
+# Trabalho local dos coletores e screenshots (não fazem parte do site publicado)
+work/
+work_*/
+screens/
+tools/node_modules/
+
+# Workflow canônico: .github/workflows/pages.yml
+# (cópia antiga em deploy/ não vai para o repositório)

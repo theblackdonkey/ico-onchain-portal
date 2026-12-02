@@ -1,0 +1,88 @@
+{
+ "slug": "1609sat",
+ "name": "1609SAT",
+ "token_symbol": "SAT",
+ "summary_pt": "A 1609SAT é uma plataforma de preparação para o exame SAT com simulados no formato real, banco de questões por habilidade e um coach de IA, usada por estudantes de mais de 40 países. Foi o primeiro projeto do programa Apps da MetaDAO, levantando US$ 100 mil em novembro de 2026 com US$ 7,9 milhões comprometidos.",
+ "summary_en": "1609SAT is an SAT-prep platform with real-format practice tests, a skill-mapped question bank and an AI coach, used by students in 40+ countries. It was the first raise in MetaDAO's Apps program, taking $100K in November 2026 against $7.9M committed.",
+ "category": "consumer",
+ "website": "https://1609sat.com",
+ "x_handle": "1609SAT",
+ "founders": [
+  {
+   "name": "Alikhan Altaev",
+   "role": "Founder/CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Ramazan Shalgynbay",
+   "role": "CTO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO (Apps program)",
+ "launchpad_url": "https://metadao.com/companies/1609sat",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-11-05",
+ "sale_end": "2026-11-09",
+ "tge_date": "2026-11-09",
+ "raise_target_usd": 100000,
+ "raise_amount_usd": 100000,
+ "sale_price_usd": 0.01,
+ "fdv_at_sale_usd": 1000000.0,
+ "tokens_sold": 10000000,
+ "total_supply": 100000000,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 10,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 2.9,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 0,
+   "vesting": "Performance package (1 SAT): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2028-05-02"
+  },
+  {
+   "bucket": "Additional Allocation Vault",
+   "pct": 87.1,
+   "vesting": "Held in a DAO-controlled vault; release requires decision-market approval"
+  }
+ ],
+ "vesting_summary": "Sale tokens (10%) unlocked at close; 2.9% liquidity; 87.1% in an Additional Allocation Vault controlled by the DAO; team package of 1 token (none).",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $7,911,340.211404; contributors: 227.",
+ "dao_url": "https://www.01resolved.com/1609sat/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": null,
+ "contract_address": "BSwp4GjLnejXKqvmjueJmPXC7UZhNoF6RuMQJRpSmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-11-05",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://metadao.com/companies/1609sat"
+  },
+  {
+   "date": "2026-11-09",
+   "event": "Sale closes: $7,911,340.211404 committed by 227 wallets, $100,000 accepted at $0.01 per token",
+   "source_url": "https://www.01resolved.com/1609sat/overview"
+  }
+ ],
+ "sources": [
+  "https://metadao.com/companies/1609sat",
+  "https://www.01resolved.com/1609sat/overview",
+  "https://www.01resolved.com/ai/projects/1609sat.md",
+  "https://solanacompass.com/news/metadaos-1609sat-raise-closes-79x-oversubscribed-with-79m-committed-as-mori-finance-raise-opens"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

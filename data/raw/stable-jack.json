@@ -1,0 +1,123 @@
+{
+ "slug": "stable-jack",
+ "name": "Stable Jack",
+ "token_symbol": "JACK",
+ "summary_pt": "Stable Jack é um protocolo de rendimento fixo e alavancado na Avalanche. Fez IDO na Seedify (US$ 300 mil) e uma venda a preço fixo na Fjord Foundry entre março e abril de 2025, a US$ 0,20 por JACK e FDV de US$ 20 milhões, com 100% desbloqueado no TGE. A recepção de mercado foi fraca.",
+ "summary_en": "Stable Jack is a fixed and leveraged yield protocol on Avalanche. It ran a Seedify IDO ($300K) and a fixed-price Fjord Foundry sale in March-April 2025 at $0.20 per JACK and a $20M FDV, fully unlocked at TGE. Market reception was weak.",
+ "category": "DeFi",
+ "website": null,
+ "x_handle": null,
+ "founders": [
+  {
+   "name": "Caesar Julius",
+   "role": "Co-founder and CEO",
+   "x_or_linkedin": "https://x.com/CaesarJulius0"
+  },
+  {
+   "name": "Ulvi Cihan Dağdeviren",
+   "role": "Co-founder",
+   "x_or_linkedin": "https://www.linkedin.com/posts/ulvicihanda%C4%9Fdeviren_thats-a-big-step-for-the-future-of-stable-activity-7201964634193481729-KZdn"
+  },
+  {
+   "name": "Solomon (Suleyman H.)",
+   "role": "Co-founder and CTO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Avalanche",
+ "token_chains": [
+  "Avalanche"
+ ],
+ "launchpad": "Seedify",
+ "launchpad_url": "https://seedify.fund/igo/67dafe11cb70b3c0c66a3d6b",
+ "sale_type": "fixed price",
+ "sale_start": null,
+ "sale_end": "2025-03-28",
+ "tge_date": "2025-04-02",
+ "raise_target_usd": null,
+ "raise_amount_usd": 300000,
+ "sale_price_usd": 0.2,
+ "fdv_at_sale_usd": 20000000,
+ "tokens_sold": 1460000,
+ "total_supply": 100000000,
+ "tokenomics": [
+  {
+   "bucket": "Contributor program (Discount Tickets, post-TGE)",
+   "pct": 32,
+   "vesting": "900 days vesting"
+  },
+  {
+   "bucket": "Team and advisors",
+   "pct": 18,
+   "vesting": "180-day cliff, then 730 days vesting"
+  },
+  {
+   "bucket": "Treasury",
+   "pct": 10.6,
+   "vesting": "15% at TGE, 365 days vesting"
+  },
+  {
+   "bucket": "Public round (IDO)",
+   "pct": 10,
+   "vesting": "100% unlocked at TGE"
+  },
+  {
+   "bucket": "Contributor program (Discount Tickets, TGE)",
+   "pct": 10,
+   "vesting": "100% unlocked at TGE"
+  },
+  {
+   "bucket": "Angel round",
+   "pct": 8.7,
+   "vesting": "10% at TGE, 365 days vesting"
+  },
+  {
+   "bucket": "Liquidity / MM / exchanges",
+   "pct": 6.4,
+   "vesting": "60% at TGE, 180 days vesting"
+  },
+  {
+   "bucket": "Seed round",
+   "pct": 4.3,
+   "vesting": "10% at TGE, 365 days vesting"
+  }
+ ],
+ "vesting_summary": "Fixed supply of 100M JACK. Public IDO tokens 100% unlocked at TGE; team/advisors 180-day cliff then 730 days; angel and seed 10% at TGE then 365 days; contributor \"Discount Tickets\" 10% unlocked at TGE and 32% vesting over 900 days. Avalaunch prints angel as 8.7% although it lists 8.6M tokens; the printed percentage was kept so the list sums to 100%.",
+ "governance_type": "foundation",
+ "governance_notes": "No DAO found.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": null,
+ "contract_address": null,
+ "current_status": "unknown",
+ "timeline": [
+  {
+   "date": "2025-03-28",
+   "event": "Seedify IDO ends",
+   "source_url": "https://icodrops.com/stable-jack/"
+  },
+  {
+   "date": "2025-04-01",
+   "event": "Fjord Foundry public sale ends",
+   "source_url": "https://app.fjordfoundry.com/token-sales/0xFf73b83aBf184427CC79bd2B3326fB3B579F28d5"
+  },
+  {
+   "date": "2025-04-02",
+   "event": "TGE",
+   "source_url": "https://icodrops.com/stable-jack/"
+  }
+ ],
+ "sources": [
+  "https://icodrops.com/stable-jack/",
+  "https://www.panews.io/articles/lju7yz3j",
+  "https://medium.com/@4825vinay/web3-launchpads-deep-dive-2025-82df063d7b14",
+  "https://blog.avalaunch.app/stable-jack-x-avalaunch-ido-announcement/",
+  "https://blog.avalaunch.app/stable-jack-ama-project-overview-recap/",
+  "https://paragraph.com/@stable-jack/stable-jack-genesis",
+  "https://cryptototem.com/stable-jack/",
+  "https://stengarl.eth.limo/posts/stablejack-report/",
+  "https://naut.so/people/caesar"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "low"
+}

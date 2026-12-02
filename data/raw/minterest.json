@@ -1,0 +1,127 @@
+{
+ "slug": "minterest",
+ "name": "Minterest",
+ "token_symbol": "MINTY",
+ "summary_pt": "Minterest é um protocolo de empréstimos que promete devolver aos usuários o valor capturado em liquidações e taxas. Fez seu evento de token por LBP na Copper em fevereiro de 2022, arrecadando US$ 5,52 milhões. Em 2023 o fundador deixou o projeto após a empresa operadora ficar sem caixa, e o protocolo seguiu sob o núcleo da equipe, depois migrando para Taiko e Mantle.",
+ "summary_en": "Minterest is a lending protocol designed to return value captured from liquidations and fees to users. It held its token event via a Copper LBP in February 2022, raising $5.52M. In 2023 the founder left after the operating company ran out of runway, and the protocol continued under core team members, later expanding to Taiko and Mantle.",
+ "category": "DeFi",
+ "website": "https://minterest.com",
+ "x_handle": "Minterest",
+ "founders": [
+  {
+   "name": "Josh Rogers",
+   "role": "Founder and former CEO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum",
+  "Taiko",
+  "Mantle"
+ ],
+ "launchpad": "Copper (Fjord Foundry)",
+ "launchpad_url": "https://minterest.com/blog/minterest-lbp-token-event/",
+ "sale_type": "LBP",
+ "sale_start": "2022-02-08",
+ "sale_end": "2022-02-10",
+ "tge_date": null,
+ "raise_target_usd": null,
+ "raise_amount_usd": 5520000,
+ "sale_price_usd": 2.208,
+ "fdv_at_sale_usd": null,
+ "tokens_sold": 2500000,
+ "total_supply": 65902270,
+ "tokenomics": [
+  {
+   "bucket": "Team",
+   "pct": 27.24,
+   "vesting": "11-month cliff, then 48 months linear"
+  },
+  {
+   "bucket": "Rewards (staking and emissions)",
+   "pct": 19.02,
+   "vesting": "No cliff; 7-year vest (cooldown engine releases rewards monthly)"
+  },
+  {
+   "bucket": "Private sale",
+   "pct": 18.66,
+   "vesting": "8-month cliff, then 12 months linear"
+  },
+  {
+   "bucket": "Strategic reserve",
+   "pct": 16.23,
+   "vesting": "11-month cliff, then 60 months linear"
+  },
+  {
+   "bucket": "Ecosystem",
+   "pct": 7.28,
+   "vesting": "11-month cliff, then 48 months linear"
+  },
+  {
+   "bucket": "CAE / LBP participants",
+   "pct": 4.68,
+   "vesting": "Standard: 3-month cliff, 6-month linear; Lock and Load: 6-month cliff, 12-month linear"
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 3.72,
+   "vesting": "8-month cliff, then 24 months linear"
+  },
+  {
+   "bucket": "Marketing",
+   "pct": 1.52,
+   "vesting": "8-month cliff, then 12 months linear"
+  },
+  {
+   "bucket": "LaunchPad",
+   "pct": 1.35,
+   "vesting": "TBD"
+  },
+  {
+   "bucket": "Liquidity provision",
+   "pct": 0.3,
+   "vesting": "No vesting"
+  }
+ ],
+ "vesting_summary": "April 2024 updated tokenomics (Minterest docs): total supply reduced from 100M to 65,902,270 MINTY; percentages are token amounts over 65,902,270. LBP/CAE participants got a 20% bonus allocation with a 3-month cliff then 6-month linear vest (standard) or 6-month cliff then 12-month linear (Lock and Load); private sale 8-month cliff; team 11-month cliff then 48 months.",
+ "governance_type": "foundation",
+ "governance_notes": "Operated by Minterest Labs OU and, from 2023, by core contributors after an IP acquisition via secured-creditor sale; no token-voting DAO found.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "minterest",
+ "contract_address": "0x149cac67f1cd5d80651e7c9bb359ec285d821a05",
+ "current_status": "unknown",
+ "timeline": [
+  {
+   "date": "2021-09-16",
+   "event": "Unveiled with US$6.5M private raise",
+   "source_url": "https://www.prnewswire.com/news-releases/following-a-6-5m-raise-defi-lending-platform-minterest-builds-value-capturing-protocol-to-make-defi-fairer-301377964.html"
+  },
+  {
+   "date": "2022-02-08",
+   "event": "Copper LBP starts (start price 5.88 USDC)",
+   "source_url": "https://minterest.com/blog/minterest-lbp-token-event/"
+  },
+  {
+   "date": "2022-02-14",
+   "event": "Announces US$5.52M raised in LBP",
+   "source_url": "https://minterest.com/blog/minterest-post-lbp-announcement/"
+  },
+  {
+   "date": "2023-07-25",
+   "event": "Founder departs; project continues under core team",
+   "source_url": "https://minterest.com/blog/minterest-is-moving-forward/"
+  }
+ ],
+ "sources": [
+  "https://minterest.com/blog/minterest-lbp-token-event/",
+  "https://minterest.com/blog/minterest-post-lbp-announcement/",
+  "https://icodrops.com/minterest/",
+  "https://minterest.com/blog/minterest-is-moving-forward/",
+  "https://www.coingecko.com/en/coins/minterest",
+  "https://docs.minterest.com/minterest-faq/updated-tokenomics-april-2024.md"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

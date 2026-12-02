@@ -1,0 +1,91 @@
+{
+ "slug": "lombard",
+ "name": "Lombard",
+ "token_symbol": "BARD",
+ "summary_pt": "Lombard é uma infraestrutura para levar bitcoin on-chain, emissora do LBTC (BTC líquido com staking via Babylon). Sua venda comunitária na Buidlpad, em setembro de 2025, vendeu 1,5% da oferta de BARD a um FDV de US$ 450 milhões, captando US$ 6,75 milhões. Recebeu US$ 94,7 milhões em contribuições de 21.340 participantes.",
+ "summary_en": "Lombard is Bitcoin on-chain infrastructure and issuer of LBTC (liquid Babylon-staked BTC). Its September 2025 Buidlpad community sale sold 1.5% of BARD at a $450M FDV, raising $6.75M against $94.7M contributed by 21,340 participants.",
+ "category": "DeFi",
+ "website": "https://www.lombard.finance/",
+ "x_handle": "lombard_finance",
+ "founders": [
+  {
+   "name": "Jacob Phillips",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum / BNB Chain (Buidlpad; paid in USD, LBTC, BNB)",
+ "token_chains": [
+  "Ethereum"
+ ],
+ "launchpad": "Buidlpad",
+ "launchpad_url": "https://buidlpad.com",
+ "sale_type": "fixed price, priority allocations + pro-rata",
+ "sale_start": null,
+ "sale_end": "2025-09-09",
+ "tge_date": "2025-09-18",
+ "raise_target_usd": 6750000,
+ "raise_amount_usd": 6750000,
+ "sale_price_usd": 0.675,
+ "fdv_at_sale_usd": 450000000,
+ "tokens_sold": 15000000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Ecosystem (airdrops, activation, community sale 1.5%, development)",
+   "pct": 35,
+   "vesting": "Mixed; community sale unlocked at TGE; development 14.25% linear over 24 months"
+  },
+  {
+   "bucket": "Core contributors",
+   "pct": 25,
+   "vesting": "48-month lock-up, linear from month 12"
+  },
+  {
+   "bucket": "Liquid Bitcoin Foundation",
+   "pct": 20,
+   "vesting": "4.25% at TGE, rest linear 3 years"
+  },
+  {
+   "bucket": "Early investors",
+   "pct": 20,
+   "vesting": "48-month lock-up, linear from month 12"
+  }
+ ],
+ "vesting_summary": "Community sale fully unlocked at TGE; 22.5% of supply circulating at launch.",
+ "governance_type": "hybrid",
+ "governance_notes": "BARD is the governance token; the Liquid Bitcoin Foundation stewards the protocol and grants.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "lombard-protocol",
+ "contract_address": "0xf0db65d17e30a966c2ae6a21f6bba71cea6e9754",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-08-19",
+   "event": "Community sale at $450M valuation announced",
+   "source_url": "https://www.theblock.co/news/deals/2025-08-19-bitcoin-lombard-bard-token-sale-450-million-valuation-buidlpad-367548"
+  },
+  {
+   "date": "2025-09-09",
+   "event": "Sale concludes: $94.7M contributions",
+   "source_url": "https://www.lombard.finance/blog/lombard-attracts-94-7-m-contributions-for-bard-community-sale-on-buidlpad/"
+  },
+  {
+   "date": "2025-09-18",
+   "event": "BARD TGE",
+   "source_url": "https://docs.lombard.finance/learn/tokenomics"
+  }
+ ],
+ "sources": [
+  "https://www.lombard.finance/blog/bard-tokenomics/",
+  "https://www.lombard.finance/blog/lombard-attracts-94-7-m-contributions-for-bard-community-sale-on-buidlpad/",
+  "https://www.theblock.co/news/deals/2025-08-19-bitcoin-lombard-bard-token-sale-450-million-valuation-buidlpad-367548",
+  "https://docs.lombard.finance/learn/tokenomics",
+  "https://daysevent.com/speakers/jacob",
+  "https://api.coingecko.com/api/v3/coins/lombard-protocol"
+ ],
+ "last_verified": "2026-12-01",
+ "confidence": "high",
+ "_collector": "curated"
+}

@@ -1,0 +1,124 @@
+{
+ "slug": "fogo",
+ "name": "Fogo",
+ "token_symbol": "FOGO",
+ "summary_pt": "Fogo é uma blockchain de camada 1 de alta velocidade baseada na SVM (Solana Virtual Machine), voltada para trading. Cancelou uma pré-venda de US$ 20 milhões na Echo/Sonar e, em vez disso, vendeu 2% da oferta via Binance Wallet Prime Sale (on-chain) em janeiro de 2026, a US$ 0,035 (FDV de US$ 350 milhões), captando cerca de US$ 7 milhões.",
+ "summary_en": "Fogo is a high-speed SVM Layer 1 aimed at trading. It cancelled a $20M presale and instead sold 2% of supply through an on-chain Binance Wallet Prime Sale in January 2026 at $0.035 ($350M FDV), raising ~$7M.",
+ "category": "L1",
+ "website": "https://www.fogo.io/",
+ "x_handle": "Fogo",
+ "founders": [
+  {
+   "name": "Robert Sagurton",
+   "role": "Co-founder (conceived Fogo; ex-Jump Crypto)",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Douglas Colkitt",
+   "role": "Co-founder (conceived Fogo; ex-Citadel)",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "BNB Chain (Binance Wallet / PancakeSwap)",
+ "token_chains": [
+  "Fogo"
+ ],
+ "launchpad": "Binance Wallet Prime Sale",
+ "launchpad_url": "https://www.binance.com/en/binancewallet",
+ "sale_type": "pro-rata subscription (BNB deposits)",
+ "sale_start": "2026-01-13",
+ "sale_end": "2026-01-13",
+ "tge_date": "2026-01-15",
+ "raise_target_usd": null,
+ "raise_amount_usd": 7000000,
+ "sale_price_usd": 0.035,
+ "fdv_at_sale_usd": 350000000,
+ "tokens_sold": 200000000,
+ "total_supply": 10000000000,
+ "tokenomics": [
+  {
+   "bucket": "Core Contributors",
+   "pct": 34,
+   "vesting": "Locked at TGE; 4 years from 26 Sep 2025 with 12-month cliff"
+  },
+  {
+   "bucket": "Foundation",
+   "pct": 21.76,
+   "vesting": "Fully unlocked; grants, incentives and ecosystem programs"
+  },
+  {
+   "bucket": "Institutional Investors",
+   "pct": 12.06,
+   "vesting": "Fully locked; unlock starts 26 Sep 2026"
+  },
+  {
+   "bucket": "Echo raises (community sale)",
+   "pct": 8.68,
+   "vesting": "Locked at TGE; 4 years from 26 Sep 2025 with 12-month cliff"
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 7,
+   "vesting": "Locked; 4 years from 26 Sep 2025 with 12-month cliff"
+  },
+  {
+   "bucket": "Community airdrop (incl. 1.5% mainnet distribution, 4.5% future rewards)",
+   "pct": 6,
+   "vesting": "Fully unlocked"
+  },
+  {
+   "bucket": "Launch liquidity",
+   "pct": 6.5,
+   "vesting": "Fully unlocked; third-party liquidity at launch"
+  },
+  {
+   "bucket": "Binance Prime Sale",
+   "pct": 2,
+   "vesting": "Fully unlocked"
+  },
+  {
+   "bucket": "Burned",
+   "pct": 2,
+   "vesting": "Burned at launch"
+  }
+ ],
+ "vesting_summary": "Genesis supply 10B FOGO (inflationary, 2% per year via validator rewards). 63.74% locked at launch, unlocking over 4 years. Core contributors, advisors and Echo-sale tokens: 12-month cliff then linear over four years from 26 Sep 2025. Institutional investors unlock from 26 Sep 2026. 2% of genesis supply burned.",
+ "governance_type": "foundation",
+ "governance_notes": "A Fogo Foundation, independente da equipe, oferece um \"framework inicial de governança\" rápido e coordenado, evitando descentralização prematura. Um relatório de terceiros (Kairos Research) recomenda Fogo Improvement Proposals com voto ponderado por stake; a adoção não foi confirmada em fonte primária.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "fogo",
+ "contract_address": null,
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-12-12",
+   "event": "Planned $20M presale at $1B FDV cancelled; 2% redirected to airdrop",
+   "source_url": "https://www.theblock.co/news/ecosystems/2025-12-12-fogo-solana-svm-airdrop-token-sale-mainnet-launch-382435"
+  },
+  {
+   "date": "2026-01-13",
+   "event": "Binance Wallet Prime Sale ($0.035)",
+   "source_url": "https://icodrops.com/fogo/"
+  },
+  {
+   "date": "2026-01-15",
+   "event": "Mainnet + TGE",
+   "source_url": "https://www.theblock.co/news/business/2026-01-15-fogo-launches-high-speed-blockchain-mainnet-7-million-binance-token-sale-385663"
+  }
+ ],
+ "sources": [
+  "https://www.theblock.co/news/ecosystems/2025-12-12-fogo-solana-svm-airdrop-token-sale-mainnet-launch-382435",
+  "https://icodrops.com/fogo/",
+  "https://www.theblock.co/news/business/2026-01-15-fogo-launches-high-speed-blockchain-mainnet-7-million-binance-token-sale-385663",
+  "https://api.coingecko.com/api/v3/coins/fogo",
+  "https://www.fogo.io/blog/introducing-the-fogo-foundation",
+  "https://www.fogo.io/blog/fogo-validator-design",
+  "https://www.fogo.io/blog/introducing-fogo-tokenomics---performance-without-compromise",
+  "https://www.coingecko.com/learn/what-is-fogo",
+  "https://app.tokenomics.com/tokenomics/fogo"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium",
+ "_collector": "curated"
+}

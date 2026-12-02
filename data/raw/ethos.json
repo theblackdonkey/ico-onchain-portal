@@ -1,0 +1,129 @@
+{
+ "slug": "ethos",
+ "name": "Ethos Network",
+ "token_symbol": "WHUF",
+ "summary_pt": "Ethos é um protocolo de reputação on-chain na Base, no qual usuários fazem stake de WHUF para 'avalizar' (vouch) outras pessoas. Em setembro de 2026 realizou um leilão inglês via Sonar vendendo 20% da oferta, com lances públicos. O leilão aceitou US$ 8,4 milhões de 1.560 participantes.",
+ "summary_en": "Ethos is an on-chain reputation protocol on Base where users stake WHUF to vouch for others. In September 2026 it ran a public-bid English auction via Sonar selling 20% of supply, accepting $8.4M from 1,560 participants.",
+ "category": "consumer",
+ "website": "https://ethos.network",
+ "x_handle": "ethos_network",
+ "founders": [
+  {
+   "name": "Serpin Taxt (Trevor Thompson)",
+   "role": "Co-founder & CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Ben Walther (pseudonym \"smirks\")",
+   "role": "Co-founder & CTO (pseudonymous handle)",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Base",
+ "token_chains": [
+  "Base"
+ ],
+ "launchpad": "Sonar (Echo)",
+ "launchpad_url": "https://echo.xyz/sonar",
+ "sale_type": "English auction ($1M start FDV, $99M cap FDV)",
+ "sale_start": "2026-09-01",
+ "sale_end": "2026-09-04",
+ "tge_date": "2026-09-08",
+ "raise_target_usd": null,
+ "raise_amount_usd": 8400000,
+ "sale_price_usd": 4.2,
+ "fdv_at_sale_usd": 42000000,
+ "tokens_sold": 2000000,
+ "total_supply": 10000000,
+ "tokenomics": [
+  {
+   "bucket": "Team (founders, team members, advisors)",
+   "pct": 28.94,
+   "vesting": "4-year vesting with 1-year cliff, then linear over the following 36 months from TGE"
+  },
+  {
+   "bucket": "Token sale",
+   "pct": 20,
+   "vesting": "30-day lock from TGE (price-guarantee period); non-transferable until 2026-10-08"
+  },
+  {
+   "bucket": "Contributor rewards",
+   "pct": 18,
+   "vesting": "Continuous decay emission; Foundation-adjustable rate"
+  },
+  {
+   "bucket": "Early supporters (pre-seed 8.00% + seed 3.06%)",
+   "pct": 11.06,
+   "vesting": "24 months with 6-month cliff: 25% at cliff, rest 75% linear monthly over 18 months"
+  },
+  {
+   "bucket": "Treasury (Foundation)",
+   "pct": 10,
+   "vesting": "8%: 12-month cliff then linear over 24 months; 2% liquidity: available after 30-day lock (2026-10-08)"
+  },
+  {
+   "bucket": "Ecosystem development",
+   "pct": 5,
+   "vesting": "Ethos Foundation discretion"
+  },
+  {
+   "bucket": "Bounties",
+   "pct": 5,
+   "vesting": "Ethos Foundation discretion"
+  },
+  {
+   "bucket": "XP bonus pool",
+   "pct": 2,
+   "vesting": "Unlocks with sale tokens (extra on top of the 20% sale allocation)"
+  }
+ ],
+ "vesting_summary": "Fixed 10M $WHUF supply, no emissions beyond the pre-allocated contributor-rewards pool. Team tokens: 4-year schedule with 1-year cliff. Early supporters: 24 months with 6-month cliff. Sale tokens locked 30 days from TGE (until 2026-10-08), usable only for vouching meanwhile. Treasury 8% on 12-month cliff + 24 months linear.",
+ "governance_type": "foundation",
+ "governance_notes": "Sem DAO. A Ethos Foundation (Ilhas Cayman) detém a propriedade intelectual; upgrades e parâmetros críticos exigem multisig 3 de 5 e detentores de $WHUF não têm direitos de voto. Segundo o white paper, a propriedade do contrato é renunciada após 08/10/2026.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "whuffie",
+ "contract_address": "0xeeee77bC7e82c0d4166d52F58239D4c5Bf41eeee",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-09-01",
+   "event": "Auction opens",
+   "source_url": "https://www.ethos.network/post/whuf-auction-results-and-tge"
+  },
+  {
+   "date": "2026-09-06",
+   "event": "Refunds distributed",
+   "source_url": "https://www.ethos.network/post/whuf-auction-results-and-tge"
+  },
+  {
+   "date": "2026-09-07",
+   "event": "Results: $8.4M accepted, 1,560 participants",
+   "source_url": "https://www.ethos.network/post/whuf-auction-results-and-tge"
+  },
+  {
+   "date": "2026-09-08",
+   "event": "TGE; 60,530.73 unused referral WHUF burned",
+   "source_url": "https://www.ethos.network/post/whuf-auction-results-and-tge"
+  },
+  {
+   "date": "2026-10-08",
+   "event": "Transfer lock ends",
+   "source_url": "https://www.ethos.network/post/whuf-auction-results-and-tge"
+  }
+ ],
+ "sources": [
+  "https://www.ethos.network/post/whuf-auction-results-and-tge",
+  "https://help.ethos.network/help/whuf-auction-results",
+  "https://ethos-foundation.org/disclosures.pdf",
+  "https://www.ethos.network/post/who-are-the-ethos-founders",
+  "https://api.coingecko.com/api/v3/coins/whuffie",
+  "https://blockworks.com/token-transparency/filing/ethos",
+  "https://help.ethos.network/help/who-governs-whuf",
+  "https://whitepaper.ethos.network/security/contracts-and-ownership",
+  "https://whitepaper.ethos.network/assets/ethos_token_whitepaper_v1.1.pdf"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium",
+ "_collector": "curated"
+}

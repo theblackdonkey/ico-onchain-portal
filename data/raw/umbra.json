@@ -1,0 +1,134 @@
+{
+ "slug": "umbra",
+ "name": "Umbra",
+ "token_symbol": "UMBRA",
+ "summary_pt": "A Umbra é um protocolo de privacidade na Solana, baseado na Arcium, que permite transferências e swaps privados e oferece SDK para carteiras e dApps. Seu ICO na MetaDAO em outubro de 2025 recebeu US$ 154,9 milhões em compromissos de 10,5 mil carteiras, mas aceitou apenas US$ 3 milhões (teto).",
+ "summary_en": "Umbra is an Arcium-powered privacy protocol on Solana enabling private transfers and swaps, with an SDK for wallets and dApps. Its October 2025 MetaDAO ICO drew $154.9M in commitments from 10.5k wallets but accepted only its $3M cap.",
+ "category": "infra",
+ "website": "https://umbraprivacy.com",
+ "x_handle": "UmbraPrivacy",
+ "founders": [
+  {
+   "name": "Krutarth Shah",
+   "role": "CEO / Co-Founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Calisto Abel (Calisto Mathias)",
+   "role": "CTO / Co-Founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Pranay Milind Bagde",
+   "role": "CPO / Co-Founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO",
+ "launchpad_url": "https://metadao.com/companies/umbra",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2025-10-06",
+ "sale_end": "2025-10-10",
+ "tge_date": "2025-10-10",
+ "raise_target_usd": 750000,
+ "raise_amount_usd": 3000000,
+ "sale_price_usd": 0.3,
+ "fdv_at_sale_usd": 8549444.4,
+ "tokens_sold": 10000000,
+ "total_supply": 28498148,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 35.09,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 17.54,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 47.37,
+   "vesting": "Performance package (13.5M UMBRA): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2027-04-03"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (13.5M UMBRA) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2027-04-03.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $154,943,746; contributors: 10,519.",
+ "dao_url": "https://www.01resolved.com/umbra/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "umbra",
+ "contract_address": "PRVT6TB7uss3FrUd2D9xs2zqDBsa3GbMJMwCQsgmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-10-06",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://metadao.com/companies/umbra"
+  },
+  {
+   "date": "2025-10-10",
+   "event": "Sale closes: $154,943,746 committed by 10,519 wallets, $3,000,000 accepted at $0.3 per token",
+   "source_url": "https://www.01resolved.com/umbra/overview"
+  },
+  {
+   "date": "2025-11-15",
+   "event": "Decision market approved: Umbra-001 - Fund Umbra Security Audits",
+   "source_url": "https://www.01resolved.com/umbra/proposals/71nYHjLpgY7evn9G4UaGCBd6cYHpGWzrzd3ESs2KUduG"
+  },
+  {
+   "date": "2026-01-17",
+   "event": "Decision market approved: Umbra: Road to Mainnet & Operational Expansion",
+   "source_url": "https://www.01resolved.com/umbra/proposals/3seyB3i5bLQcUReaQoLkgwkNbVH7U7nnfiAFVaNawU6F"
+  },
+  {
+   "date": "2026-05-04",
+   "event": "Decision market approved: UMBRA-003: Align Strategic Investors and Rebalance Liquidity",
+   "source_url": "https://www.01resolved.com/umbra/proposals/2a5qE2E8pSv2EqHAfDvAuKHqMpMubBVjGPZr7bChiZKy"
+  },
+  {
+   "date": "2026-08-03",
+   "event": "Decision market rejected: Transfers 1,568,349.29 USDC from the treasury to an external wallet",
+   "source_url": "https://www.01resolved.com/umbra/proposals/8sysa3XPrvKPmUA4qoZCn9h4vp7Mb45Ynezg542nui8Q"
+  },
+  {
+   "date": "2026-09-11",
+   "event": "Decision market approved: UMBRA Buyback",
+   "source_url": "https://www.01resolved.com/umbra/proposals/GmifYiQGc7nE6PSbWQVmPFq2HCkrCeJwvwwu6EsvrHyB"
+  },
+  {
+   "date": "2026-09-18",
+   "event": "Decision market approved: Convert Up to $300,000 of Umbra (Phoenix DAO) Treasury USDC to USDv",
+   "source_url": "https://www.01resolved.com/umbra/proposals/2gp6SCEYhMRymhA6BrwxYkxr1zmfCgHnsoxT5hXNWV4r"
+  },
+  {
+   "date": "2026-10-12",
+   "event": "Decision market approved: Liquidity Consolidation Proposal",
+   "source_url": "https://www.01resolved.com/umbra/proposals/CYdZd78jm4iH6XBDRdSTHdpkvp4F81y3YL4reeGTaxfD"
+  },
+  {
+   "date": "2026-10-19",
+   "event": "Decision market approved: Optimist–Nimbus Partnership Proposal",
+   "source_url": "https://www.01resolved.com/umbra/proposals/D3dbiHmUYceurHbjRZJuUvnRrGgGcHhHDx6LkLVh37E9"
+  },
+  {
+   "date": "2026-10-23",
+   "event": "Decision market approved: Umbra: Budget Increase Proposal (V2 Launch)",
+   "source_url": "https://www.01resolved.com/umbra/proposals/13baNpxYCRjSdrVSBpQuzqqtoDtW1hAXm9kRszZK2dY2"
+  }
+ ],
+ "sources": [
+  "https://metadao.com/companies/umbra",
+  "https://www.01resolved.com/umbra/overview",
+  "https://www.01resolved.com/ai/projects/umbra.md",
+  "https://blockworks.com/token-transparency/filing/umbra",
+  "https://www.theblock.co/news/ecosystems/2025-10-10-solana-arcium-privacy-protocol-umbra-ico-metadao-373997"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

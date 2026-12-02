@@ -1,0 +1,124 @@
+{
+ "slug": "galaxy-fight-club",
+ "name": "Galaxy Fight Club",
+ "token_symbol": "GCOIN",
+ "summary_pt": "Galaxy Fight Club é um jogo PvP de luta entre coleções de NFT (cross-IP) na Polygon. Fez IDO na Polkastarter em janeiro de 2022, arrecadando US$ 2 milhões a US$ 0,50 por GCOIN, após rodada seed de US$ 7 milhões. O token perdeu quase todo o valor, refletindo o colapso do GameFi pós-2021.",
+ "summary_en": "Galaxy Fight Club is a cross-IP NFT PvP fighting game on Polygon. It held a Polkastarter IDO in January 2022, raising $2M at $0.50 per GCOIN after a $7M seed round. The token lost nearly all its value, reflecting the post-2021 GameFi collapse.",
+ "category": "gaming",
+ "website": "https://galaxyfightclub.com",
+ "x_handle": "GalaxyFight_NFT",
+ "founders": [
+  {
+   "name": "Ado (single name)",
+   "role": "Founder (pseudonymous; leads business and marketing)",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Dan Le",
+   "role": "Chief Game Officer (core team)",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Yassin (surname not disclosed)",
+   "role": "Chief Marketing Officer (core team)",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Dave (surname not disclosed)",
+   "role": "Lead blockchain developer (core team)",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Polygon",
+ "token_chains": [
+  "Polygon"
+ ],
+ "launchpad": "Polkastarter",
+ "launchpad_url": "https://polkastarter.com/projects/galaxy-fight-club",
+ "sale_type": "fixed price",
+ "sale_start": null,
+ "sale_end": "2022-01-07",
+ "tge_date": "2022-01-07",
+ "raise_target_usd": null,
+ "raise_amount_usd": 2000000,
+ "sale_price_usd": 0.5,
+ "fdv_at_sale_usd": 75000000,
+ "tokens_sold": 4000000,
+ "total_supply": 150000000,
+ "tokenomics": [
+  {
+   "bucket": "Gaming issuance",
+   "pct": 40.88,
+   "vesting": null
+  },
+  {
+   "bucket": "Team",
+   "pct": 20,
+   "vesting": null
+  },
+  {
+   "bucket": "Seed round",
+   "pct": 10,
+   "vesting": "3m lock-up, 18m"
+  },
+  {
+   "bucket": "Private round",
+   "pct": 10,
+   "vesting": "1.5m lock-up, 18m"
+  },
+  {
+   "bucket": "Treasury",
+   "pct": 8.5,
+   "vesting": null
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 4,
+   "vesting": null
+  },
+  {
+   "bucket": "IDO",
+   "pct": 3.12,
+   "vesting": "25% TGE, 3 months"
+  },
+  {
+   "bucket": "Marketing",
+   "pct": 2,
+   "vesting": null
+  },
+  {
+   "bucket": "Advisory",
+   "pct": 1.5,
+   "vesting": null
+  }
+ ],
+ "vesting_summary": "IDO: 25% at TGE, 3 months vesting.",
+ "governance_type": "foundation",
+ "governance_notes": "Company-led.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "galaxy-fight-club",
+ "contract_address": "0x071ac29d569a47ebffb9e57517f855cb577dcc4c",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2021-11",
+   "event": "US$7M seed round led by Sequoia (per press release)",
+   "source_url": "https://www.prnewswire.com/news-releases/galaxy-fight-club-raises-7m-to-build-the-first-cross-ip-pvp-game-for-the-nft-metaverse-301472788.html"
+  },
+  {
+   "date": "2022-01-07",
+   "event": "Polkastarter IDO and TGE",
+   "source_url": "https://icodrops.com/galaxy-fight-club/"
+  }
+ ],
+ "sources": [
+  "https://icodrops.com/galaxy-fight-club/",
+  "https://polkastarter.com/projects/galaxy-fight-club",
+  "https://www.coingecko.com/en/coins/galaxy-fight-club",
+  "https://whitepaper.galaxyfightclub.com/team",
+  "https://galaxyfightclub.medium.com/galaxy-fight-club-raises-7m-to-build-the-first-cross-ip-pvp-game-for-the-nft-metaverse-4f10bad2a341"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

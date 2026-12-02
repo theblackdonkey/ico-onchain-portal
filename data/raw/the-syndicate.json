@@ -1,0 +1,94 @@
+{
+ "slug": "the-syndicate",
+ "name": "The Syndicate",
+ "token_symbol": "GANG",
+ "summary_pt": "The Syndicate é um jogo de estratégia de máfia na Solana, gratuito para jogar, que paga prêmios semanais em USDC sem token especulativo dentro do jogo. Levantou US$ 600 mil na Backable (plataforma permissionless da MetaDAO) em outubro de 2026, com 5% do supply para o investidor anterior Colosseum.",
+ "summary_en": "The Syndicate is a free-to-play mafia strategy game on Solana that pays weekly USDC prizes without a speculative in-game token. It raised $600K on Backable (MetaDAO's permissionless launchpad) in October 2026, with 5% of supply going to prior investor Colosseum.",
+ "category": "gaming",
+ "website": "https://thesyndicate.games",
+ "x_handle": "syndicategameHQ",
+ "founders": [
+  {
+   "name": "Timothy Williams",
+   "role": "Founder / CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Jon Williams",
+   "role": "Co-Founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Joseph Williams",
+   "role": "Co-Founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "Futardio / Backable (MetaDAO permissionless)",
+ "launchpad_url": "https://backable.biz/raises/EFUKEM6oaUMdCtVvgaqeV2E9baZ1ikkLng1kTakvjU7k",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-10-07",
+ "sale_end": "2026-10-11",
+ "tge_date": "2026-10-11",
+ "raise_target_usd": 250000,
+ "raise_amount_usd": 600000,
+ "sale_price_usd": 0.06,
+ "fdv_at_sale_usd": 1629473.64,
+ "tokens_sold": 10000000,
+ "total_supply": 27157894,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 36.82,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 10.68,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 47.5,
+   "vesting": "Performance package (12.9M GANG): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2028-04-03"
+  },
+  {
+   "bucket": "Additional Allocation Vault",
+   "pct": 5,
+   "vesting": "Held in a DAO-controlled vault; release requires decision-market approval"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (12.9M GANG) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2028-04-03.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $631,770.75; contributors: 200.",
+ "dao_url": "https://www.01resolved.com/the-syndicate/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "the-syndicate",
+ "contract_address": "syQqkspvb2PRr1meJ5pJDmhgxwc4hUou2TMjjrTmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-10-07",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://backable.biz/raises/EFUKEM6oaUMdCtVvgaqeV2E9baZ1ikkLng1kTakvjU7k"
+  },
+  {
+   "date": "2026-10-11",
+   "event": "Sale closes: $631,770.75 committed by 200 wallets, $600,000 accepted at $0.06 per token",
+   "source_url": "https://www.01resolved.com/the-syndicate/overview"
+  }
+ ],
+ "sources": [
+  "https://backable.biz/raises/EFUKEM6oaUMdCtVvgaqeV2E9baZ1ikkLng1kTakvjU7k",
+  "https://www.01resolved.com/the-syndicate/overview",
+  "https://www.01resolved.com/ai/projects/the-syndicate.md",
+  "https://blockworks.com/token-transparency/filing/the-syndicate",
+  "https://backable.biz/raises/EFUKEM6oaUMdCtVvgaqeV2E9baZ1ikkLng1kTakvjU7k/agents.md"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

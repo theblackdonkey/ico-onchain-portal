@@ -1,0 +1,104 @@
+{
+ "slug": "okletsplay",
+ "name": "OkLetsPlay",
+ "token_symbol": "OKLP",
+ "summary_pt": "OkLetsPlay é uma plataforma de torneios e apostas em e-sports/jogos casuais com recompensas em cripto. Fez IDO na Polkastarter em abril de 2022, arrecadando US$ 1,25 milhão a US$ 0,02 por token. O token não está mais ativo no CoinGecko.",
+ "summary_en": "OkLetsPlay is a tournament and wagering platform for e-sports and casual games with crypto rewards. It held a Polkastarter IDO in April 2022, raising $1.25M at $0.02 per token. The token is no longer active on CoinGecko.",
+ "category": "gaming",
+ "website": null,
+ "x_handle": null,
+ "founders": [
+  {
+   "name": "Russell (Russ) Aleksey",
+   "role": "Founder and CEO (inventor of the OkLetsPlay patents)",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": null,
+ "token_chains": [],
+ "launchpad": "Polkastarter",
+ "launchpad_url": "https://polkastarter.com/projects/okletsplay",
+ "sale_type": "fixed price",
+ "sale_start": null,
+ "sale_end": "2022-04-20",
+ "tge_date": "2022-04-28",
+ "raise_target_usd": null,
+ "raise_amount_usd": 1250000,
+ "sale_price_usd": 0.02,
+ "fdv_at_sale_usd": 20000000,
+ "tokens_sold": 62500000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Community",
+   "pct": 30,
+   "vesting": "1% at TGE, 1-month cliff, then 2.06% monthly"
+  },
+  {
+   "bucket": "Team",
+   "pct": 18,
+   "vesting": "9-month cliff, then 4.17% monthly"
+  },
+  {
+   "bucket": "Exchanges & liquidity",
+   "pct": 15,
+   "vesting": "2.0625% at TGE, 1-month cliff"
+  },
+  {
+   "bucket": "Reserve",
+   "pct": 12.75,
+   "vesting": "3-month cliff, then 5.56% monthly"
+  },
+  {
+   "bucket": "Private rounds",
+   "pct": 10,
+   "vesting": "0% at TGE, 4-month cliff, then 4.17% monthly"
+  },
+  {
+   "bucket": "Public sale (Polkastarter IDO)",
+   "pct": 6.25,
+   "vesting": "20% linear over 5 months (as listed by ICO Drops)"
+  },
+  {
+   "bucket": "Ecosystem",
+   "pct": 4,
+   "vesting": null
+  },
+  {
+   "bucket": "Offering partners",
+   "pct": 4,
+   "vesting": null
+  }
+ ],
+ "vesting_summary": "Allocation per DropsTab (sums to 100%); per-bucket vesting per Chain Broker. Team locked 9 months, then 4.17% per month; community 1% at TGE then 2.06% monthly. CryptoTotem lists a different split (e.g. public 2.07%, private 8.67%, reserve 15.26%); the DropsTab/ICO Drops version was kept because it matches the 6.25% public sale already in the record.",
+ "governance_type": "foundation",
+ "governance_notes": "Company-led.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": null,
+ "contract_address": null,
+ "current_status": "unknown",
+ "timeline": [
+  {
+   "date": "2022-04-20",
+   "event": "Polkastarter IDO ends",
+   "source_url": "https://icodrops.com/okletsplay/"
+  },
+  {
+   "date": "2022-04-28",
+   "event": "TGE",
+   "source_url": "https://icodrops.com/okletsplay/"
+  }
+ ],
+ "sources": [
+  "https://icodrops.com/okletsplay/",
+  "https://launchverse.space/polkastarter_368",
+  "https://dropstab.com/coins/okletsplay/fundraising",
+  "https://chainbroker.io/projects/okletsplay/",
+  "https://cryptototem.com/oklets-play-oklp/",
+  "https://web.archive.org/web/2023/https://medium.com/@okletsplay/interview-with-russel-russ-aleksey-the-founder-and-ceo-4521d65d9243",
+  "https://web.archive.org/web/2023/https://medium.com/@okletsplay/announcement-okletsplay-ido-is-happening-on-polkastarter-92d912587268"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "low"
+}

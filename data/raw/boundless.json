@@ -1,0 +1,119 @@
+{
+ "slug": "boundless",
+ "name": "Boundless",
+ "token_symbol": "ZKC",
+ "summary_pt": "Boundless, incubado pela RISC Zero, é um mercado descentralizado de provas de conhecimento zero (ZK) para qualquer blockchain. Vendeu ZKC na Capital Launchpad da Kaito entre agosto e setembro de 2025 a US$ 0,29 (FDV de US$ 290 milhões), captando US$ 4 milhões.",
+ "summary_en": "Boundless, incubated by RISC Zero, is a decentralized zero-knowledge proving marketplace for any chain. It sold ZKC on Kaito's Capital Launchpad in Aug-Sep 2025 at $0.29 ($290M FDV), raising $4M.",
+ "category": "infra",
+ "website": "https://beboundless.xyz/",
+ "x_handle": "boundless_xyz",
+ "founders": [
+  {
+   "name": "Shiv Shankar",
+   "role": "CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Jeremy Bruestle",
+   "role": "Co-founder of RISC Zero (Boundless originator) and RISC Zero CEO",
+   "x_or_linkedin": "https://x.com/BruestleJeremy"
+  },
+  {
+   "name": "Brian Retford",
+   "role": "Co-founder of RISC Zero (Boundless originator); left in 2024",
+   "x_or_linkedin": "https://x.com/BrianRetford"
+  }
+ ],
+ "chain": "Base",
+ "token_chains": [
+  "Ethereum",
+  "Base"
+ ],
+ "launchpad": "Kaito Capital Launchpad",
+ "launchpad_url": "https://capital.kaito.ai",
+ "sale_type": "fixed price, curated allocation",
+ "sale_start": "2025-08-25",
+ "sale_end": "2025-09-01",
+ "tge_date": "2025-09-15",
+ "raise_target_usd": 4000000,
+ "raise_amount_usd": 4000000,
+ "sale_price_usd": 0.29,
+ "fdv_at_sale_usd": 290000000,
+ "tokens_sold": 13790000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Ecosystem Fund",
+   "pct": 31,
+   "vesting": "Grants, developer tooling, protocol maintenance; 1-year cliff then 24 months linear (Tokenomics.com: 27.5% at TGE, 18% after 1-year cliff, rest monthly over 24 months)"
+  },
+  {
+   "bucket": "Core Team",
+   "pct": 20,
+   "vesting": "1-year cliff, then 24 months linear"
+  },
+  {
+   "bucket": "Investors",
+   "pct": 21.5,
+   "vesting": "25% unlocked after 1 year, rest linear over 24 months"
+  },
+  {
+   "bucket": "Strategic Growth Fund",
+   "pct": 18,
+   "vesting": "Enterprise integrations and institutional prover onboarding; unlocks gradually (12 months per Boundless blog via BingX; 36 months per Tokenomics.com)"
+  },
+  {
+   "bucket": "RISC Zero (zkVM R&D)",
+   "pct": 3.5,
+   "vesting": "Same schedule as core team: 1-year cliff, then 24 months linear"
+  },
+  {
+   "bucket": "Community Sale & Airdrop",
+   "pct": 6,
+   "vesting": "Sale: 50% at TGE, 50% after 6 months; airdrop: 100% at TGE"
+  }
+ ],
+ "vesting_summary": "Team, RISC Zero and investor tokens: 1-year cliff then 24 months linear (investors 25% after 1 year). Community sale tokens 50% at TGE and 50% after six months; airdrop 100% at TGE. Inflation 7% in year 1 tapering to 3% from year 8 (later changed by governance toward fixed supply). Allocation as announced Aug 2025.",
+ "governance_type": "multisig",
+ "governance_notes": "A DAO Aragon (boundless.dao.eth, Ethereum) lista apenas o plugin \"Boundless Multisig\", sem propostas. O modelo planejado dá a quem faz stake de ZKC (veZKC, interface IVotes) poder de veto sobre upgrades e subsídios, com meta de set/2026 segundo a documentação; hoje o controle é de multisigs da equipe e da Fundação. Reverificar a transição.",
+ "dao_url": "https://app.aragon.org/dao/ethereum-mainnet/boundless.dao.eth/dashboard",
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "boundless",
+ "contract_address": "0x000006c2a22ff4a44ff1f5d0f2ed65f781f55555",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-08-25",
+   "event": "Kaito sale opens",
+   "source_url": "https://nftevening.com/what-is-boundless-zkc/"
+  },
+  {
+   "date": "2025-09-01",
+   "event": "Sale closes",
+   "source_url": "https://nftevening.com/what-is-boundless-zkc/"
+  },
+  {
+   "date": "2025-09-15",
+   "event": "ZKC launch",
+   "source_url": "https://nftevening.com/what-is-boundless-zkc/"
+  }
+ ],
+ "sources": [
+  "https://nftevening.com/what-is-boundless-zkc/",
+  "https://coinlaunch.space/events-rounds/boundless-kaito-launchpad-ido/",
+  "https://wublock.substack.com/p/with-boundless-ceo-zk-povw-and-quantum",
+  "https://api.coingecko.com/api/v3/coins/boundless",
+  "https://app.aragon.org/dao/ethereum-mainnet/boundless.dao.eth/dashboard",
+  "https://boundless.mintlify.app/governance/introduction",
+  "https://github.com/boundless-xyz/zkc",
+  "https://faq.yaps.kaito.ai/launchpad-faqs",
+  "https://dune.com/penley/boundless-kaito-capital-launchpad",
+  "https://bingx.com/en/learn/article/what-is-boundless-network-zkc-and-how-does-it-work",
+  "https://www.panews.io/articles/f0fb4c27-1739-402e-add5-62f5c89a3c99",
+  "https://app.tokenomics.com/tokenomics/boundless",
+  "https://fundraisingfox.com/companies/risc-zero"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium",
+ "_collector": "curated"
+}

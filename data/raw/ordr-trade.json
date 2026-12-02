@@ -1,0 +1,93 @@
+{
+ "slug": "ordr-trade",
+ "name": "ordr.trade",
+ "token_symbol": "ORDR",
+ "summary_pt": "A ordr.trade é uma bolsa de livro de ordens totalmente on-chain na Solana que dá a formadores de mercado contas privadas, reprecificação barata e proteção contra arbitragem tóxica. Levantou US$ 150 mil na Futardio em julho de 2026, com US$ 9,3 milhões comprometidos.",
+ "summary_en": "ordr.trade is a fully onchain order book exchange on Solana giving market makers private accounts, cheap repricing and protection from toxic arbitrage. It raised $150K on Futardio in July 2026 against $9.3M committed.",
+ "category": "DeFi",
+ "website": "https://www.ordrtrade.com/",
+ "x_handle": "ordrtrade",
+ "founders": [
+  {
+   "name": "Vinaya",
+   "role": "CEO & Co-Founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Avhi",
+   "role": "CTO & Co-Founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Manu",
+   "role": "CIO & Co-Founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Arjun",
+   "role": "COO & Co-Founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "Futardio / Backable (MetaDAO permissionless)",
+ "launchpad_url": "https://backable.biz/raises/HwvxqXHcRNKikH8RsqRRaV6NCpzxg1g5tHgnMfsdaaEj",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-07-27",
+ "sale_end": "2026-07-31",
+ "tge_date": "2026-07-31",
+ "raise_target_usd": 150000,
+ "raise_amount_usd": 150000,
+ "sale_price_usd": 0.015,
+ "fdv_at_sale_usd": 387000.0,
+ "tokens_sold": 10000000,
+ "total_supply": 25800000,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 38.76,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 11.24,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 50,
+   "vesting": "Performance package (12.9M ORDR): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2028-01-22"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (12.9M ORDR) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2028-01-22.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $9,286,571; contributors: 293.",
+ "dao_url": "https://www.01resolved.com/ordr.trade/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": null,
+ "contract_address": "FgVcn25UXf4MoNf4coaz2o5xDGPK1goMbUBfyUgrmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-07-27",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://backable.biz/raises/HwvxqXHcRNKikH8RsqRRaV6NCpzxg1g5tHgnMfsdaaEj"
+  },
+  {
+   "date": "2026-07-31",
+   "event": "Sale closes: $9,286,571 committed by 293 wallets, $150,000 accepted at $0.015 per token",
+   "source_url": "https://www.01resolved.com/ordr.trade/overview"
+  }
+ ],
+ "sources": [
+  "https://backable.biz/raises/HwvxqXHcRNKikH8RsqRRaV6NCpzxg1g5tHgnMfsdaaEj",
+  "https://www.01resolved.com/ordr.trade/overview",
+  "https://www.01resolved.com/ai/projects/ordr.trade.md",
+  "https://backable.biz/raises/HwvxqXHcRNKikH8RsqRRaV6NCpzxg1g5tHgnMfsdaaEj/agents.md"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

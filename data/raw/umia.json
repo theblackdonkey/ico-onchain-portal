@@ -1,0 +1,83 @@
+{
+ "slug": "umia",
+ "name": "Umia",
+ "token_symbol": "UMIA",
+ "summary_pt": "A Umia é uma plataforma na Base para lançar \"ventures nativas de token\", combinando estrutura jurídica (Cayman SPC via MetaLeX BORG), leilão público do token e tesouro governado por mercados de decisão (futarquia). O próprio UMIA foi o primeiro ativo lançado no sistema, em leilão de preço uniforme que vendeu 17,3 milhões de tokens a US$ 0,36 entre agosto e setembro de 2026.",
+ "summary_en": "Umia is a Base platform for launching token-native ventures, bundling a legal wrapper (Cayman SPC via MetaLeX BORG), a public token auction and a treasury governed by decision markets (futarchy). UMIA itself was the first asset launched on the stack, in a clearing-price auction that sold 17.3M tokens at $0.36 in Aug-Sep 2026.",
+ "category": "infra",
+ "website": "https://umia.finance/",
+ "x_handle": "umia_finance",
+ "founders": [
+  {
+   "name": "Francesco Mosterts",
+   "role": "CEO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Base",
+ "token_chains": [
+  "Base"
+ ],
+ "launchpad": "Umia",
+ "launchpad_url": "https://umia.finance/tge",
+ "sale_type": "continuous clearing auction (Uniswap CCA-style, USDC bids, uniform clearing price)",
+ "sale_start": "2026-08-26",
+ "sale_end": "2026-09-02",
+ "tge_date": "2026-09-02",
+ "raise_target_usd": null,
+ "raise_amount_usd": 6110000,
+ "sale_price_usd": 0.36,
+ "fdv_at_sale_usd": 18000000,
+ "tokens_sold": 17300000,
+ "total_supply": 50000000,
+ "tokenomics": [
+  {
+   "bucket": "Public auction",
+   "pct": 34.6,
+   "vesting": "No lockup"
+  },
+  {
+   "bucket": "Performance reserve",
+   "pct": 20.0,
+   "vesting": "Price-gated; unlocks only at price milestones"
+  },
+  {
+   "bucket": "Team, backers, service providers, liquidity, treasury, incentives",
+   "pct": 45.4,
+   "vesting": "Backers/team/service providers: 12-month cliff + 36-month vesting (a quarter of team allocation unlocked); liquidity, treasury and incentives unlocked"
+  }
+ ],
+ "vesting_summary": "40M launch supply (62% unlocked at launch incl. all 17.3M auction tokens) + 10M price-gated performance reserve. Contributors and backers vest 36 months after a 12-month cliff.",
+ "governance_type": "futarchy",
+ "governance_notes": "Auction proceeds go to a non-custodial treasury governed by decision markets; a monthly operating budget is disbursed without a vote and larger decisions go to markets. Legal entity: Cayman segregated portfolio (MetaLeX BORG). Incubated by Chainbound; backed by Galaxy Ventures, DCG, Draper Associates, Maven 11.",
+ "dao_url": "https://umia.finance/",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "umia",
+ "contract_address": "0x56ab53b77f07da3af732150e8aec4783eb5bba7d",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-08-26",
+   "event": "UMIA auction opens (early-bid phase gated by zkTLS proofs)",
+   "source_url": "https://umia.finance/tge"
+  },
+  {
+   "date": "2026-09-02",
+   "event": "Auction closes: all 17.3M UMIA sold at $0.36 clearing price (from $0.12 start)",
+   "source_url": "https://umia.finance/tge"
+  },
+  {
+   "date": "2026-10-05",
+   "event": "The Block reports $6.1M raised at $18M FDV",
+   "source_url": "https://www.theblock.co/news/business/2026-10-05-umia-raises-6-1-million-at-18-million-fdv-to-help-crypto-projects-launch-tokens-417717"
+  }
+ ],
+ "sources": [
+  "https://umia.finance/tge",
+  "https://umia.finance/",
+  "https://www.theblock.co/news/business/2026-10-05-umia-raises-6-1-million-at-18-million-fdv-to-help-crypto-projects-launch-tokens-417717",
+  "https://cryptovka.com/news/umia-launches-umia-token-auction-via-innovative-futarchy-governance-platform"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

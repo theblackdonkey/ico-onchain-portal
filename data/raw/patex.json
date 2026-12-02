@@ -1,0 +1,115 @@
+{
+ "slug": "patex",
+ "name": "Patex",
+ "token_symbol": "PATEX",
+ "summary_pt": "Patex se apresentava como uma rede (L2) focada na América Latina para pagamentos e integração cripto. Fez IDO na DAO Maker em março de 2024 (US$ 600 mil a US$ 0,95), além de ChainGPT Pad e WePad.",
+ "summary_en": "Patex presented itself as a Latin America-focused network (L2) for payments and crypto onboarding. It held an IDO on DAO Maker in March 2024 ($600K at $0.95), plus ChainGPT Pad and WePad.",
+ "category": "L2",
+ "website": null,
+ "x_handle": null,
+ "founders": [
+  {
+   "name": "Ricardo Da Ros",
+   "role": "Co-founder and CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Pedro Ribeiro",
+   "role": "Co-founder (strategy and government affairs)",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": null,
+ "token_chains": [],
+ "launchpad": "DAO Maker",
+ "launchpad_url": "https://daomaker.com/company/patex",
+ "sale_type": "fixed price",
+ "sale_start": null,
+ "sale_end": "2024-03-04",
+ "tge_date": "2024-03-12",
+ "raise_target_usd": null,
+ "raise_amount_usd": 600000,
+ "sale_price_usd": 0.95,
+ "fdv_at_sale_usd": 7600000,
+ "tokens_sold": 631580,
+ "total_supply": 8000000,
+ "tokenomics": [
+  {
+   "bucket": "Ecosystem",
+   "pct": 30,
+   "vesting": null
+  },
+  {
+   "bucket": "Private sale",
+   "pct": 22,
+   "vesting": null
+  },
+  {
+   "bucket": "IDO (DAO Maker, ChainGPT Pad, WePad)",
+   "pct": 13.25,
+   "vesting": "15% at TGE, 1-month cliff, then 12 months linear"
+  },
+  {
+   "bucket": "Community",
+   "pct": 10.5,
+   "vesting": null
+  },
+  {
+   "bucket": "Incentives",
+   "pct": 7.5,
+   "vesting": null
+  },
+  {
+   "bucket": "KOL round",
+   "pct": 6.5,
+   "vesting": null
+  },
+  {
+   "bucket": "Series A",
+   "pct": 5,
+   "vesting": "10% at TGE, 1-month cliff, then 24 months monthly (BinStarter terms)"
+  },
+  {
+   "bucket": "Team",
+   "pct": 2.75,
+   "vesting": null
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 2.5,
+   "vesting": null
+  }
+ ],
+ "vesting_summary": "Total supply 8,000,000 PATEX (whitepaper). IDO: 15% at TGE, 1-month cliff, then 12 months linear. Series A (BinStarter): 10% at TGE, 1-month cliff, 24 months monthly. Vesting for the other buckets is not published in the whitepaper.",
+ "governance_type": "foundation",
+ "governance_notes": "Company-led.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": null,
+ "contract_address": null,
+ "current_status": "unknown",
+ "timeline": [
+  {
+   "date": "2024-03-04",
+   "event": "DAO Maker IDO ends",
+   "source_url": "https://icodrops.com/patex/"
+  },
+  {
+   "date": "2024-03-12",
+   "event": "TGE",
+   "source_url": "https://icodrops.com/patex/"
+  }
+ ],
+ "sources": [
+  "https://icodrops.com/patex/",
+  "https://coinlaunch.space/launchpads/dao-maker/",
+  "https://coinlaunch.space/events-rounds/patex-private-round-daomaker/",
+  "https://patex.io/docs/Patex%20WP.pdf",
+  "https://pad.chaingpt.org/blog/post/patex-ido-coming-to-chaingpt-pad-latin-americas-blockchain-powerhouse-gets-ready-to-launch",
+  "https://blog.binstarter.io/patex-private-sales/",
+  "https://www.kucoin.com/blog/kucoin-ama-with-patex-patex-a-unified-approach-to-regulation-in-the-latam-region",
+  "https://coinmarketcap.com/currencies/patex/"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "low"
+}

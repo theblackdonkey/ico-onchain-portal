@@ -1,0 +1,91 @@
+{
+ "slug": "solayer",
+ "name": "Solayer",
+ "token_symbol": "LAYER",
+ "summary_pt": "Solayer começou como protocolo de restaking na Solana e evoluiu para a Solayer Chain, uma rede acelerada por hardware. Foi a primeira venda comunitária da Buidlpad, em janeiro de 2025, vendendo 3% da oferta a US$ 0,35 (FDV de US$ 350 milhões). Os tokens da venda foram totalmente liberados no TGE.",
+ "summary_en": "Solayer began as a Solana restaking protocol and evolved into Solayer Chain, a hardware-accelerated network. It was Buidlpad's first community sale (January 2025), selling 3% of supply at $0.35 ($350M FDV), fully unlocked at TGE.",
+ "category": "infra",
+ "website": "https://solayer.org/network",
+ "x_handle": "solayer_labs",
+ "founders": [
+  {
+   "name": "Rachel Chu",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Jason Li",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "Buidlpad",
+ "launchpad_url": "https://buidlpad.com",
+ "sale_type": "fixed price, pro-rata on oversubscription",
+ "sale_start": "2025-01-16",
+ "sale_end": "2025-01-17",
+ "tge_date": "2025-02-11",
+ "raise_target_usd": 10500000,
+ "raise_amount_usd": 10500000,
+ "sale_price_usd": 0.35,
+ "fdv_at_sale_usd": 350000000,
+ "tokens_sold": 30000000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Community & ecosystem (incl. 12% Genesis Drop, 3% community sale)",
+   "pct": 51.23,
+   "vesting": "Ecosystem vested quarterly over 4 years; sale and genesis drop unlocked"
+  },
+  {
+   "bucket": "Core contributors & advisors",
+   "pct": 17.11,
+   "vesting": "1-year cliff, 3 years linear"
+  },
+  {
+   "bucket": "Investors",
+   "pct": 16.66,
+   "vesting": "1-year cliff, 2 years linear"
+  },
+  {
+   "bucket": "Foundation",
+   "pct": 15,
+   "vesting": "Quarterly over 4 years"
+  }
+ ],
+ "vesting_summary": "Community sale fully unlocked at TGE; initial circulating supply 22%.",
+ "governance_type": "token_voting",
+ "governance_notes": "LAYER's primary utility at launch is governance over protocol upgrades and grants (docs).",
+ "dao_url": null,
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "solayer",
+ "contract_address": "LAYER4xPpTCb3QL8S9u41EAhAX7mhBn8Q6xMTwY2Yzc",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-01-16",
+   "event": "Buidlpad's first community sale (Solayer) opens",
+   "source_url": "https://www.rootdata.com/projects/detail/buidlpad?k=MTUzNTI%3D"
+  },
+  {
+   "date": "2025-02-11",
+   "event": "LAYER TGE",
+   "source_url": "https://icodrops.com/solayer/"
+  }
+ ],
+ "sources": [
+  "https://back2crypto.com/articles/research/solayer-sale/",
+  "https://icodrops.com/solayer/",
+  "https://docs.solayer.org/documentation/Tokenomics",
+  "https://www.rootdata.com/projects/detail/buidlpad?k=MTUzNTI%3D",
+  "https://coinlaunch.space/launchpads/buidlpad/",
+  "https://api.coingecko.com/api/v3/coins/solayer"
+ ],
+ "last_verified": "2026-12-01",
+ "confidence": "high",
+ "_collector": "curated"
+}

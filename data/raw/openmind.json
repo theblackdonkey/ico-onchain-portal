@@ -1,0 +1,110 @@
+{
+ "slug": "openmind",
+ "name": "OpenMind / Fabric Protocol",
+ "token_symbol": "ROBO",
+ "summary_pt": "OpenMind desenvolve o OM1, sistema operacional aberto para robôs, e o Fabric Protocol, cujo token é o ROBO. Fez venda pública na Capital Launchpad da Kaito entre janeiro e fevereiro de 2026: 0,5% da oferta a US$ 0,04 (FDV de US$ 400 milhões), com meta de US$ 2 milhões.",
+ "summary_en": "OpenMind builds OM1, an open robot operating system, and the Fabric Protocol, whose token is ROBO. Its Kaito Capital Launchpad sale (Jan-Feb 2026) offered 0.5% of supply at $0.04 ($400M FDV) targeting $2M.",
+ "category": "AI",
+ "website": "https://fabric.foundation/",
+ "x_handle": "FabricFND",
+ "founders": [
+  {
+   "name": "Jan Liphardt",
+   "role": "Founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Base",
+ "token_chains": [
+  "Ethereum",
+  "Base",
+  "BNB Chain"
+ ],
+ "launchpad": "Kaito Capital Launchpad",
+ "launchpad_url": "https://capital.kaito.ai",
+ "sale_type": "fixed price, curated allocation",
+ "sale_start": "2026-01-26",
+ "sale_end": "2026-02-02",
+ "tge_date": "2026-02-27",
+ "raise_target_usd": 2000000,
+ "raise_amount_usd": null,
+ "sale_price_usd": 0.04,
+ "fdv_at_sale_usd": 400000000,
+ "tokens_sold": 50000000,
+ "total_supply": 10000000000,
+ "tokenomics": [
+  {
+   "bucket": "Ecosystem and community (Proof of Robotic Work)",
+   "pct": 29.7,
+   "vesting": "30% at TGE, remainder linear over 40 months"
+  },
+  {
+   "bucket": "Investors",
+   "pct": 24.3,
+   "vesting": "12-month cliff, then 36 months linear"
+  },
+  {
+   "bucket": "Team and advisors",
+   "pct": 20,
+   "vesting": "12-month cliff, then 36 months linear"
+  },
+  {
+   "bucket": "Foundation reserve",
+   "pct": 18,
+   "vesting": "30% at TGE, remainder linear over 40 months"
+  },
+  {
+   "bucket": "Community airdrops",
+   "pct": 5,
+   "vesting": "100% at TGE"
+  },
+  {
+   "bucket": "Liquidity provisioning and launch",
+   "pct": 2.5,
+   "vesting": "100% at TGE"
+  },
+  {
+   "bucket": "Public sale (Kaito Capital Launchpad)",
+   "pct": 0.5,
+   "vesting": "100% at TGE"
+  }
+ ],
+ "vesting_summary": "Public-sale tokens 100% unlocked at TGE.",
+ "governance_type": "hybrid",
+ "governance_notes": "A governança do ROBO é conduzida pela Fabric Foundation (não pela OpenMind): votação via Snapshot ponderada por ROBO (Fase 1, lançada em 03/07/2026), com revisão e implementação por um Foundation Security Council. Fases futuras prevêem assentos do conselho eleitos pela comunidade.",
+ "dao_url": "https://snapshot.box/#/s:roboecosystem.eth",
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "robo-token-2",
+ "contract_address": "0x32b4d049fe4c888d2b92eecaf729f44df6b1f36e",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-01-26",
+   "event": "Kaito sale opens",
+   "source_url": "https://ownyourmind.ai/projects/openmind/"
+  },
+  {
+   "date": "2026-02-02",
+   "event": "Sale closes",
+   "source_url": "https://ownyourmind.ai/projects/openmind/"
+  },
+  {
+   "date": "2026-02-27",
+   "event": "ROBO TGE",
+   "source_url": "https://ownyourmind.ai/projects/openmind/"
+  }
+ ],
+ "sources": [
+  "https://ownyourmind.ai/projects/openmind/",
+  "https://www.rootdata.com/news/517284",
+  "https://cryptorank.io/ico/openmind",
+  "https://blog.mexc.com/crypto-news/what-is-openmind-robo-400m-ai-robotics-token-backed-by-pantera-and-coinbase/",
+  "https://api.coingecko.com/api/v3/coins/robo-token-2",
+  "https://fabric.foundation/blog/robo-governance-phase-1-foundation-security-council",
+  "https://faq.yaps.kaito.ai/launchpad-faqs",
+  "https://fabric.foundation/blog/introducing-robo"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium",
+ "_collector": "curated"
+}

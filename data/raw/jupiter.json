@@ -1,0 +1,95 @@
+{
+ "slug": "jupiter",
+ "name": "Jupiter",
+ "token_symbol": "JUP",
+ "summary_pt": "O Jupiter é o principal agregador de liquidez (DEX aggregator) da Solana. O token JUP foi o primeiro lançamento do próprio LFG Launchpad, em 31 de janeiro de 2024, com 250 milhões de JUP colocados num pool de lançamento DLMM da Meteora a partir de cerca de US$ 0,40.",
+ "summary_en": "Jupiter is Solana's leading DEX aggregator. JUP was the first launch on its own LFG Launchpad on January 31, 2024, with 250M JUP placed in a Meteora DLMM launch pool starting at about $0.40.",
+ "category": "DeFi",
+ "website": "https://jup.ag",
+ "x_handle": "JupiterExchange",
+ "founders": [
+  {
+   "name": "Meow",
+   "role": "Co-founder (pseudonymous) and project lead",
+   "x_or_linkedin": "https://x.com/weremeow"
+  },
+  {
+   "name": "Siong Ong",
+   "role": "Co-founder, engineering (routing)",
+   "x_or_linkedin": "https://linkedin.com/in/siong"
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "Jupiter LFG Launchpad",
+ "launchpad_url": "https://discuss.jup.ag/t/retrospective-2-lfg/22111",
+ "sale_type": "DLMM launch pool (single-sided liquidity curve, Meteora) + airdrop",
+ "sale_start": "2024-01-31",
+ "sale_end": "2024-01-31",
+ "tge_date": "2024-01-31",
+ "raise_target_usd": null,
+ "raise_amount_usd": null,
+ "sale_price_usd": 0.4032,
+ "fdv_at_sale_usd": null,
+ "tokens_sold": 250000000,
+ "total_supply": 10000000000,
+ "tokenomics": [
+  {
+   "bucket": "Community airdrops (\"Jupuary\", 4 rounds)",
+   "pct": 40,
+   "vesting": "Distributed in four airdrop rounds (first round Jan 2024; Jupuary 2025 second)"
+  },
+  {
+   "bucket": "Current team",
+   "pct": 20,
+   "vesting": "1-year cliff then 3 years linear vesting (onchain on Jupiter Lock)"
+  },
+  {
+   "bucket": "Strategic reserve",
+   "pct": 20,
+   "vesting": "Future team members, strategic investors and past Mercurial stakeholders; locked at least 1 year, 6 months notice before any liquidity event"
+  },
+  {
+   "bucket": "Liquidity provision (incl. LFG launch pool)",
+   "pct": 10,
+   "vesting": "Used in year 1; 250M JUP launch pool on Meteora DLMM at launch (Jan 31, 2024)"
+  },
+  {
+   "bucket": "Community contributors and grants (DAO)",
+   "pct": 10,
+   "vesting": "Administered by the Jupiter DAO"
+  }
+ ],
+ "vesting_summary": "Original 10B JUP: 50% team-managed (20% current team, 20% strategic reserve, 10% liquidity), 50% community (40% airdrops, 10% contributors and grants). No token sale. Team: 1-year cliff plus 3-year linear (docs); Meow's 2023 plan stated 1-year cliff plus 2 years, later docs say 3 years linear. A later community-approved supply reduction (see Jupiter docs) changed total supply; original allocation shown. Launch pool tokens unlocked at TGE.",
+ "governance_type": "token_voting",
+ "governance_notes": "JUP holders vote in the Jupiter DAO (vote.jup.ag), which also selected LFG Launchpad projects.",
+ "dao_url": "https://vote.jup.ag",
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "jupiter-exchange-solana",
+ "contract_address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2024-01-31",
+   "event": "JUP launch pool opens on LFG (250M JUP, initial price ~$0.40) and token begins trading",
+   "source_url": "https://www.theblock.co/news/ecosystems/2024-01-31-jupiter-token-275322"
+  },
+  {
+   "date": "2024-08-31",
+   "event": "Jupiter publishes LFG v1 retrospective (6 projects launched)",
+   "source_url": "https://discuss.jup.ag/t/retrospective-2-lfg/22111"
+  }
+ ],
+ "sources": [
+  "https://meteoraag.medium.com/dlmm-case-study-the-jup-launch-cf1d34d366a9",
+  "https://www.theblock.co/news/ecosystems/2024-01-31-jupiter-token-275322",
+  "https://discuss.jup.ag/t/retrospective-2-lfg/22111",
+  "http://meow.bio/jup-1.html",
+  "https://docs.jup.ag/user-docs/more/jup-token/tokenomics",
+  "https://www.coingecko.com/learn/what-is-jupiter-crypto-solana"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

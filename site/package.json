@@ -1,0 +1,16 @@
+{
+  "name": "ico-portal-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "data": "node ../scripts/build_data.mjs",
+    "data:sample": "node ../scripts/build_data.mjs --sample",
+    "dev": "vite",
+    "build": "node ../scripts/build_data.mjs && node ../scripts/summary.mjs && vite build",
+    "build:sample": "node ../scripts/build_data.mjs --sample && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "dependencies": { "chart.js": "^4.4.7" },
+  "devDependencies": { "vite": "^6.0.0" }
+}

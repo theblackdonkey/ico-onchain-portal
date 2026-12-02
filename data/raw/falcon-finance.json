@@ -1,0 +1,105 @@
+{
+ "slug": "falcon-finance",
+ "name": "Falcon Finance",
+ "token_symbol": "FF",
+ "summary_pt": "Falcon Finance é uma infraestrutura de colateral universal que emite o dólar sintético USDf a partir de diversos ativos, incluindo RWAs. Sua venda comunitária na Buidlpad, em setembro de 2025, ofereceu US$ 4 milhões em FF a US$ 0,035 (FDV de US$ 350 milhões) para usuários elegíveis do Tier 1 e a US$ 0,045 para os demais. Recebeu US$ 112,8 milhões em compromissos, cerca de 28 vezes o teto.",
+ "summary_en": "Falcon Finance is universal collateral infrastructure minting the USDf synthetic dollar against many assets including RWAs. Its September 2025 Buidlpad community sale offered $4M of FF at $0.035 ($350M FDV) for Tier-1 users and $0.045 for others, receiving $112.8M in commitments (~28x).",
+ "category": "DeFi",
+ "website": "https://falcon.finance/",
+ "x_handle": "FalconStable",
+ "founders": [
+  {
+   "name": "Andrei Grachev",
+   "role": "Managing Partner",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum / BNB Chain (Buidlpad)",
+ "token_chains": [
+  "Ethereum"
+ ],
+ "launchpad": "Buidlpad",
+ "launchpad_url": "https://buidlpad.com",
+ "sale_type": "fixed price (two tiers), pro-rata",
+ "sale_start": "2025-09-22",
+ "sale_end": "2025-09-23",
+ "tge_date": "2025-09-29",
+ "raise_target_usd": 4000000,
+ "raise_amount_usd": 4000000,
+ "sale_price_usd": 0.035,
+ "fdv_at_sale_usd": 350000000,
+ "tokens_sold": null,
+ "total_supply": 10000000000,
+ "tokenomics": [
+  {
+   "bucket": "Ecosystem",
+   "pct": 35,
+   "vesting": null
+  },
+  {
+   "bucket": "Foundation",
+   "pct": 24,
+   "vesting": null
+  },
+  {
+   "bucket": "Team & early contributors",
+   "pct": 20,
+   "vesting": null
+  },
+  {
+   "bucket": "Community airdrops & launchpad sale",
+   "pct": 8.3,
+   "vesting": null
+  },
+  {
+   "bucket": "Marketing",
+   "pct": 8.2,
+   "vesting": null
+  },
+  {
+   "bucket": "Investors",
+   "pct": 4.5,
+   "vesting": null
+  }
+ ],
+ "vesting_summary": "Sale tokens 100% unlocked at TGE; 2.34B FF circulating at TGE.",
+ "governance_type": "foundation",
+ "governance_notes": null,
+ "dao_url": null,
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "falcon-finance-ff",
+ "contract_address": "0xfa1c09fc8b491b6a4d3ff53a10cad29381b3f949",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-09-10",
+   "event": "FF and Buidlpad community sale announced",
+   "source_url": "https://chainwire.org/2025/09/10/falcon-finance-announced-ff-and-community-sale-on-buidlpad/"
+  },
+  {
+   "date": "2025-09-16",
+   "event": "KYC/subscription opens",
+   "source_url": "https://falcon.finance/news/falcon-finance-ff-community-sale-on-buidlpad"
+  },
+  {
+   "date": "2025-09-23",
+   "event": "Contribution window closes; $112.8M committed",
+   "source_url": "https://chainwire.org/2025/09/24/falcon-finance-sets-community-sale-record-on-buidlpad-with-113m-ff-token-commitment/"
+  },
+  {
+   "date": "2025-09-29",
+   "event": "FF TGE",
+   "source_url": "https://falcon.finance/news/falcon-finance-ff-community-sale-on-buidlpad"
+  }
+ ],
+ "sources": [
+  "https://falcon.finance/news/falcon-finance-ff-community-sale-on-buidlpad",
+  "https://chainwire.org/2025/09/24/falcon-finance-sets-community-sale-record-on-buidlpad-with-113m-ff-token-commitment/",
+  "https://chainwire.org/2025/09/10/falcon-finance-announced-ff-and-community-sale-on-buidlpad/",
+  "https://docs.falcon.finance/ff-token/ff-tokenomics/",
+  "https://api.coingecko.com/api/v3/coins/falcon-finance-ff"
+ ],
+ "last_verified": "2026-12-01",
+ "confidence": "medium",
+ "_collector": "curated"
+}

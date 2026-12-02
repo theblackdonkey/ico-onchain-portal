@@ -1,0 +1,127 @@
+{
+ "slug": "autolayer",
+ "name": "AutoLayer",
+ "token_symbol": "LAY3R",
+ "summary_pt": "AutoLayer se apresentava como marketplace de restaking integrado a EigenLayer, Symbiotic e Renzo. Fez IDO no ChainGPT Pad em setembro de 2024 (US$ 300 mil a US$ 0,65) e em outros pads. O token perdeu praticamente todo o valor (queda de ~99,9%), sendo um caso claro de fracasso.",
+ "summary_en": "AutoLayer pitched itself as a restaking marketplace integrated with EigenLayer, Symbiotic and Renzo. It ran an IDO on ChainGPT Pad in September 2024 ($300K at $0.65) plus other pads. The token lost virtually all its value (~99.9% down), a clear failure case.",
+ "category": "DeFi",
+ "website": null,
+ "x_handle": "AutoLayer",
+ "founders": [
+  {
+   "name": "Javier Blanco Thomas",
+   "role": "Co-founder & CEO (founder of Glue Digital)",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Anxo Soto",
+   "role": "Co-founder & CTO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Diana Díaz Reinoso",
+   "role": "Co-founder & CDO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Katrina Reyes Abad",
+   "role": "Co-founder & CMO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum"
+ ],
+ "launchpad": "ChainGPT Pad",
+ "launchpad_url": "https://coinlaunch.space/events-rounds/autolayer-ido-round-on-chaingpt-pad/",
+ "sale_type": "fixed price",
+ "sale_start": "2024-09-30",
+ "sale_end": "2024-09-30",
+ "tge_date": "2024-10-03",
+ "raise_target_usd": 300000,
+ "raise_amount_usd": 300000,
+ "sale_price_usd": 0.65,
+ "fdv_at_sale_usd": 20800000,
+ "tokens_sold": 461540,
+ "total_supply": 30000000,
+ "tokenomics": [
+  {
+   "bucket": "Community",
+   "pct": 20,
+   "vesting": "Airdrops and incentives released over 5 years tied to Community Milestones"
+  },
+  {
+   "bucket": "Ecosystem",
+   "pct": 25,
+   "vesting": "Ecosystem and incubation; strategic contributors and growth programs"
+  },
+  {
+   "bucket": "Seed Round",
+   "pct": 18.2,
+   "vesting": "Less than 7% released at TGE (per project blog)"
+  },
+  {
+   "bucket": "Public Round",
+   "pct": 5.38,
+   "vesting": "IDO on Poolz, Ape Terminal, Magic Square, ChainGPT Pad: 15% at TGE, no cliff, 6 months linear"
+  },
+  {
+   "bucket": "Liquidity Provision",
+   "pct": 10,
+   "vesting": "Used for DEX liquidity"
+  },
+  {
+   "bucket": "Treasury",
+   "pct": 7.38,
+   "vesting": "Reserves for grants, operations and research"
+  },
+  {
+   "bucket": "Strategic Advisors",
+   "pct": 4,
+   "vesting": "Vested (schedule not detailed)"
+  },
+  {
+   "bucket": "AutoLayer Team",
+   "pct": 10,
+   "vesting": "Longest vesting period (schedule not detailed)"
+  }
+ ],
+ "vesting_summary": "15% at TGE, no cliff, 6 months daily linear.",
+ "governance_type": "none",
+ "governance_notes": "No governance structure found.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": null,
+ "contract_address": null,
+ "current_status": "dead",
+ "timeline": [
+  {
+   "date": "2024-04-02",
+   "event": "US$2.5M seed round",
+   "source_url": "https://twitter.com/AutoLayer/status/1775173586740973704"
+  },
+  {
+   "date": "2024-09-30",
+   "event": "ChainGPT Pad IDO",
+   "source_url": "https://coinlaunch.space/events-rounds/autolayer-ido-round-on-chaingpt-pad/"
+  },
+  {
+   "date": "2024-10-03",
+   "event": "TGE",
+   "source_url": "https://icodrops.com/autolayer/"
+  }
+ ],
+ "sources": [
+  "https://coinlaunch.space/events-rounds/autolayer-ido-round-on-chaingpt-pad/",
+  "https://icodrops.com/autolayer/",
+  "https://autolayer.medium.com/inside-the-lay3r-token-launch-aec3da4eb429",
+  "https://autolayer.medium.com/lay3r-the-liquidity-proxy-token-a741a6a553ee",
+  "https://forum.arbitrum.foundation/t/autolayer-ltipp-application-final/21473",
+  "https://startupintros.com/orgs/autolayer",
+  "https://dewhales.substack.com/p/autolayer-explained-restaking-marketplace",
+  "https://pad.chaingpt.org/pools/autolayer-160"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

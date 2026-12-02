@@ -1,0 +1,130 @@
+{
+ "slug": "sanctum",
+ "name": "Sanctum",
+ "token_symbol": "CLOUD",
+ "summary_pt": "A Sanctum é infraestrutura de staking líquido na Solana, que unifica a liquidez de LSTs (como o INF). Venceu a rodada 2 de votação da Jupiter DAO e lançou o CLOUD no LFG em julho de 2024: o Alpha Vault recebeu US$ 31,1 milhões em depósitos para um teto de US$ 7,5 milhões (50 milhões de CLOUD a US$ 0,15).",
+ "summary_en": "Sanctum is Solana liquid-staking infrastructure that unifies LST liquidity (e.g., INF). It won Jupiter DAO voting round #2 and launched CLOUD on LFG in July 2024: the Alpha Vault drew $31.1M in deposits for a $7.5M cap (50M CLOUD at $0.15).",
+ "category": "DeFi",
+ "website": "https://www.sanctum.so/",
+ "x_handle": "sanctumso",
+ "founders": [
+  {
+   "name": "FP Lee",
+   "role": "Co-Founder & CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Jaye Tan",
+   "role": "Co-Founder & Chief Business Officer",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Jesse Cho",
+   "role": "Co-Founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Han Yang",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Cleon Wong",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "Jupiter LFG Launchpad",
+ "launchpad_url": "https://sanctum.so/blog/cloud-launch-survival-guide-airdrop",
+ "sale_type": "Meteora Alpha Vault (pro-rata, capped) + DLMM launch pool",
+ "sale_start": "2024-07-16",
+ "sale_end": "2024-07-18",
+ "tge_date": "2024-07-18",
+ "raise_target_usd": 7500000,
+ "raise_amount_usd": 7500000,
+ "sale_price_usd": 0.15,
+ "fdv_at_sale_usd": 150000000,
+ "tokens_sold": 50000000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Community reserve",
+   "pct": 30,
+   "vesting": "Governed by the community (Sanctum DAO)"
+  },
+  {
+   "bucket": "Team (founders and core contributors)",
+   "pct": 25,
+   "vesting": "1-year cliff (33% at cliff), then 24 months linear; fully unlocked by July 2027"
+  },
+  {
+   "bucket": "Investors",
+   "pct": 13,
+   "vesting": "1-year cliff (33% at cliff), then 24 months linear; fully unlocked by July 2027"
+  },
+  {
+   "bucket": "Strategic reserve",
+   "pct": 13,
+   "vesting": "Controlled by the team for ecosystem growth (acquihires, grants, MM loans, liquidity)"
+  },
+  {
+   "bucket": "Initial airdrop",
+   "pct": 10,
+   "vesting": "Claimable at TGE; optional vesting with bonus (capital 14 days, earnestness 180 days)"
+  },
+  {
+   "bucket": "LFG launch pool (incl. Alpha Vault)",
+   "pct": 8,
+   "vesting": "Alpha Vault buyers vested over 6 months; open-market buyers unlocked"
+  },
+  {
+   "bucket": "Jupiter LFG",
+   "pct": 1,
+   "vesting": null
+  }
+ ],
+ "vesting_summary": "Initial target allocation per Blockworks Token Transparency filing and Sanctum research forum: community 30%, team 25%, investors 13%, reserve 13%, airdrop 10%, LFG launch 8%, Jupiter LFG 1%. Team and investor tokens: 33% unlocked July 2025, remainder linear over 24 months. A Meteora case study reports 100M CLOUD (10% of supply) offered in the LFG launch pool, so the pool share may have been raised from 8% to 10% at launch; Alpha Vault purchases vest over 6 months.",
+ "governance_type": "hybrid",
+ "governance_notes": "Selected by a Jupiter DAO (JUP token) vote for the LFG Launchpad; the Jupiter DAO received 0.75% of the token supply. 30% community reserve described as community-governed; governance discussion at research.sanctum.so. Meteora case study cites a $180M-FDV vault cap (original plan, $0.18); Sanctum's final guide set it at $0.15 ($7.5M / 50M CLOUD), used here.",
+ "dao_url": "https://research.sanctum.so/",
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "sanctum-2",
+ "contract_address": "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2024-04-20",
+   "event": "Sanctum wins LFG voting round #2 with 64% of votes",
+   "source_url": "https://vote.jup.ag/proposal/2c2Yg1E9BNQVxqg9ZpB2CTBa4GGT8CoeWH6JN7ZQ5FDw"
+  },
+  {
+   "date": "2024-07-02",
+   "event": "Sanctum publishes CLOUD tokenomics and launch design",
+   "source_url": "https://research.sanctum.so/t/cloud-launch-megathread/95"
+  },
+  {
+   "date": "2024-07-16",
+   "event": "Alpha Vault opens for USDC deposits",
+   "source_url": "https://sanctum.so/blog/cloud-launch-survival-guide-airdrop"
+  },
+  {
+   "date": "2024-07-18",
+   "event": "CLOUD starts trading at ~$0.277; vault 423% oversubscribed ($31.1M from 5,043 depositors)",
+   "source_url": "https://meteoraag.medium.com/dlmm-case-study-the-cloud-launch-08eaa5ab3b9c"
+  }
+ ],
+ "sources": [
+  "https://sanctum.so/blog/cloud-launch-survival-guide-airdrop",
+  "https://research.sanctum.so/t/cloud-launch-megathread/95",
+  "https://meteoraag.medium.com/dlmm-case-study-the-cloud-launch-08eaa5ab3b9c",
+  "https://naut.so/projects/sanctum",
+  "https://blockworks.com/token-transparency/filing/cloud",
+  "https://sanctum.so/blog/introducing-cloud-sanctum-governance-token"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

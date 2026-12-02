@@ -1,0 +1,133 @@
+{
+ "slug": "yieldbasis",
+ "name": "YieldBasis",
+ "token_symbol": "YB",
+ "summary_pt": "YieldBasis é um protocolo de AMM alavancado criado por Michael Egorov (Curve) para eliminar a perda impermanente em pools de BTC e ETH. Vendeu YB em outubro de 2025 via Legion e Kraken Launch a US$ 0,20 (FDV de US$ 200 milhões), totalizando US$ 5 milhões nessas duas plataformas, com alocação baseada em mérito. A venda na Legion recebeu US$ 183 milhões em depósitos de 60.528 participantes.",
+ "summary_en": "YieldBasis is a leveraged-AMM protocol by Curve's Michael Egorov that removes impermanent loss on BTC/ETH pools. It sold YB in October 2025 via Legion and Kraken Launch at $0.20 ($200M FDV), $5M across both, with merit-based allocation; Legion drew $183M deposits from 60,528 participants.",
+ "category": "DeFi",
+ "website": "https://yieldbasis.com/",
+ "x_handle": "yieldbasis",
+ "founders": [
+  {
+   "name": "Michael Egorov",
+   "role": "Founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum"
+ ],
+ "launchpad": "Legion + Kraken Launch",
+ "launchpad_url": "https://legion.cc/projects/yieldbasis",
+ "sale_type": "fixed price, merit-based (Legion Score) + FCFS",
+ "sale_start": null,
+ "sale_end": "2025-10-02",
+ "tge_date": "2025-10-15",
+ "raise_target_usd": 5000000,
+ "raise_amount_usd": 5000000,
+ "sale_price_usd": 0.2,
+ "fdv_at_sale_usd": 200000000,
+ "tokens_sold": 25000000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Liquidity incentives (gauge emissions)",
+   "pct": 30,
+   "vesting": "Emission reserve released by gauges on a decay curve"
+  },
+  {
+   "bucket": "Team",
+   "pct": 25,
+   "vesting": "2-year linear vest from deployment (15 Sep 2025); cliffs held in CliffEscrow"
+  },
+  {
+   "bucket": "Ecosystem reserve",
+   "pct": 12.5,
+   "vesting": "75M vests linearly over 2 years from 15 Oct 2025"
+  },
+  {
+   "bucket": "Investors",
+   "pct": 12.1,
+   "vesting": "2-year linear vest from deployment; same cliff rules as team"
+  },
+  {
+   "bucket": "Curve licensing",
+   "pct": 7.5,
+   "vesting": "Released in proportion to LP emissions"
+  },
+  {
+   "bucket": "Protocol development reserve",
+   "pct": 7.4,
+   "vesting": "1-year cliff, then 1-year linear"
+  },
+  {
+   "bucket": "Public sale",
+   "pct": 2.5,
+   "vesting": "No release terms stated in docs (sale tokens unlocked at TGE per Legion)"
+  },
+  {
+   "bucket": "YB pair rewards",
+   "pct": 1.25,
+   "vesting": "1-year linear from deployment"
+  },
+  {
+   "bucket": "Early LPs (Season 1 and 2)",
+   "pct": 1.125,
+   "vesting": "Season 1 portion vests linearly over 12 months from 15 Oct 2025"
+  },
+  {
+   "bucket": "Curve governance",
+   "pct": 0.5,
+   "vesting": null
+  },
+  {
+   "bucket": "Initial YB DEX liquidity",
+   "pct": 0.125,
+   "vesting": null
+  }
+ ],
+ "vesting_summary": "Official docs distribution (11 allocations, 1B YB, sums to 100%). Most schedules start at deployment (15 Sep 2025). Legion/Kraken sale tokens 100% unlocked at TGE. A Binance Wallet Prime Sale sold $2.5M at $0.10 on Oct 13, 2025.",
+ "governance_type": "token_voting",
+ "governance_notes": "veYB (vote-escrowed, up to 4-year locks) grants proposal and gauge voting plus admin-fee revenue.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "yield-basis",
+ "contract_address": "0x01791f726b4103694969820be083196cc7c045ff",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-10-01",
+   "event": "Legion allocation restructured ($2.5M Legion / $2.5M Kraken)",
+   "source_url": "https://en.theblockbeats.news/flash/314720"
+  },
+  {
+   "date": "2025-10-02",
+   "event": "Kraken Launch round ends",
+   "source_url": "https://icodrops.com/yield-basis/"
+  },
+  {
+   "date": "2025-10-13",
+   "event": "Binance Wallet Prime Sale $2.5M at $0.10",
+   "source_url": "https://icodrops.com/yield-basis/"
+  },
+  {
+   "date": "2025-10-15",
+   "event": "TGE / emissions start",
+   "source_url": "https://icodrops.com/yield-basis/"
+  }
+ ],
+ "sources": [
+  "https://legion.cc/llms.txt",
+  "https://en.theblockbeats.news/flash/314720",
+  "https://icodrops.com/yield-basis/",
+  "https://docs.yieldbasis.com/user/governance/tokenomics",
+  "https://docs.yieldbasis.com/user/governance/veyb",
+  "https://docs.yieldbasis.com/pdf/mica-whitepaper.pdf",
+  "https://alearesearch.substack.com/p/yieldbasis-eliminating-amm-impermanent",
+  "https://api.coingecko.com/api/v3/coins/yield-basis"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium",
+ "_collector": "curated"
+}

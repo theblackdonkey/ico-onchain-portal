@@ -1,0 +1,104 @@
+{
+ "slug": "autonolas",
+ "name": "Olas (Autonolas)",
+ "token_symbol": "OLAS",
+ "summary_pt": "Olas (antes Autonolas) é uma rede para criar, possuir e operar agentes autônomos de IA co-propriedade da comunidade. O token OLAS foi lançado por um LBP de uma semana na Fjord Foundry em julho de 2023, que distribuiu 14,84 milhões de OLAS. A governança é feita por veOLAS em um DAO on-chain.",
+ "summary_en": "Olas (formerly Autonolas) is a network for building, co-owning and running autonomous AI agents. The OLAS token launched through a week-long Fjord Foundry LBP in July 2023 that distributed 14.84M OLAS. Governance runs through an on-chain DAO with veOLAS voting.",
+ "category": "AI",
+ "website": "https://olas.network",
+ "x_handle": "autonolas",
+ "founders": [
+  {
+   "name": "David Minarsch",
+   "role": "Co-founder, CEO of Valory",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "David Galindo",
+   "role": "Co-founder, CTO of Valory",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Oaksprout the Tan",
+   "role": "Co-founder, CPO of Valory",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum",
+  "Gnosis",
+  "Polygon",
+  "Arbitrum",
+  "Optimism",
+  "Base",
+  "Celo",
+  "Mode",
+  "Solana"
+ ],
+ "launchpad": "Fjord Foundry",
+ "launchpad_url": "https://www.fjordfoundry.com/",
+ "sale_type": "LBP",
+ "sale_start": "2023-07-05",
+ "sale_end": "2023-07-12",
+ "tge_date": null,
+ "raise_target_usd": null,
+ "raise_amount_usd": 547000,
+ "sale_price_usd": null,
+ "fdv_at_sale_usd": null,
+ "tokens_sold": 14840000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Ecosystem incentives (staking, bonding, developer rewards)",
+   "pct": 47.35,
+   "vesting": "Emitted over the first 10 years via the code/capital mechanism; DAO-governed"
+  },
+  {
+   "bucket": "DAO founding members",
+   "pct": 32.65,
+   "vesting": "Mostly locked/vested via buOLAS over ~4 years (ended mid-2026); Valory allocation never locked"
+  },
+  {
+   "bucket": "DAO treasury",
+   "pct": 10,
+   "vesting": "Controlled by DAO (veOLAS) governance"
+  },
+  {
+   "bucket": "Development reserve",
+   "pct": 10,
+   "vesting": "Reserved for protocol development"
+  }
+ ],
+ "vesting_summary": "Initial fixed supply of 1B OLAS for the first 10 years; 47.35% is emitted to the ecosystem as incentives, 10% DAO treasury, 10% development reserve, 32.65% DAO founding members (buOLAS vesting contract). Valory's allocation has never been locked or vested. After 10 years inflation is capped at 2% per year.",
+ "governance_type": "token_voting",
+ "governance_notes": "Olas DAO: veOLAS (vote-escrowed OLAS) holders vote on-chain through a Governor/Timelock that controls protocol contracts and treasury.",
+ "dao_url": "https://govern.olas.network",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "autonolas",
+ "contract_address": "0x0001a500a6b18995b03f44bb040a5ffc28e45cb0",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2023-07-05",
+   "event": "OLAS public launch LBP opens on Fjord",
+   "source_url": "https://olas.network/blog/olas-public-launch"
+  },
+  {
+   "date": "2023-07-12",
+   "event": "LBP ends: 393 swaps, US$1.2M volume, 14.84M OLAS to 149 holders",
+   "source_url": "https://olas.network/blog/lbp-stats"
+  }
+ ],
+ "sources": [
+  "https://olas.network/blog/lbp-stats",
+  "https://olas.network/blog/olas-public-launch",
+  "https://www.fjordfoundry.com/",
+  "https://cryptopre.sale/launchpads/fjord-foundry",
+  "https://www.valory.xyz/post/we-ve-hit-a-fork-in-the-road",
+  "https://www.coingecko.com/en/coins/autonolas",
+  "https://olas.network/faq"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

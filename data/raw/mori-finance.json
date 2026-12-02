@@ -1,0 +1,77 @@
+{
+ "slug": "mori-finance",
+ "name": "Mori Finance",
+ "token_symbol": "MORI",
+ "summary_pt": "A Mori Finance é uma camada de opções para tokens da Solana, com front-end DeFi e execução via formador de mercado institucional, oferecendo calls cobertas inclusive para tokens de cauda longa como PENGU. Levantou US$ 250 mil na MetaDAO em novembro de 2026, com US$ 7,7 milhões comprometidos.",
+ "summary_en": "Mori Finance is an options layer for Solana tokens: a DeFi frontend with a CeFi backend that executes through an institutional market maker, offering covered calls even on long-tail tokens like PENGU. It raised $250K on MetaDAO in November 2026 against $7.7M committed.",
+ "category": "DeFi",
+ "website": null,
+ "x_handle": null,
+ "founders": [
+  {
+   "name": "Pavan Katepalli",
+   "role": "Founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO",
+ "launchpad_url": "https://metadao.com/companies/mori-finance",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-11-09",
+ "sale_end": "2026-11-13",
+ "tge_date": "2026-11-13",
+ "raise_target_usd": 250000,
+ "raise_amount_usd": 250000,
+ "sale_price_usd": 0.025,
+ "fdv_at_sale_usd": 644994.85,
+ "tokens_sold": 10000000,
+ "total_supply": 25799794,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 38.76,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 11.24,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 50,
+   "vesting": "Performance package (12.9M MORI): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2028-05-06"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (12.9M MORI) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2028-05-06.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $7,700,010.170956; contributors: 248.",
+ "dao_url": "https://www.01resolved.com/mori-finance/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": null,
+ "contract_address": "MoR1whCWjcLiUqAan4GHLRcn8wK4Jktk2DyDryNmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-11-09",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://metadao.com/companies/mori-finance"
+  },
+  {
+   "date": "2026-11-13",
+   "event": "Sale closes: $7,700,010.170956 committed by 248 wallets, $250,000 accepted at $0.025 per token",
+   "source_url": "https://www.01resolved.com/mori-finance/overview"
+  }
+ ],
+ "sources": [
+  "https://metadao.com/companies/mori-finance",
+  "https://www.01resolved.com/mori-finance/overview",
+  "https://www.01resolved.com/ai/projects/mori-finance.md"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

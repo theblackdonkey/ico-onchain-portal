@@ -1,0 +1,115 @@
+{
+ "slug": "ink-finance",
+ "name": "Ink Finance",
+ "token_symbol": "QUILL",
+ "summary_pt": "Ink Finance oferece ferramentas de governança e tesouraria para DAOs e finanças on-chain. Fez SHO na DAO Maker em novembro de 2024 (2 milhões de QUILL a US$ 0,60, ~US$ 1,2 milhão) e IDOs em outros pads. O token caiu mais de 99% após o lançamento.",
+ "summary_en": "Ink Finance provides governance and treasury tooling for DAOs and on-chain finance. It ran a DAO Maker SHO in November 2024 (2M QUILL at $0.60, ~$1.2M) plus IDOs on other pads. The token fell more than 99% after launch.",
+ "category": "DeFi",
+ "website": null,
+ "x_handle": null,
+ "founders": [
+  {
+   "name": "Tony Tang",
+   "role": "Founder & CEO",
+   "x_or_linkedin": "https://www.linkedin.com/in/tony-tang-5818595a/"
+  },
+  {
+   "name": "Camille Zhang",
+   "role": "Co-founder & Head of Business Development",
+   "x_or_linkedin": "https://www.linkedin.com/in/camille-zhang-kangni/"
+  }
+ ],
+ "chain": "BNB Chain",
+ "token_chains": [
+  "BNB Chain"
+ ],
+ "launchpad": "DAO Maker",
+ "launchpad_url": "https://app.daomaker.com/project/inkfinance",
+ "sale_type": "fixed price (SHO)",
+ "sale_start": null,
+ "sale_end": "2024-11-18",
+ "tge_date": "2024-12-02",
+ "raise_target_usd": 1200000,
+ "raise_amount_usd": null,
+ "sale_price_usd": 0.6,
+ "fdv_at_sale_usd": 60000000,
+ "tokens_sold": 2000000,
+ "total_supply": 100000000,
+ "tokenomics": [
+  {
+   "bucket": "Staking Emissions",
+   "pct": 20,
+   "vesting": "240 months linear"
+  },
+  {
+   "bucket": "Advisors & Team",
+   "pct": 20,
+   "vesting": "Linear vesting every 6 months (x60 per Tokenomics.com)"
+  },
+  {
+   "bucket": "Ecosystem Fund",
+   "pct": 13,
+   "vesting": "100% at TGE"
+  },
+  {
+   "bucket": "Seed & Anchor Round",
+   "pct": 10,
+   "vesting": "10% at TGE, 12-month cliff, 24 months linear"
+  },
+  {
+   "bucket": "Strategic Round",
+   "pct": 10,
+   "vesting": "10% at TGE, 8-month cliff, 24 months linear"
+  },
+  {
+   "bucket": "Community Incentives",
+   "pct": 10,
+   "vesting": "100% at TGE"
+  },
+  {
+   "bucket": "Insurance Fund",
+   "pct": 10,
+   "vesting": "Undisclosed schedule"
+  },
+  {
+   "bucket": "Public Sale (DAO Maker IDO)",
+   "pct": 5,
+   "vesting": "20% at TGE, 4-month cliff, then 10% monthly"
+  },
+  {
+   "bucket": "Exchange Liquidity",
+   "pct": 2,
+   "vesting": "100% at TGE"
+  }
+ ],
+ "vesting_summary": "Initial issuance 100M QUILL, no inflation. DAO Maker public sale: 20% at TGE, 4-month cliff, then 10% monthly. Seed/anchor and strategic rounds: 10% at TGE then 12- and 8-month cliffs with 24 months linear. Staking emissions over 240 months.",
+ "governance_type": "foundation",
+ "governance_notes": "Company-led.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": null,
+ "contract_address": null,
+ "current_status": "dead",
+ "timeline": [
+  {
+   "date": "2024-11-18",
+   "event": "DAO Maker SHO ends",
+   "source_url": "https://icodrops.com/ink-finance/"
+  },
+  {
+   "date": "2024-12-02",
+   "event": "TGE",
+   "source_url": "https://icodrops.com/ink-finance/"
+  }
+ ],
+ "sources": [
+  "https://icodrops.com/ink-finance/",
+  "https://coinlaunch.space/launchpads/dao-maker/",
+  "https://app.tokenomics.com/tokenomics/ink-finance",
+  "https://ink-finance.gitbook.io/ink-finance-white-paper-v2.0/about/core-team",
+  "https://ink-finance.gitbook.io/ink-finance-white-paper-v2.0/business-model-and-tokenomics/allocation-and-vesting",
+  "https://dropstab.com/coins/ink-finance/fundraising"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "low"
+}

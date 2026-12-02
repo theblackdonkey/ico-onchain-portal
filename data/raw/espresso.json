@@ -1,0 +1,124 @@
+{
+ "slug": "espresso",
+ "name": "Espresso",
+ "token_symbol": "ESP",
+ "summary_pt": "Espresso desenvolve uma camada base de confirmação e interoperabilidade para rollups do Ethereum. Foi o primeiro projeto da Capital Launchpad da Kaito, em julho de 2025, oferecendo US$ 4 milhões em ESP com trava de um ano. A venda foi sobresubscrita, e a rodada FCFS foi cancelada. O token foi lançado em fevereiro de 2026.",
+ "summary_en": "Espresso builds a confirmation and interoperability base layer for Ethereum rollups. It was the first project on Kaito's Capital Launchpad (July 2025), offering $4M of ESP with a 1-year lock; the sale was oversubscribed and the FCFS round cancelled. ESP launched in February 2026.",
+ "category": "infra",
+ "website": "https://www.espresso.foundation/",
+ "x_handle": "EspressoSys",
+ "founders": [
+  {
+   "name": "Ben Fisch",
+   "role": "Co-founder & CEO, Espresso Systems",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Charles Lu",
+   "role": "Chief Operating Officer (founding team)",
+   "x_or_linkedin": "https://x.com/charleslu1"
+  },
+  {
+   "name": "Benedikt Bünz",
+   "role": "Chief Scientist (founding team)",
+   "x_or_linkedin": "https://x.com/benediktbuenz"
+  }
+ ],
+ "chain": "Base",
+ "token_chains": [
+  "Ethereum"
+ ],
+ "launchpad": "Kaito Capital Launchpad",
+ "launchpad_url": "https://capital.kaito.ai",
+ "sale_type": "fixed price, curated allocation (pledges)",
+ "sale_start": "2025-07-22",
+ "sale_end": "2025-08-06",
+ "tge_date": "2026-02-12",
+ "raise_target_usd": 4000000,
+ "raise_amount_usd": 4000000,
+ "sale_price_usd": null,
+ "fdv_at_sale_usd": null,
+ "tokens_sold": null,
+ "total_supply": 3590000000,
+ "tokenomics": [
+  {
+   "bucket": "Contributors",
+   "pct": 27.36,
+   "vesting": "4-year vesting, 1-year cliff: 25% after 1 year, then 1/48 monthly"
+  },
+  {
+   "bucket": "Future airdrops, grants and incentives",
+   "pct": 24.81,
+   "vesting": "Locked at TGE, linear unlock over 6 years"
+  },
+  {
+   "bucket": "Investors",
+   "pct": 14.32,
+   "vesting": "4-year vesting, 1-year cliff: 25% after 1 year, then 1/48 monthly"
+  },
+  {
+   "bucket": "Foundation operations",
+   "pct": 15,
+   "vesting": "Locked at TGE, linear unlock over 6 years"
+  },
+  {
+   "bucket": "Airdrop",
+   "pct": 10,
+   "vesting": "Fully unlocked at TGE"
+  },
+  {
+   "bucket": "Liquidity provisioning and activations",
+   "pct": 4.5,
+   "vesting": "Fully unlocked at TGE"
+  },
+  {
+   "bucket": "Staking bonuses and network decentralization",
+   "pct": 3.01,
+   "vesting": "Locked at TGE; linear accrual over 2 years (unlocks after 3, 12 and 24 months)"
+  },
+  {
+   "bucket": "Community launchpad (Kaito sale)",
+   "pct": 1,
+   "vesting": "2-year vesting, 1-year cliff: 50% after 1 year, then 1/24 monthly"
+  }
+ ],
+ "vesting_summary": "Contributors and investors: 4-year linear vesting with 1-year cliff (25% after one year, then 1/48 per month). Kaito community-sale tokens: 50% one year after TGE then monthly over the following year. Airdrop and liquidity unlocked at TGE; Foundation and future-incentive pools unlock linearly over 6 years. Initial supply 3.59B with no fixed maximum (staking rewards mint ESP).",
+ "governance_type": "foundation",
+ "governance_notes": null,
+ "dao_url": null,
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "espresso",
+ "contract_address": "0x031de51f3e8016514bd0963d0b2ab825a591db9a",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-07-22",
+   "event": "Kaito Capital Launchpad sale announced",
+   "source_url": "https://paragraph.com/@espressofndn/join-us-in-building-the-base-layer-for-tomorrow-s-internet"
+  },
+  {
+   "date": "2025-08-06",
+   "event": "Sale closed oversubscribed; FCFS cancelled",
+   "source_url": "https://paragraph.com/@espressofndn/espresso-s-community-token-sale-oversubscribed-and-building-for-the-long-term"
+  },
+  {
+   "date": "2026-02-12",
+   "event": "ESP TGE with 10% airdrop",
+   "source_url": "https://www.coindesk.com/business/2026/02/12/espresso-network-launches-esp-token-with-10-airdrop-amid-ethereum-layer-2-debate"
+  }
+ ],
+ "sources": [
+  "https://paragraph.com/@espressofndn/join-us-in-building-the-base-layer-for-tomorrow-s-internet",
+  "https://paragraph.com/@espressofndn/espresso-s-community-token-sale-oversubscribed-and-building-for-the-long-term",
+  "https://www.coindesk.com/business/2026/02/12/espresso-network-launches-esp-token-with-10-airdrop-amid-ethereum-layer-2-debate",
+  "https://paragraph.com/@espressofndn/esp-introducing-the-espresso-token",
+  "https://www.linkedin.com/posts/kaitoai_crypto-investment-capital-activity-7356636102763442179-5jYS",
+  "https://api.coingecko.com/api/v3/coins/espresso",
+  "https://faq.yaps.kaito.ai/launchpad-faqs",
+  "https://www.espressosys.com/about",
+  "https://medium.com/@nakonechnyy/espresso-systems-core-team-eb113a0cd756"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium",
+ "_collector": "curated"
+}

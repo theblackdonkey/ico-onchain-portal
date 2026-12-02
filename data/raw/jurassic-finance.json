@@ -1,0 +1,94 @@
+{
+ "slug": "jurassic-finance",
+ "name": "Jurassic Finance",
+ "token_symbol": "RAWR",
+ "summary_pt": "A Jurassic Finance tokeniza fósseis de dinossauros de qualidade de museu na Solana, oferecendo exposição fracionada e líquida a um mercado hoje opaco e restrito a grandes compradores. Levantou US$ 200 mil na Futardio (lançador permissionless da MetaDAO) em maio de 2026, com US$ 15,3 milhões comprometidos.",
+ "summary_en": "Jurassic Finance tokenizes museum-grade dinosaur fossils on Solana, offering fractional, liquid exposure to an opaque market reserved for whole-specimen buyers. It raised $200K on Futardio (MetaDAO's permissionless launchpad) in May 2026 against $15.3M committed.",
+ "category": "other",
+ "website": "https://jurassic.finance/",
+ "x_handle": "JurassicFi",
+ "founders": [
+  {
+   "name": "Aleksandar Pavlovic",
+   "role": "CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Vukan Ljubojevic",
+   "role": "COO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "Futardio / Backable (MetaDAO permissionless)",
+ "launchpad_url": "https://backable.biz/raises/F5A6BchpqGbbBABtgRycJZGkqy2i5AgVJP1VKW5AGotG",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-05-08",
+ "sale_end": "2026-05-15",
+ "tge_date": "2026-05-15",
+ "raise_target_usd": 200000,
+ "raise_amount_usd": 200000,
+ "sale_price_usd": 0.02,
+ "fdv_at_sale_usd": 516000.0,
+ "tokens_sold": 10000000,
+ "total_supply": 25800000,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 38.76,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 11.24,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 50,
+   "vesting": "Performance package (12.9M RAWR): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2027-11-06"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (12.9M RAWR) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2027-11-06.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $15,287,173.3; contributors: 906.",
+ "dao_url": "https://www.01resolved.com/jurassic-finance/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "jurassic-finance",
+ "contract_address": "4K1m7gAMDKzrxQn68yuZAd767w57Fw7Ykw69dG3umeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-05-08",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://backable.biz/raises/F5A6BchpqGbbBABtgRycJZGkqy2i5AgVJP1VKW5AGotG"
+  },
+  {
+   "date": "2026-05-15",
+   "event": "Sale closes: $15,287,173.3 committed by 906 wallets, $200,000 accepted at $0.02 per token",
+   "source_url": "https://www.01resolved.com/jurassic-finance/overview"
+  },
+  {
+   "date": "2026-06-05",
+   "event": "Decision market approved: Establish Legal Structure for First SPV",
+   "source_url": "https://www.01resolved.com/jurassic-finance/proposals/8M93PPtyJFthyy8MyiQ5ayxrg2KG7LwemoTEYo7ikc5j"
+  },
+  {
+   "date": "2026-11-14",
+   "event": "Decision market approved: Sell up to 6M RAWR at Market Price or Premium",
+   "source_url": "https://www.01resolved.com/jurassic-finance/proposals/BU165bXZphPHdFHV6q3ho4ggjcDN2Tb4mh7wkQt7AAh9"
+  }
+ ],
+ "sources": [
+  "https://backable.biz/raises/F5A6BchpqGbbBABtgRycJZGkqy2i5AgVJP1VKW5AGotG",
+  "https://www.01resolved.com/jurassic-finance/overview",
+  "https://www.01resolved.com/ai/projects/jurassic-finance.md",
+  "https://blockworks.com/token-transparency/filing/jurassic-finance",
+  "https://backable.biz/raises/F5A6BchpqGbbBABtgRycJZGkqy2i5AgVJP1VKW5AGotG/agents.md"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

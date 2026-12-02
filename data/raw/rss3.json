@@ -1,0 +1,135 @@
+{
+  "slug": "rss3",
+  "name": "RSS3",
+  "token_symbol": "RSS3",
+  "summary_pt": "O RSS3 é um protocolo de camada de informação aberta que indexa e distribui atividades on-chain e de redes sociais descentralizadas em formato de feed. O token RSS3 foi distribuído publicamente por meio de um LBP na Copper (hoje Fjord Foundry) em fevereiro de 2022, que arrecadou cerca de US$ 13,4 milhões. O projeto depois lançou sua própria rede (RSS3 VSL).",
+  "summary_en": "RSS3 is an open information layer protocol that indexes and distributes on-chain and decentralized social activity as feeds. Its RSS3 token was publicly distributed through a Copper (now Fjord Foundry) LBP in February 2022 that raised about $13.4M. The project later launched its own chain (RSS3 VSL).",
+  "category": "infra",
+  "website": "https://rss3.io",
+  "x_handle": "rss3_",
+  "founders": [
+    {
+      "name": "Joshua Meng (Joshua Meteora)",
+      "role": "Founder",
+      "x_or_linkedin": "https://linkedin.com/in/joshua-meng-047704261"
+    },
+    {
+      "name": "DIYgod",
+      "role": "Co-founder (pseudonymous developer)",
+      "x_or_linkedin": null
+    }
+  ],
+  "chain": "Ethereum",
+  "token_chains": [
+    "Ethereum",
+    "RSS3 VSL"
+  ],
+  "launchpad": "Copper (Fjord Foundry)",
+  "launchpad_url": "https://app.fjordfoundry.com/token-sales/0x02b67e19eec23c4ef40f95735aa522f63c254cd8",
+  "sale_type": "LBP",
+  "sale_start": "2022-02-12",
+  "sale_end": "2022-02-15",
+  "tge_date": "2022-02-14",
+  "raise_target_usd": null,
+  "raise_amount_usd": 13430000,
+  "sale_price_usd": 0.36,
+  "fdv_at_sale_usd": 360000000,
+  "tokens_sold": 37760000,
+  "total_supply": 1000000000,
+  "tokenomics": [
+    {
+      "bucket": "Ecosystem",
+      "pct": 32.0,
+      "vesting": null
+    },
+    {
+      "bucket": "Team",
+      "pct": 15.4,
+      "vesting": null
+    },
+    {
+      "bucket": "Foundation",
+      "pct": 15.0,
+      "vesting": null
+    },
+    {
+      "bucket": "Private sale",
+      "pct": 10.0,
+      "vesting": "12-month cliff then 18-month linear"
+    },
+    {
+      "bucket": "Early incentives",
+      "pct": 8.0,
+      "vesting": null
+    },
+    {
+      "bucket": "Public sale (LBP)",
+      "pct": 5.0,
+      "vesting": "No lock-up"
+    },
+    {
+      "bucket": "Natural Selection Labs",
+      "pct": 5.0,
+      "vesting": null
+    },
+    {
+      "bucket": "Seed round",
+      "pct": 4.6,
+      "vesting": "12-month cliff then 24-month linear"
+    },
+    {
+      "bucket": "Airdrop",
+      "pct": 2.0,
+      "vesting": null
+    },
+    {
+      "bucket": "Partnerships",
+      "pct": 2.0,
+      "vesting": null
+    },
+    {
+      "bucket": "Advisors",
+      "pct": 1.0,
+      "vesting": null
+    }
+  ],
+  "vesting_summary": "LBP tokens had no lock-up; seed (12m cliff + 24m linear) and private (12m cliff + 18m linear) per ICO Drops citing RSS3 announcements. Bucket sizes from ICO Drops vesting tracker.",
+  "governance_type": "foundation",
+  "governance_notes": "Development led by Natural Selection Labs and the RSS3 Foundation; no on-chain token-voting DAO controlling the treasury was found.",
+  "dao_url": null,
+  "treasury_controlled_by_dao": false,
+  "coingecko_id": "rss3",
+  "contract_address": "0xc98d64da73a6616c42117b582e832812e7b8d57f",
+  "current_status": "active",
+  "timeline": [
+    {
+      "date": "2022-02-12",
+      "event": "Copper LBP opens",
+      "source_url": "https://dropstab.com/coins/rss3/fundraising"
+    },
+    {
+      "date": "2022-02-15",
+      "event": "LBP closes, ~US$13.43M raised",
+      "source_url": "https://icodrops.com/rss3/"
+    },
+    {
+      "date": "2022-02-16",
+      "event": "RSS3 announces >US$13M raised, LBP closed 5h early",
+      "source_url": "https://www.chaincatcher.com/article/2070129"
+    },
+    {
+      "date": "2023-04-11",
+      "event": "US$10M token sale to DWF Labs",
+      "source_url": "https://www.coindesk.com/business/2023/04/11/information-protocol-rss3-raises-10m-via-token-sale-to-dwf-labs/"
+    }
+  ],
+  "sources": [
+    "https://icodrops.com/rss3/",
+    "https://dropstab.com/coins/rss3/fundraising",
+    "https://www.chaincatcher.com/article/2070129",
+    "https://thenewstack.io/rss3-syndication-feeds-web3/",
+    "https://www.coingecko.com/en/coins/rss3"
+  ],
+  "last_verified": "2026-12-02",
+  "confidence": "high"
+}

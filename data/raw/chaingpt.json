@@ -1,0 +1,127 @@
+{
+ "slug": "chaingpt",
+ "name": "ChainGPT",
+ "token_symbol": "CGPT",
+ "summary_pt": "ChainGPT é uma plataforma de ferramentas de IA para Web3 (assistente, gerador e auditor de smart contracts) que também opera o próprio launchpad, o ChainGPT Pad. O CGPT fez IDO na Seedify em abril de 2023 a US$ 0,008 (FDV de US$ 8 milhões), um dos IDOs de maior retorno do período.",
+ "summary_en": "ChainGPT is a platform of AI tools for Web3 (assistant, smart-contract generator and auditor) that also runs its own launchpad, ChainGPT Pad. CGPT held its IDO on Seedify in April 2023 at $0.008 ($8M FDV), one of the best-performing IDOs of the period.",
+ "category": "AI",
+ "website": "https://www.chaingpt.org",
+ "x_handle": "Chain_GPT",
+ "founders": [
+  {
+   "name": "Ilan Rakhmanov",
+   "role": "Founder and CEO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "BNB Chain",
+ "token_chains": [
+  "BNB Chain",
+  "Ethereum",
+  "Solana"
+ ],
+ "launchpad": "Seedify",
+ "launchpad_url": "https://launchpad.seedify.fund/pool_detail/upcoming/64185a6845dc0401eeb1e530",
+ "sale_type": "fixed price",
+ "sale_start": null,
+ "sale_end": "2023-04-08",
+ "tge_date": "2023-04-10",
+ "raise_target_usd": null,
+ "raise_amount_usd": 400000,
+ "sale_price_usd": 0.008,
+ "fdv_at_sale_usd": 8000000,
+ "tokens_sold": 50000000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Liquidity",
+   "pct": 20,
+   "vesting": "28% at TGE, 12 months linear"
+  },
+  {
+   "bucket": "Private Round A",
+   "pct": 11.4,
+   "vesting": "3.5% at TGE, 3-month cliff, 18 months linear"
+  },
+  {
+   "bucket": "Reserve",
+   "pct": 9.85,
+   "vesting": "6-month cliff, 36 months linear"
+  },
+  {
+   "bucket": "Team",
+   "pct": 9,
+   "vesting": "6-month cliff, 36 months linear"
+  },
+  {
+   "bucket": "Public sale (IDO)",
+   "pct": 9,
+   "vesting": "15% at TGE, 2-month cliff, 8 months linear"
+  },
+  {
+   "bucket": "DAO",
+   "pct": 9,
+   "vesting": "6-month cliff, 54 months linear"
+  },
+  {
+   "bucket": "Marketing",
+   "pct": 9,
+   "vesting": "7% at TGE, 1-month cliff, 24 months linear"
+  },
+  {
+   "bucket": "KOLs",
+   "pct": 6.25,
+   "vesting": "10% at TGE, 2-month cliff, 10 months linear"
+  },
+  {
+   "bucket": "Farming",
+   "pct": 5,
+   "vesting": "25% at TGE, 1-month cliff, 48 months linear"
+  },
+  {
+   "bucket": "Private Round B",
+   "pct": 4.5,
+   "vesting": "7% at TGE, 3-month cliff, 14 months linear"
+  },
+  {
+   "bucket": "Development",
+   "pct": 4,
+   "vesting": "3-month cliff, 24 months linear"
+  },
+  {
+   "bucket": "Advisory",
+   "pct": 3,
+   "vesting": "5-month cliff, 24 months linear"
+  }
+ ],
+ "vesting_summary": "Public IDO: 15% at TGE, 2-month cliff, 8 months linear (Seedify, EnjinStarter, WePad, Poolz at the same price). Private A: 3.5% TGE + 3-month cliff + 18 months; Private B: 7% TGE + 3-month cliff + 14 months; Team: 6-month cliff + 36 months. Allocation follows the official ChainGPT docs (replacing ICO Drops figures, which listed team 10%, reserve 11.25% and public 9% not itemized; official docs preferred).",
+ "governance_type": "foundation",
+ "governance_notes": "Company-led; tokenomics include a DAO bucket but no on-chain DAO controlling the treasury was verified.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "chaingpt",
+ "contract_address": "0x9840652dc04fb9db2c43853633f0f62be6f00f98",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2023-04-08",
+   "event": "IDO on Seedify ends",
+   "source_url": "https://icodrops.com/chaingpt/"
+  },
+  {
+   "date": "2023-04-10",
+   "event": "TGE",
+   "source_url": "https://icodrops.com/chaingpt/"
+  }
+ ],
+ "sources": [
+  "https://icodrops.com/chaingpt/",
+  "https://docs.chaingpt.org/overview/iv.-cgpt-utility-token/cgpt-tokenomics",
+  "https://coinlaunch.space/launchpads/seedify/",
+  "https://beincrypto.com/chaingpt-ilan-rakhmanov-project-evaluation-success/",
+  "https://www.coingecko.com/en/coins/chaingpt",
+  "https://docs.chaingpt.org/our-ecosystem/cgpt-utility-token/tokenomics"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

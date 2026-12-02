@@ -1,0 +1,92 @@
+{
+ "slug": "sahara-ai",
+ "name": "Sahara AI",
+ "token_symbol": "SAHARA",
+ "summary_pt": "Sahara AI é uma plataforma blockchain nativa de IA para criar, desenvolver e monetizar ativos e agentes de IA. Fez sua venda pública na Buidlpad em junho de 2025 a US$ 0,06 por token (FDV de US$ 600 milhões), captando US$ 8,5 milhões. Os tokens da venda foram 100% liberados no TGE.",
+ "summary_en": "Sahara AI is an AI-native blockchain platform for creating, developing and monetizing AI assets and agents. Its June 2025 Buidlpad public sale priced SAHARA at $0.06 ($600M FDV), raising $8.5M, fully unlocked at TGE.",
+ "category": "AI",
+ "website": "https://saharaai.com",
+ "x_handle": "SaharaAI",
+ "founders": [
+  {
+   "name": "Sean Ren",
+   "role": "Co-founder & CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Tyler Zhou",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "BNB Chain / Ethereum (Buidlpad)",
+ "token_chains": [
+  "Ethereum",
+  "BNB Chain"
+ ],
+ "launchpad": "Buidlpad",
+ "launchpad_url": "https://buidlpad.com",
+ "sale_type": "fixed price, pro-rata",
+ "sale_start": null,
+ "sale_end": "2025-06-14",
+ "tge_date": "2025-06-26",
+ "raise_target_usd": 8500000,
+ "raise_amount_usd": 8500000,
+ "sale_price_usd": 0.06,
+ "fdv_at_sale_usd": 600000000,
+ "tokens_sold": 141670000,
+ "total_supply": 10000000000,
+ "tokenomics": [
+  {
+   "bucket": "Community & ecosystem",
+   "pct": 64.25,
+   "vesting": null
+  },
+  {
+   "bucket": "Early backers",
+   "pct": 19.75,
+   "vesting": null
+  },
+  {
+   "bucket": "Team/contributors",
+   "pct": 15,
+   "vesting": null
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 1,
+   "vesting": null
+  }
+ ],
+ "vesting_summary": "Public sale 100% unlocked at TGE.",
+ "governance_type": "foundation",
+ "governance_notes": null,
+ "dao_url": null,
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "sahara-ai",
+ "contract_address": "0xfdffb411c4a70aa7c95d5c981a6fb4da867e1111",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-06-14",
+   "event": "Buidlpad sale ends ($8.5M)",
+   "source_url": "https://icodrops.com/sahara-2/"
+  },
+  {
+   "date": "2025-06-26",
+   "event": "SAHARA TGE",
+   "source_url": "https://icodrops.com/sahara-2/"
+  }
+ ],
+ "sources": [
+  "https://icodrops.com/sahara-2/",
+  "https://back2crypto.com/articles/research/sahara-ai-ico/",
+  "https://saharaai.com/blog/sahara-token",
+  "https://beincrypto.com/sahara-tokenomics-airdrop-ahead-binance-listing/",
+  "https://coinlaunch.space/launchpads/buidlpad/",
+  "https://api.coingecko.com/api/v3/coins/sahara-ai"
+ ],
+ "last_verified": "2026-12-01",
+ "confidence": "medium",
+ "_collector": "curated"
+}

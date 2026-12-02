@@ -1,0 +1,81 @@
+{
+  "_fake": true,
+  "x_handle": "@fake",
+  "website": "https://example.com",
+  "coingecko_id": null,
+  "contract_address": null,
+  "dao_url": null,
+  "last_verified": "2026-12-01",
+  "confidence": "low",
+  "sources": [
+    "https://example.com/fake"
+  ],
+  "slug": "fake-beta",
+  "name": "[FAKE] Beta Futarchy",
+  "token_symbol": "BETA",
+  "category": "Governança",
+  "chain": "Solana",
+  "token_chains": [
+    "Solana"
+  ],
+  "launchpad": "FakeDAOPad",
+  "launchpad_url": "https://example.com/fakedaopad",
+  "sale_type": "Raise com governança por futarquia",
+  "summary_pt": "REGISTRO FICTÍCIO. Projeto imaginário governado por mercados de previsão.",
+  "summary_en": "FAKE RECORD. Imaginary project governed by prediction markets.",
+  "founders": [
+    {
+      "name": "Carla Teste",
+      "role": "Fundadora",
+      "x_or_linkedin": "@carlatest"
+    }
+  ],
+  "sale_start": "2025-10-10",
+  "sale_end": "2025-10-14",
+  "tge_date": "2025-10-20",
+  "raise_target_usd": 2000000,
+  "raise_amount_usd": 11000000,
+  "sale_price_usd": 0.6,
+  "fdv_at_sale_usd": 60000000,
+  "tokens_sold": 18333333,
+  "total_supply": 100000000,
+  "tokenomics": [
+    {
+      "bucket": "Venda",
+      "pct": 18,
+      "vesting": "TGE"
+    },
+    {
+      "bucket": "Tesouraria futarquia",
+      "pct": 50,
+      "vesting": "Controle por mercado"
+    },
+    {
+      "bucket": "Time",
+      "pct": 12,
+      "vesting": "Por desempenho"
+    },
+    {
+      "bucket": "Liquidez",
+      "pct": 20,
+      "vesting": "Pool"
+    }
+  ],
+  "vesting_summary": "Time desbloqueia conforme metas de preço decididas pelo mercado.",
+  "governance_type": "futarchy",
+  "governance_notes": "Propostas decididas por mercados condicionais.",
+  "treasury_controlled_by_dao": true,
+  "current_status": "Ativo",
+  "timeline": [
+    {
+      "date": "2025-10-10",
+      "event": "Venda aberta",
+      "source_url": null
+    },
+    {
+      "date": "2025-10-20",
+      "event": "TGE",
+      "source_url": null
+    }
+  ]
+}

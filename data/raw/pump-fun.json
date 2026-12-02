@@ -1,0 +1,120 @@
+{
+ "slug": "pump-fun",
+ "name": "Pump.fun",
+ "token_symbol": "PUMP",
+ "summary_pt": "Pump.fun é a principal plataforma de lançamento de memecoins na Solana, operada pela Baton Corporation. Seu token PUMP foi vendido em uma ICO pública própria em julho de 2025 (também distribuída via exchanges), com 15% da oferta a US$ 0,004 por token e FDV de US$ 4 bilhões. A venda pública esgotou em cerca de 12 minutos. O PUMP não tem direitos de governança; desde abril de 2026 recebe recompras com 50% da receita líquida.",
+ "summary_en": "Pump.fun is Solana's leading memecoin launch platform, run by Baton Corporation. Its PUMP token was sold in a self-run public ICO in July 2025 (also distributed via exchanges): 15% of supply at $0.004 ($4B FDV), selling out in about 12 minutes. PUMP carries no governance rights; since April 2026, 50% of net revenue funds buybacks.",
+ "category": "consumer",
+ "website": "https://pump.fun/board",
+ "x_handle": "pumpdotfun",
+ "founders": [
+  {
+   "name": "Noah Tweedale",
+   "role": "Co-founder & CEO, Baton Corporation",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Alon Cohen",
+   "role": "Co-founder & COO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Dylan Kerler",
+   "role": "Co-founder & CTO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "direct",
+ "launchpad_url": "https://pump.fun/pump-token",
+ "sale_type": "fixed price, first-come first-served",
+ "sale_start": "2025-07-12",
+ "sale_end": "2025-07-12",
+ "tge_date": "2025-07-12",
+ "raise_target_usd": 600000000,
+ "raise_amount_usd": 600000000,
+ "sale_price_usd": 0.004,
+ "fdv_at_sale_usd": 4000000000,
+ "tokens_sold": 150000000000,
+ "total_supply": 1000000000000,
+ "tokenomics": [
+  {
+   "bucket": "ICO (public + private)",
+   "pct": 33,
+   "vesting": "100% unlocked at TGE, no cliff or vest"
+  },
+  {
+   "bucket": "Community & ecosystem",
+   "pct": 24,
+   "vesting": "No published release schedule"
+  },
+  {
+   "bucket": "Team",
+   "pct": 20,
+   "vesting": "Locked 12 months from 12 Jul 2025, then vests linearly over 3 years to Jul 2029"
+  },
+  {
+   "bucket": "Existing investors",
+   "pct": 13,
+   "vesting": "Locked 12 months from 12 Jul 2025, then vests linearly over 3 years to Jul 2029"
+  },
+  {
+   "bucket": "Livestream incentives",
+   "pct": 3,
+   "vesting": "No published release schedule"
+  },
+  {
+   "bucket": "Liquidity & exchanges",
+   "pct": 2.6,
+   "vesting": "No published release schedule"
+  },
+  {
+   "bucket": "Ecosystem fund",
+   "pct": 2.4,
+   "vesting": "No published release schedule"
+  },
+  {
+   "bucket": "Foundation",
+   "pct": 2,
+   "vesting": "No published release schedule"
+  }
+ ],
+ "vesting_summary": "Full 1T PUMP minted at TGE (12 Jul 2025). ICO tokens (33%) fully unlocked at TGE. Team (20%) and existing investors (13%) locked 12 months, with 82.5B PUMP released on 12 Jul 2026 and linear vesting at 6.875B PUMP per month through July 2029. No schedules published for community, livestream, liquidity, ecosystem fund or foundation allocations.",
+ "governance_type": "none",
+ "governance_notes": "No DAO or on-chain governance; Baton Corporation controls protocol parameters via company keys (Blockworks TTF).",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "pump-fun",
+ "contract_address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-07-09",
+   "event": "ICO set for July 12",
+   "source_url": "https://www.coindesk.com/markets/2025/07/09/pumpfun-to-launch-pump-token-via-ico-on-july-12"
+  },
+  {
+   "date": "2025-07-12",
+   "event": "Public sale sells out in ~12 minutes ($600M)",
+   "source_url": "https://www.theblock.co/news/ecosystems/2025-07-12-pump-fun-raises-500-million-in-12-minutes-as-pump-tokens-fully-sell-out-362320"
+  },
+  {
+   "date": "2026-04-28",
+   "event": "Programmatic buyback: 50% of net revenue",
+   "source_url": "https://blockworks.com/token-transparency/filing/pump"
+  }
+ ],
+ "sources": [
+  "https://www.theblock.co/news/ecosystems/2025-07-12-pump-fun-raises-500-million-in-12-minutes-as-pump-tokens-fully-sell-out-362320",
+  "https://www.coindesk.com/markets/2025/07/12/pumpfun-swiftly-raises-500m-in-public-sale-at-4b-fully-diluted-valuation",
+  "https://blockworks.com/token-transparency/filing/pump",
+  "https://www.coindesk.com/markets/2025/07/09/pumpfun-to-launch-pump-token-via-ico-on-july-12",
+  "https://api.coingecko.com/api/v3/coins/pump-fun"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high",
+ "_collector": "curated"
+}

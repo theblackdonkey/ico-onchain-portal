@@ -1,0 +1,97 @@
+{
+  "_fake": true,
+  "x_handle": "@fake",
+  "website": "https://example.com",
+  "coingecko_id": null,
+  "contract_address": null,
+  "dao_url": null,
+  "last_verified": "2026-12-01",
+  "confidence": "low",
+  "sources": [
+    "https://example.com/fake"
+  ],
+  "slug": "fake-alpha",
+  "name": "[FAKE] Alpha Protocol",
+  "token_symbol": "ALPHA",
+  "category": "DeFi",
+  "chain": "Ethereum",
+  "token_chains": [
+    "Ethereum",
+    "Arbitrum"
+  ],
+  "launchpad": "FakePad",
+  "launchpad_url": "https://example.com/fakepad",
+  "sale_type": "Public sale (ICO)",
+  "summary_pt": "REGISTRO FICTÍCIO para desenvolvimento. Protocolo imaginário de empréstimos com venda pública.",
+  "summary_en": "FAKE RECORD for development. Imaginary lending protocol with public sale.",
+  "founders": [
+    {
+      "name": "Alice Fictícia",
+      "role": "CEO",
+      "x_or_linkedin": "@alicefake"
+    },
+    {
+      "name": "Bob Imaginário",
+      "role": "CTO",
+      "x_or_linkedin": null
+    }
+  ],
+  "sale_start": "2022-03-01",
+  "sale_end": "2022-03-05",
+  "tge_date": "2022-03-15",
+  "raise_target_usd": 5000000,
+  "raise_amount_usd": 6200000,
+  "sale_price_usd": 0.25,
+  "fdv_at_sale_usd": 25000000,
+  "tokens_sold": 24800000,
+  "total_supply": 100000000,
+  "tokenomics": [
+    {
+      "bucket": "Venda pública",
+      "pct": 25,
+      "vesting": "Sem vesting"
+    },
+    {
+      "bucket": "Time",
+      "pct": 20,
+      "vesting": "12m cliff + 24m linear"
+    },
+    {
+      "bucket": "Tesouraria",
+      "pct": 30,
+      "vesting": "Governança"
+    },
+    {
+      "bucket": "Comunidade",
+      "pct": 25,
+      "vesting": "48m linear"
+    }
+  ],
+  "vesting_summary": "Time: 12 meses de cliff e 24 meses lineares.",
+  "governance_type": "token_voting",
+  "governance_notes": "Votação simples por token (1 token = 1 voto).",
+  "treasury_controlled_by_dao": true,
+  "current_status": "Ativo",
+  "timeline": [
+    {
+      "date": "2022-02-01",
+      "event": "Anúncio da venda",
+      "source_url": "https://example.com/fake"
+    },
+    {
+      "date": "2022-03-01",
+      "event": "Início da venda pública",
+      "source_url": null
+    },
+    {
+      "date": "2022-03-15",
+      "event": "TGE e listagem",
+      "source_url": null
+    },
+    {
+      "date": "2023-06-10",
+      "event": "Lançamento da v2",
+      "source_url": null
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+ "slug": "laso-finance",
+ "name": "Laso Finance",
+ "token_symbol": "LASO",
+ "summary_pt": "A Laso Finance permite gastar cripto com privacidade, sem envio de documentos, por meio de cartões e pagamentos, e mira também agentes de IA. Realizou seu ICO na MetaDAO entre 30 de junho e 4 de julho de 2026, aceitando US$ 1 milhão de US$ 25,6 milhões comprometidos.",
+ "summary_en": "Laso Finance lets people (and AI agents) spend crypto privately, without ID uploads, through cards and payments. Its MetaDAO ICO ran June 30 to July 4, 2026, accepting $1M of $25.6M committed.",
+ "category": "consumer",
+ "website": "https://laso.finance",
+ "x_handle": null,
+ "founders": [
+  {
+   "name": "Hunter Monk",
+   "role": "Founder",
+   "x_or_linkedin": "http://huntermonk.com/2026/06/24/why-laso.html"
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO",
+ "launchpad_url": "https://about.laso.finance/token/ico-launch",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-06-30",
+ "sale_end": "2026-07-04",
+ "tge_date": "2026-07-04",
+ "raise_target_usd": 750000,
+ "raise_amount_usd": 1000000,
+ "sale_price_usd": 0.1,
+ "fdv_at_sale_usd": 3000300.0,
+ "tokens_sold": 10000000,
+ "total_supply": 30003000,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 33.33,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 9.67,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 57,
+   "vesting": "Performance package (17.1M LASO): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2028-06-23"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (17.1M LASO) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2028-06-23.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $25,637,316; contributors: 715.",
+ "dao_url": "https://www.01resolved.com/laso-finance/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "laso-finance",
+ "contract_address": "LASocYgQAo8GfypSjedNQgLft8y8DVGg1kSqR3smeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-06-30",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://about.laso.finance/token/ico-launch"
+  },
+  {
+   "date": "2026-07-04",
+   "event": "Sale closes: $25,637,316 committed by 715 wallets, $1,000,000 accepted at $0.1 per token",
+   "source_url": "https://www.01resolved.com/laso-finance/overview"
+  },
+  {
+   "date": "2026-09-29",
+   "event": "Decision market approved: Increase Team Allowance to $68,333/mo",
+   "source_url": "https://www.01resolved.com/laso-finance/proposals/92kEtJgE2ghT8WXxbJ1kcSrNodKisdZAJqHosoHzbYy4"
+  }
+ ],
+ "sources": [
+  "https://about.laso.finance/token/ico-launch",
+  "https://www.01resolved.com/laso-finance/overview",
+  "https://www.01resolved.com/ai/projects/laso-finance.md",
+  "http://huntermonk.com/2026/06/24/why-laso.html"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

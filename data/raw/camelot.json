@@ -1,0 +1,126 @@
+{
+ "slug": "camelot",
+ "name": "Camelot",
+ "token_symbol": "GRAIL",
+ "summary_pt": "Camelot é a DEX nativa do Arbitrum e também um launchpad de \"fair sales\" para projetos do ecossistema. O token GRAIL (supply máximo de 100 mil) foi vendido em uma venda pública própria entre novembro e dezembro de 2022, arrecadando cerca de US$ 3,8 milhões, com metade dos recursos usada como liquidez do protocolo.",
+ "summary_en": "Camelot is Arbitrum's native DEX and a fair-sale launchpad for ecosystem projects. Its GRAIL token (100k max supply) was sold in its own public sale in Nov-Dec 2022, raising about $3.8M, with half of the proceeds paired as protocol-owned liquidity.",
+ "category": "DeFi",
+ "website": "https://camelot.exchange",
+ "x_handle": "camelotdex",
+ "founders": [
+  {
+   "name": "0xMyrddin",
+   "role": "Co-founder (pseudonymous)",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "0xPercival",
+   "role": "Co-founder (pseudonymous)",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "IronBoots",
+   "role": "Co-founder (pseudonymous)",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Arbitrum",
+ "token_chains": [
+  "Arbitrum"
+ ],
+ "launchpad": "Camelot Launchpad (own fair sale)",
+ "launchpad_url": "https://docs.camelot.exchange/tokenomics/token-distribution",
+ "sale_type": "fair sale (price set by total raised)",
+ "sale_start": "2022-11-29",
+ "sale_end": "2022-12-05",
+ "tge_date": null,
+ "raise_target_usd": null,
+ "raise_amount_usd": 3796460.86,
+ "sale_price_usd": 254.21,
+ "fdv_at_sale_usd": 25400000,
+ "tokens_sold": 15000,
+ "total_supply": 100000,
+ "tokenomics": [
+  {
+   "bucket": "Liquidity mining",
+   "pct": 22.5,
+   "vesting": "Over 3 years"
+  },
+  {
+   "bucket": "Core contributors",
+   "pct": 20,
+   "vesting": "3 years linear"
+  },
+  {
+   "bucket": "Public sale",
+   "pct": 15,
+   "vesting": "10% GRAIL + 5% xGRAIL upfront"
+  },
+  {
+   "bucket": "Protocol-owned liquidity",
+   "pct": 10,
+   "vesting": null
+  },
+  {
+   "bucket": "Partnerships",
+   "pct": 10,
+   "vesting": "6-month cliff, 2 years"
+  },
+  {
+   "bucket": "Reserves",
+   "pct": 8,
+   "vesting": null
+  },
+  {
+   "bucket": "Genesis Nitro pools",
+   "pct": 5,
+   "vesting": "6 months linear (xGRAIL)"
+  },
+  {
+   "bucket": "Ecosystem",
+   "pct": 5,
+   "vesting": null
+  },
+  {
+   "bucket": "Development fund",
+   "pct": 2.5,
+   "vesting": "3 years linear"
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 2,
+   "vesting": "3 years linear"
+  }
+ ],
+ "vesting_summary": "Sale proceeds: 50% paired as POL, 30% to real-yield staking, 20% treasury (Camelot docs).",
+ "governance_type": "multisig",
+ "governance_notes": "Pseudonymous core team; reserves and POL held in team multisigs (docs list multisigs). No token-voting DAO.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "camelot-token",
+ "contract_address": "0x3d9907f9a368ad0a51be60f7da3b97cf940982d8",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2022-11-29",
+   "event": "GRAIL public sale opens",
+   "source_url": "https://www.coincarp.com/currencies/camelot-token/project-info/"
+  },
+  {
+   "date": "2022-12-05",
+   "event": "Public sale ends, ~US$3.8M raised",
+   "source_url": "https://vorpaxis.substack.com/p/a-look-into-camelot"
+  }
+ ],
+ "sources": [
+  "https://docs.camelot.exchange/tokenomics/token-distribution",
+  "https://docs.camelot.exchange/tokenomics/grail-token",
+  "https://www.coincarp.com/currencies/camelot-token/project-info/",
+  "https://vorpaxis.substack.com/p/a-look-into-camelot",
+  "https://www.coingecko.com/en/coins/camelot-token",
+  "https://naut.so/projects/camelot",
+  "https://forum.arbitrum.foundation/t/camelot-final-stip-round-1/17200"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

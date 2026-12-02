@@ -1,0 +1,83 @@
+{
+ "slug": "final",
+ "name": "Final",
+ "token_symbol": "FINAL",
+ "summary_pt": "A Final é uma conta financeira multichain baseada em dWallets da Ika, que permite a pessoas e empresas controlar ativos nativos e acessar pagamentos, rendimento e trading sem abrir mão da custódia. Levantou cerca de US$ 50,9 mil na Backable em novembro de 2026.",
+ "summary_en": "Final is a multichain financial account powered by Ika dWallets, letting people and businesses control native assets and access payments, yield and trading without giving up custody. It raised about $50.9K on Backable in November 2026.",
+ "category": "consumer",
+ "website": "https://finalwallet.app/",
+ "x_handle": "final_wallet",
+ "founders": [
+  {
+   "name": "SrMessi (pseudonym)",
+   "role": "Founder/CEO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "Futardio / Backable (MetaDAO permissionless)",
+ "launchpad_url": "https://backable.biz/raises/6N8A8XhebDimbCBXamamSTPPFcpwAVWDPUVQmo3DC7MA",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-11-06",
+ "sale_end": "2026-11-10",
+ "tge_date": "2026-11-10",
+ "raise_target_usd": 50000,
+ "raise_amount_usd": 50857.71,
+ "sale_price_usd": 0.005085771,
+ "fdv_at_sale_usd": 100911.87,
+ "tokens_sold": 10000000,
+ "total_supply": 19842000,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 50.4,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 14.61,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 34.99,
+   "vesting": "Performance package (6.94M FINAL): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2028-05-03"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (6.94M FINAL) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2028-05-03.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $50,857.71; contributors: 54.",
+ "dao_url": "https://www.01resolved.com/final/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": null,
+ "contract_address": "4WSZkN6p4wfqGqQSwTnvpCTnjNMdazDebYQJu14nmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-11-06",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://backable.biz/raises/6N8A8XhebDimbCBXamamSTPPFcpwAVWDPUVQmo3DC7MA"
+  },
+  {
+   "date": "2026-11-10",
+   "event": "Sale closes: $50,857.71 committed by 54 wallets, $50,857.71 accepted at $0.005085771 per token",
+   "source_url": "https://www.01resolved.com/final/overview"
+  },
+  {
+   "date": "2026-11-29",
+   "event": "Decision market approved: Update FINAL token image and rebrand links in metadata",
+   "source_url": "https://www.01resolved.com/final/proposals/FRNt6dd1wATu1EgvEUq5yjEgvdf9msC3nyNTGdbb2rjA"
+  }
+ ],
+ "sources": [
+  "https://backable.biz/raises/6N8A8XhebDimbCBXamamSTPPFcpwAVWDPUVQmo3DC7MA",
+  "https://www.01resolved.com/final/overview",
+  "https://www.01resolved.com/ai/projects/final.md",
+  "https://backable.biz/raises/6N8A8XhebDimbCBXamamSTPPFcpwAVWDPUVQmo3DC7MA/agents.md"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

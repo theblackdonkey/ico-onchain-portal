@@ -1,0 +1,100 @@
+{
+ "slug": "momentum",
+ "name": "Momentum",
+ "token_symbol": "MMT",
+ "summary_pt": "Momentum é uma DEX de liquidez concentrada e plataforma DeFi na rede Sui, originada da equipe MSafe. Sua oferta comunitária na Buidlpad, em outubro de 2025, vendeu 1,5% da oferta a US$ 0,30 (FDV de US$ 300 milhões), captando US$ 4,5 milhões. A venda recebeu mais de US$ 82 milhões em demanda.",
+ "summary_en": "Momentum is a concentrated-liquidity DEX and DeFi platform on Sui, from the MSafe team. Its October 2025 Buidlpad community offering sold 1.5% of supply at $0.30 ($300M FDV), raising $4.5M against $82M+ of demand.",
+ "category": "DeFi",
+ "website": "https://www.mmt.finance/",
+ "x_handle": "MMTFinance",
+ "founders": [
+  {
+   "name": "Wendy Fu (ChefWEN)",
+   "role": "Founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Jacky Wang (YanXiang Wang)",
+   "role": "Co-founder and CTO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Sui",
+ "token_chains": [
+  "Sui"
+ ],
+ "launchpad": "Buidlpad",
+ "launchpad_url": "https://buidlpad.com",
+ "sale_type": "fixed price, pro-rata",
+ "sale_start": null,
+ "sale_end": "2025-10-28",
+ "tge_date": "2025-11-04",
+ "raise_target_usd": 4500000,
+ "raise_amount_usd": 4500000,
+ "sale_price_usd": 0.3,
+ "fdv_at_sale_usd": 300000000,
+ "tokens_sold": 15000000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Community growth (incl. airdrops)",
+   "pct": 42.72,
+   "vesting": "9.91% of supply unlocked at TGE; unlocks over 60 months; part of airdrops may be locked under ve(3,3)"
+  },
+  {
+   "bucket": "Investors (early backers)",
+   "pct": 24.78,
+   "vesting": "0% at TGE; 12-month lock, then unlocks over 48 months (certain tranches 12-month lock + 24-month linear)"
+  },
+  {
+   "bucket": "Team",
+   "pct": 18,
+   "vesting": "0% at TGE; fully locked for 48 months"
+  },
+  {
+   "bucket": "Ecosystem",
+   "pct": 13,
+   "vesting": "9% of supply unlocked at TGE; unlocks over 24 months"
+  },
+  {
+   "bucket": "Public sale (Buidlpad)",
+   "pct": 1.5,
+   "vesting": "100% unlocked at TGE"
+  }
+ ],
+ "vesting_summary": "Total supply 1B MMT; 20.41% unlocked at TGE (11.41% from public sale and community allocations). No team or investor supply unlocked at TGE: investors vest over 48 months after a 12-month cliff, team fully locked for 48 months.",
+ "governance_type": "token_voting",
+ "governance_notes": "Modelo declarado na documentação e nos Termos: detentores de MMT travam para veMMT e votam propostas, parâmetros e emissões (ve(3,3)). Ainda não há votação ativa documentada: o DEX ve(3,3) está em testnet, com mainnet prevista para janeiro/2027, e a documentação não identifica fórum, Snapshot nem quem controla as chaves de upgrade. Classificação baseada no modelo declarado.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "momentum-3",
+ "contract_address": "0x35169bc93e1fddfcf3a82a9eae726d349689ed59e4b065369af8789fe59f8608::mmt::MMT",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-10-28",
+   "event": "Buidlpad sale ends ($4.5M raised)",
+   "source_url": "https://icodrops.com/msafe/"
+  },
+  {
+   "date": "2025-11-04",
+   "event": "MMT TGE",
+   "source_url": "https://decrypt.co/343773/momentum-ignites-the-next-wave-of-defi-on-sui-mmt-community-offering-goes-live-on-buidlpad"
+  }
+ ],
+ "sources": [
+  "https://decrypt.co/343773/momentum-ignites-the-next-wave-of-defi-on-sui-mmt-community-offering-goes-live-on-buidlpad",
+  "https://icodrops.com/msafe/",
+  "https://www.binance.com/my-MM/research/projects/momentum",
+  "https://www.blockmedia.co.kr/archives/998441",
+  "https://app.tokenomics.com/tokenomics/momentum",
+  "https://api.coingecko.com/api/v3/coins/momentum-3",
+  "https://docs.mmt.finance/overview/vemmt-token",
+  "https://docs.mmt.finance/overview/mmt-token",
+  "https://docs.mmt.finance/legal/terms-of-service",
+  "https://docs.mmt.finance/overview/mmt-token.md"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium",
+ "_collector": "curated"
+}

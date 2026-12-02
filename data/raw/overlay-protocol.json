@@ -1,0 +1,107 @@
+{
+ "slug": "overlay-protocol",
+ "name": "Overlay Protocol",
+ "token_symbol": "OVL",
+ "summary_pt": "Overlay é um protocolo de mercados perpétuos sobre fluxos de dados (data streams) liquidados por oráculo, sem pools de liquidez tradicionais. Vendeu cerca de 2,46 milhões de OVL na Fjord Foundry em janeiro de 2025, arrecadando ~US$ 690 mil. O token caiu mais de 98% desde a venda, servindo como caso de insucesso.",
+ "summary_en": "Overlay is a protocol for perpetual markets on oracle-settled data streams without traditional liquidity pools. It sold about 2.46M OVL on Fjord Foundry in January 2025, raising ~$690K. The token has fallen more than 98% since the sale, making it a failure case.",
+ "category": "DeFi",
+ "website": "https://overlay.market",
+ "x_handle": "OverlayProtocol",
+ "founders": [
+  {
+   "name": "Michael Feldman",
+   "role": "Co-founder and CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Adam Kay",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Wesley Kay",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": null,
+ "token_chains": [
+  "BNB Chain"
+ ],
+ "launchpad": "Fjord Foundry",
+ "launchpad_url": "https://app.fjordfoundry.com/token-sales/0xBF11E95DF120eb0D613d8A4Ac61721467EC49b67",
+ "sale_type": null,
+ "sale_start": null,
+ "sale_end": "2025-01-16",
+ "tge_date": "2025-04-30",
+ "raise_target_usd": null,
+ "raise_amount_usd": 690420,
+ "sale_price_usd": 0.281,
+ "fdv_at_sale_usd": 25000000,
+ "tokens_sold": 2455000,
+ "total_supply": 88888888,
+ "tokenomics": [
+  {
+   "bucket": "Ecosystem (DAO, IDO participants, R&D reserves, community programs)",
+   "pct": 42,
+   "vesting": "Released over a 4-year schedule; DAO decides deployment after TGE"
+  },
+  {
+   "bucket": "Strategic partners (investors)",
+   "pct": 28,
+   "vesting": "No liquid tokens at launch; 12-month cliff, then linear unlock"
+  },
+  {
+   "bucket": "Overlay Foundation (team, advisors, angels)",
+   "pct": 13,
+   "vesting": "No liquid tokens at launch; 12-month cliff, then linear unlock"
+  },
+  {
+   "bucket": "Airdrops",
+   "pct": 9,
+   "vesting": null
+  },
+  {
+   "bucket": "Marketing",
+   "pct": 8,
+   "vesting": null
+  }
+ ],
+ "vesting_summary": "Initial supply 88,888,888 OVL (official docs; max listed 1B but supply is minted/burned by protocol accounting). Official allocation: ecosystem 42%, strategic partners 28%, foundation 13%, airdrops 9%, marketing 8%. Team and investor tokens locked 12 months then unlock linearly; full release over about 4 years. Tokenomics.com shows a later, more granular split after the Binance Alpha changes (DAO 30.33%, pre-seed/seed 28.10%, foundation 22.48%, CEX 6.67%, public 4.62%, users 4.19%, KOL 3.61%).",
+ "governance_type": "foundation",
+ "governance_notes": "No token-voting DAO with treasury control was verified.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "overlay-protocol",
+ "contract_address": "0x1f34c87ded863fe3a3cd76fac8ada9608137c8c3",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2021-03-17",
+   "event": "MetaCartel Ventures invests",
+   "source_url": "https://metacartelventuresdao.medium.com/why-metacartel-ventures-dao-invested-in-overlay-dade16ff32b"
+  },
+  {
+   "date": "2025-01-16",
+   "event": "Fjord Foundry sale ends (~US$690K)",
+   "source_url": "https://coinlaunch.space/events-rounds/overlay-protocol-ido-round-on-fjord-foundry/"
+  },
+  {
+   "date": "2025-04-30",
+   "event": "TGE",
+   "source_url": "https://icodrops.com/overlay/"
+  }
+ ],
+ "sources": [
+  "https://coinlaunch.space/events-rounds/overlay-protocol-ido-round-on-fjord-foundry/",
+  "https://icodrops.com/overlay/",
+  "https://www.reddit.com/r/Chainlink/comments/nxkyzo/id_like_to_raise_awareness_for_overlay_protocol_a/",
+  "https://docs.overlay.market/whitepaper.pdf",
+  "https://www.coingecko.com/en/coins/overlay-protocol",
+  "https://docs.overlay.market/Concepts%20Explained/OVL",
+  "https://web.archive.org/web/2025/https://overlayprotocol.medium.com/overlay-tokenomics-5b7a3d591694",
+  "https://app.tokenomics.com/tokenomics/overlay-protocol"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

@@ -1,0 +1,110 @@
+{
+ "slug": "storm-trade",
+ "name": "Storm Trade",
+ "token_symbol": "STORM",
+ "summary_pt": "Storm Trade é uma DEX de derivativos (perpétuos) na TON, integrada ao Telegram. Fez IDOs na Magic Square, no ChainGPT Pad e outros pads em 2024, a US$ 0,012 por token (FDV de US$ 12 milhões).",
+ "summary_en": "Storm Trade is a perpetuals derivatives DEX on TON integrated with Telegram. It ran IDOs on Magic Square, ChainGPT Pad and other pads in 2024 at $0.012 per token ($12M FDV).",
+ "category": "DeFi",
+ "website": "https://storm.tg",
+ "x_handle": "storm_trade_ton",
+ "founders": [
+  {
+   "name": "Denis Vasin",
+   "role": "Co-founder, CEO and lead developer",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "TON",
+ "token_chains": [
+  "TON"
+ ],
+ "launchpad": "ChainGPT Pad",
+ "launchpad_url": "https://pad.chaingpt.org/buy-token/146",
+ "sale_type": "fixed price",
+ "sale_start": null,
+ "sale_end": "2024-10-15",
+ "tge_date": "2024-10-16",
+ "raise_target_usd": 200000,
+ "raise_amount_usd": null,
+ "sale_price_usd": 0.012,
+ "fdv_at_sale_usd": 12000000,
+ "tokens_sold": 16670000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Community & ecosystem",
+   "pct": 30,
+   "vesting": null
+  },
+  {
+   "bucket": "Investors",
+   "pct": 17.9,
+   "vesting": null
+  },
+  {
+   "bucket": "Team",
+   "pct": 15,
+   "vesting": null
+  },
+  {
+   "bucket": "Treasury",
+   "pct": 14.4,
+   "vesting": null
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 10,
+   "vesting": null
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 5,
+   "vesting": null
+  },
+  {
+   "bucket": "Public sale",
+   "pct": 4.2,
+   "vesting": null
+  },
+  {
+   "bucket": "Airdrop",
+   "pct": 3.5,
+   "vesting": null
+  }
+ ],
+ "vesting_summary": "Public IDO: 15% at TGE, no cliff, 6 months linear.",
+ "governance_type": "foundation",
+ "governance_notes": "Company-led.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "storm-trade",
+ "contract_address": "EQBsosmcZrD6FHijA7qWGLw5wo_aH8UN435hi935jJ_STORM",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2024-07-30",
+   "event": "Magic Square IDO (US$150K)",
+   "source_url": "https://icodrops.com/storm-trade/"
+  },
+  {
+   "date": "2024-10-15",
+   "event": "ChainGPT Pad IDO ends",
+   "source_url": "https://icodrops.com/storm-trade/"
+  },
+  {
+   "date": "2024-10-16",
+   "event": "TGE",
+   "source_url": "https://icodrops.com/storm-trade/"
+  }
+ ],
+ "sources": [
+  "https://icodrops.com/storm-trade/",
+  "https://coinlaunch.space/launchpads/chaingpt-pad/",
+  "https://www.coingecko.com/en/coins/storm-trade",
+  "https://hackernoon.com/pioneering-telegram-integrated-defi-an-interview-with-storm-trade-co-founder-denis-vasin",
+  "https://naut.so/projects/storm-trade",
+  "https://cryptototem.com/storm-trade/"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

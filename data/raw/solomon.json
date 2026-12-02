@@ -1,0 +1,115 @@
+{
+ "slug": "solomon",
+ "name": "Solomon",
+ "token_symbol": "SOLO",
+ "summary_pt": "A Solomon desenvolve o USDv, um dólar on-chain lastreado em reservas que rende para o detentor sem precisar de staking ou wrapping. O token SOLO é o ativo de propriedade do protocolo e foi vendido num ICO na MetaDAO em novembro de 2025, com mais de US$ 100 milhões comprometidos para um teto de US$ 8 milhões.",
+ "summary_en": "Solomon builds USDv, a reserve-backed onchain dollar that earns yield for holders without staking or wrapping. SOLO is the protocol ownership token, sold in a MetaDAO ICO in November 2025 that drew over $100M in commitments against an $8M cap.",
+ "category": "DeFi",
+ "website": "https://solomonlabs.org/",
+ "x_handle": "solomon_labs",
+ "founders": [
+  {
+   "name": "Hamza Choudhry",
+   "role": "CEO / Founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Joshua Richardson",
+   "role": "CTO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Stephen Ptucha",
+   "role": "Head of Growth",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO",
+ "launchpad_url": "https://metadao.fi/projects/solomon/fundraise",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2025-11-14",
+ "sale_end": "2025-11-18",
+ "tge_date": "2025-11-18",
+ "raise_target_usd": 2000000,
+ "raise_amount_usd": 8000000,
+ "sale_price_usd": 0.8,
+ "fdv_at_sale_usd": 20639835.2,
+ "tokens_sold": 10000000,
+ "total_supply": 25799794,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 38.76,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 11.24,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 50,
+   "vesting": "Performance package (12.9M SOLO): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2027-05-12"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (12.9M SOLO) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2027-05-12.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $102,932,673.07806; contributors: 6,604.",
+ "dao_url": "https://www.01resolved.com/solomon/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "solomon",
+ "contract_address": "SoLo9oxzLDpcq1dpqAgMwgce5WqkRDtNXK7EPnbmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-11-14",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://metadao.fi/projects/solomon/fundraise"
+  },
+  {
+   "date": "2025-11-18",
+   "event": "Sale closes: $102,932,673.07806 committed by 6,604 wallets, $8,000,000 accepted at $0.8 per token",
+   "source_url": "https://www.01resolved.com/solomon/overview"
+  },
+  {
+   "date": "2026-03-08",
+   "event": "Decision market approved: DP-00001 (MEM): Treasury Subcommittee (Pre-Formation) and Legal Budget",
+   "source_url": "https://www.01resolved.com/solomon/proposals/8c9sFZ5Z46ZLnhywkWuJ5BhJK4Wrj19AN4gzQicyBKjK"
+  },
+  {
+   "date": "2026-03-16",
+   "event": "Decision market approved: DP-00002 (MEM): SOLO Acquisition and Restricted Incentives Reserve Framework",
+   "source_url": "https://www.01resolved.com/solomon/proposals/wwRoJYcur3EjnQCLodUhLqCs6H9NQ97RvP6JNV4b9F6"
+  },
+  {
+   "date": "2026-04-23",
+   "event": "Decision market approved: DP-00003 (MEM): The Gigabus Proposal",
+   "source_url": "https://www.01resolved.com/solomon/proposals/55Sdas9PeRW3tdLn885WWCgRKTsPiYMug1EbJNFSERTj"
+  },
+  {
+   "date": "2026-09-07",
+   "event": "Decision market approved: Preparing SOLO for Global Markets",
+   "source_url": "https://www.01resolved.com/solomon/proposals/27rdT5piqGstQXcGxnNiAKzd7FG3VeihL5mvF5AVceWk"
+  },
+  {
+   "date": "2026-10-12",
+   "event": "Decision market approved: DP-00005 (MEM): Productive Liquidity",
+   "source_url": "https://www.01resolved.com/solomon/proposals/4j99XLhrJU1Jtr2zfHrfpC9UE1hsowMHsB9ev9o1bXhf"
+  }
+ ],
+ "sources": [
+  "https://metadao.fi/projects/solomon/fundraise",
+  "https://www.01resolved.com/solomon/overview",
+  "https://www.01resolved.com/ai/projects/solomon.md",
+  "https://blockworks.com/token-transparency/filing/solomon",
+  "https://blog.solomonlabs.org/p/solomon-metadao",
+  "https://cryptopress.site/articles/unruggable-icos-metadao-and-the-5-million-exemption/"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

@@ -1,0 +1,131 @@
+{
+ "slug": "spartadex",
+ "name": "SpartaDEX",
+ "token_symbol": "SPARTA",
+ "summary_pt": "SpartaDEX combina um jogo de estratégia ambientado na Grécia antiga com uma DEX (\"DEX gamificada\"). Fez IDO na DAO Maker em julho de 2023 no Arbitrum, a US$ 0,10 por token, e depois migrou para a Linea. O token caiu mais de 99%.",
+ "summary_en": "SpartaDEX combines an ancient-Greece strategy game with a DEX (a \"gamified DEX\"). It held a DAO Maker IDO on Arbitrum in July 2023 at $0.10 per token and later moved to Linea. The token is down over 99%.",
+ "category": "gaming",
+ "website": "https://spartadex.io",
+ "x_handle": "Spartadex_io",
+ "founders": [
+  {
+   "name": "Zeus (pseudonymous)",
+   "role": "Co-founder, CEO and head of business development",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "BigMack (pseudonymous)",
+   "role": "Co-founder and product owner",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "TheTrueLeonidas (pseudonymous)",
+   "role": "Co-founder, marketing strategist and community manager",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Arbitrum",
+ "token_chains": [
+  "Arbitrum",
+  "Linea"
+ ],
+ "launchpad": "DAO Maker",
+ "launchpad_url": "https://daomaker.com/company/spartadex",
+ "sale_type": "fixed price",
+ "sale_start": null,
+ "sale_end": "2023-07-09",
+ "tge_date": "2023-08-03",
+ "raise_target_usd": null,
+ "raise_amount_usd": 100000,
+ "sale_price_usd": 0.1,
+ "fdv_at_sale_usd": 10000000,
+ "tokens_sold": 1000000,
+ "total_supply": 100000000,
+ "tokenomics": [
+  {
+   "bucket": "Ecosystem rewards",
+   "pct": 50,
+   "vesting": "Linear over 72 months (55% unlocked per DropsTab)"
+  },
+  {
+   "bucket": "Team",
+   "pct": 13,
+   "vesting": "Linear over 18 months"
+  },
+  {
+   "bucket": "DAO",
+   "pct": 8,
+   "vesting": null
+  },
+  {
+   "bucket": "Development",
+   "pct": 7.5,
+   "vesting": "Linear over 24 months"
+  },
+  {
+   "bucket": "Lockdrop",
+   "pct": 7,
+   "vesting": "57.14% at TGE, then linear over 6 months"
+  },
+  {
+   "bucket": "Marketing",
+   "pct": 4.5,
+   "vesting": "Linear over 24 months"
+  },
+  {
+   "bucket": "Angel round",
+   "pct": 2.5,
+   "vesting": "Linear over 24 months"
+  },
+  {
+   "bucket": "Operational",
+   "pct": 2.5,
+   "vesting": "Linear over 24 months"
+  },
+  {
+   "bucket": "Airdrop",
+   "pct": 2,
+   "vesting": "50% at TGE, then linear over 3 months"
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 2,
+   "vesting": "Linear over 18 months"
+  },
+  {
+   "bucket": "IDO DAO Maker",
+   "pct": 1,
+   "vesting": "30% at TGE, 24 months daily linear"
+  }
+ ],
+ "vesting_summary": "Original allocation of 100M SPARTA (sums to 100%). On 3 Aug 2024 SpartaDEX announced \"The Troy Event\": burn of all still-unvested tokens (60.25M SPARTA: ecosystem rewards 35M, team 13M, development 3.75M, marketing 2.25M, operational 1.25M, DAO 5M), leaving 37.85M fully unlocked circulating.",
+ "governance_type": "foundation",
+ "governance_notes": "Company-led.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "spartadex",
+ "contract_address": "0x11f98c7e42a367dab4f200d2fdc460fb445ce9a8",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2023-07-09",
+   "event": "DAO Maker IDO ends",
+   "source_url": "https://icodrops.com/spartadex/"
+  },
+  {
+   "date": "2023-08-03",
+   "event": "TGE",
+   "source_url": "https://icodrops.com/spartadex/"
+  }
+ ],
+ "sources": [
+  "https://icodrops.com/spartadex/",
+  "https://www.coingecko.com/en/coins/spartadex",
+  "https://dropstab.com/coins/spartadex/vesting",
+  "https://web.archive.org/web/2025/https://spartadex.medium.com/the-troy-event-the-transition-to-sparta-3-0-bc04f9db49c8",
+  "https://forum.arbitrum.foundation/t/spartadex-ltipp-application-final/21997",
+  "https://forum.arbitrum.foundation/t/spartadex-final-stip-round-1/16709"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

@@ -1,0 +1,105 @@
+{
+ "slug": "debridge",
+ "name": "deBridge",
+ "token_symbol": "DBR",
+ "summary_pt": "O deBridge é uma infraestrutura de interoperabilidade e liquidez cross-chain. Venceu a rodada 3 de votação da Jupiter DAO e vendeu 200 milhões de DBR (2% do supply) a preço fixo de US$ 0,025 no Alpha Vault do LFG em outubro de 2024, captando cerca de US$ 2,87 milhões.",
+ "summary_en": "deBridge is cross-chain interoperability and liquidity infrastructure. It won Jupiter DAO voting round #3 and sold 200M DBR (2% of supply) at a fixed $0.025 in the LFG Alpha Vault in October 2024, raising about $2.87M.",
+ "category": "infra",
+ "website": "https://debridge.com",
+ "x_handle": "debridge",
+ "founders": [
+  {
+   "name": "Alex Smirnov",
+   "role": "CEO and Co-founder",
+   "x_or_linkedin": "https://twitter.com/AlexSmirnov__"
+  },
+  {
+   "name": "Yaroslav Artyukh",
+   "role": "CTO and Co-founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "Jupiter LFG Launchpad",
+ "launchpad_url": "https://discuss.jup.ag/t/everything-you-need-to-know-about-dbr-s-launch-on-lfg/20893",
+ "sale_type": "Meteora Alpha Vault (fixed price, capped, $25k per address)",
+ "sale_start": "2024-10-15",
+ "sale_end": "2024-10-17",
+ "tge_date": "2024-10-17",
+ "raise_target_usd": 5000000,
+ "raise_amount_usd": 2870000,
+ "sale_price_usd": 0.025,
+ "fdv_at_sale_usd": 250000000,
+ "tokens_sold": 200000000,
+ "total_supply": 10000000000,
+ "tokenomics": [
+  {
+   "bucket": "Community & Launch",
+   "pct": 20,
+   "vesting": "10% of supply at TGE (airdrop 6%, LFG vault 2%, Jupiter LFG reward 1%, Meteora pool 1%); rest quarterly over 3 years starting 6 months after TGE"
+  },
+  {
+   "bucket": "Ecosystem",
+   "pct": 26,
+   "vesting": "3% of supply unlocked at TGE; rest quarterly over 3 years starting 6 months after TGE; custodied by governance multisig"
+  },
+  {
+   "bucket": "Core Contributors",
+   "pct": 20,
+   "vesting": "0% at TGE; 4% unlocks 6 months after TGE, rest quarterly over 3 years"
+  },
+  {
+   "bucket": "Strategic Partners (investors)",
+   "pct": 17,
+   "vesting": "0% at TGE; 3.4% unlocks 6 months after TGE, rest quarterly over 3 years"
+  },
+  {
+   "bucket": "deBridge Foundation",
+   "pct": 15,
+   "vesting": "5% of supply at TGE; remaining 10% quarterly over 3 years starting 6 months after TGE"
+  },
+  {
+   "bucket": "Validators",
+   "pct": 2,
+   "vesting": "0% at TGE; 0.4% unlocks 6 months after TGE, rest quarterly over 3 years, conditional on performance"
+  }
+ ],
+ "vesting_summary": "Alpha Vault buyers received 50% at TGE and 50% after six months.",
+ "governance_type": "foundation",
+ "governance_notes": "Selected by a Jupiter DAO (JUP token) vote for the LFG Launchpad; the Jupiter DAO received 0.75% of the token supply. Token ecosystem stewarded by the deBridge Foundation.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "debridge",
+ "contract_address": "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2024-05-25",
+   "event": "deBridge wins LFG voting round #3 with 59% of votes",
+   "source_url": "https://vote.jup.ag/proposal/GiPupbvjySF8XQr7NPk8z3HhLkkreuZ7pdDqcyaSWMXN"
+  },
+  {
+   "date": "2024-10-15",
+   "event": "DBR liquidity bootstrapping / Alpha Vault begins on Jupiter LFG",
+   "source_url": "https://www.theblock.co/news/ecosystems/2024-10-15-debridge-dbr-token-launch-jupiter-320895"
+  },
+  {
+   "date": "2024-10-17",
+   "event": "DBR trading begins (~$0.03); airdrop to 491,000 wallets",
+   "source_url": "https://debridge.foundation/blog/debridge-launches-dbr-and-airdrops-to-491-000-wallets/"
+  }
+ ],
+ "sources": [
+  "https://solanafloor.com/news/debridge-alpha-vault-dbr-airdrop-claim-token-listing-here-what-you-need-know",
+  "https://www.theblock.co/news/ecosystems/2024-10-15-debridge-dbr-token-launch-jupiter-320895",
+  "https://debridge.foundation/blog/debridge-launches-dbr-and-airdrops-to-491-000-wallets/",
+  "https://discuss.jup.ag/t/introducing-debridge-to-lfg/5351",
+  "https://docs.debridge.foundation/faq-airdrop-season-1/dbr-tokenomics",
+  "https://debridge.com/learn/blog/debridge-introduces-dbr/"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

@@ -1,0 +1,102 @@
+{
+ "slug": "sport-fun",
+ "name": "Sport.Fun",
+ "token_symbol": "FUN",
+ "summary_pt": "Sport.Fun (antigo Football.Fun) é uma plataforma de fantasy sports on-chain em que usuários negociam 'cotas' de atletas. Vendeu FUN em dezembro de 2025 via Legion e Kraken Launch a US$ 0,06 (FDV de US$ 60 milhões). Na Legion foram captados US$ 2,31 milhões de 4.504 participantes.",
+ "summary_en": "Sport.Fun (formerly Football.Fun) is an on-chain fantasy sports platform where users trade athlete shares. It sold FUN in December 2025 via Legion and Kraken Launch at $0.06 ($60M FDV); Legion raised $2.31M from 4,504 participants.",
+ "category": "gaming",
+ "website": "https://www.football.fun/",
+ "x_handle": "sportfun",
+ "founders": [
+  {
+   "name": "Adam McIntee",
+   "role": "Founder & CEO",
+   "x_or_linkedin": "https://x.com/AdamFDF_"
+  }
+ ],
+ "chain": "Base",
+ "token_chains": [
+  "Base",
+  "Solana"
+ ],
+ "launchpad": "Legion + Kraken Launch",
+ "launchpad_url": "https://www.kraken.com/launch/fun",
+ "sale_type": "fixed price, merit-based + green shoe",
+ "sale_start": "2025-12-16",
+ "sale_end": "2025-12-18",
+ "tge_date": null,
+ "raise_target_usd": 3000000,
+ "raise_amount_usd": 2308906,
+ "sale_price_usd": 0.06,
+ "fdv_at_sale_usd": 60000000,
+ "tokens_sold": null,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Community incentives",
+   "pct": 21,
+   "vesting": "5% at TGE (10.5M), remainder linear over 24 months"
+  },
+  {
+   "bucket": "Genesis airdrop",
+   "pct": 4,
+   "vesting": "100% unlocked at TGE"
+  },
+  {
+   "bucket": "Team",
+   "pct": 22.72,
+   "vesting": "6-month cliff, then non-linear vest over 42 months (continued service required)"
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 2.28,
+   "vesting": "No cliff; linear over 9 months"
+  },
+  {
+   "bucket": "Investors",
+   "pct": 24.93,
+   "vesting": "No cliff; non-linear (back-weighted) 36-month vest from TGE"
+  },
+  {
+   "bucket": "Treasury",
+   "pct": 17.57,
+   "vesting": "Reserve 7.57% (6-month cliff, 24 months linear), liquidity ops 5% and foundation 3% unlocked at TGE, marketing 2% (50% at TGE)"
+  },
+  {
+   "bucket": "Public sale (Legion + Kraken Launch)",
+   "pct": 7.5,
+   "vesting": "50% at TGE, remainder linear over 6 months"
+  }
+ ],
+ "vesting_summary": "Fixed supply of 1B FUN; 18.12% unlocked at TGE (31 Jan 2026). Public sale 50% at TGE, rest linear over 6 months; team 6-month cliff then 42 months; investors 36-month non-linear vest. Source: Blockworks Token Transparency filing (project-supplied).",
+ "governance_type": "multisig",
+ "governance_notes": "Sem DAO. Upgrades, pausas e execução da tesouraria são feitos por um Safe multisig 3 de 5 (rede Base) administrado pela equipe; a Sport.Fun Panama Foundation é a controladora final. $FUN não dá direito a voto hoje; votação via \"Scouting\" (inclusão de atletas) está planejada.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "football-fun",
+ "contract_address": "0x16ee7ecac70d1028e7712751e2ee6ba808a7dd92",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-12-16",
+   "event": "Sale opens on Kraken Launch and Legion",
+   "source_url": "https://playtoearn.com/news/fun-ico-sportfun-begins-public-token-sale-on-dec-16"
+  },
+  {
+   "date": "2025-12-18",
+   "event": "Sale closes",
+   "source_url": "https://www.kraken.com/launch/fun"
+  }
+ ],
+ "sources": [
+  "https://www.kraken.com/launch/fun",
+  "https://help.legion.cc/en/articles/13155945-sport-fun-project-overview",
+  "https://playtoearn.com/news/fun-ico-sportfun-begins-public-token-sale-on-dec-16",
+  "https://legion.cc/llms.txt",
+  "https://api.coingecko.com/api/v3/coins/football-fun",
+  "https://blockworks.com/token-transparency/filing/sport-dot-fun"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium",
+ "_collector": "curated"
+}

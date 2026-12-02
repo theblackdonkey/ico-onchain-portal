@@ -1,0 +1,117 @@
+{
+ "slug": "zama",
+ "name": "Zama",
+ "token_symbol": "ZAMA",
+ "summary_pt": "Zama desenvolve criptografia totalmente homomórfica (FHE) para contratos inteligentes confidenciais em qualquer blockchain. Em janeiro de 2026 realizou a primeira 'ICO criptografada' no Ethereum: um leilão holandês de lances selados, pago em USDT confidencial, vendendo 8% da oferta. O preço de equilíbrio foi US$ 0,05, com US$ 118,5 milhões em compromissos.",
+ "summary_en": "Zama builds fully homomorphic encryption (FHE) for confidential smart contracts on any chain. In January 2026 it ran the first 'encrypted ICO' on Ethereum: a sealed-bid Dutch auction paid in confidential USDT for 8% of supply, clearing at $0.05 with $118.5M committed.",
+ "category": "infra",
+ "website": "https://www.zama.org/",
+ "x_handle": "zama",
+ "founders": [
+  {
+   "name": "Rand Hindi",
+   "role": "Co-founder & CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Pascal Paillier",
+   "role": "Co-founder & CTO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum"
+ ],
+ "launchpad": "direct (Zama auction app) + CoinList",
+ "launchpad_url": "https://coinlist.co/zama",
+ "sale_type": "sealed-bid Dutch auction",
+ "sale_start": "2026-01-21",
+ "sale_end": "2026-01-24",
+ "tge_date": "2026-02-02",
+ "raise_target_usd": null,
+ "raise_amount_usd": 44000000,
+ "sale_price_usd": 0.05,
+ "fdv_at_sale_usd": 550000000,
+ "tokens_sold": 880000000,
+ "total_supply": 11000000000,
+ "tokenomics": [
+  {
+   "bucket": "Team",
+   "pct": 20,
+   "vesting": "1-year cliff (10%), then 4 years linear"
+  },
+  {
+   "bucket": "VCs",
+   "pct": 20,
+   "vesting": "1-year cliff (10%), then 2 years linear"
+  },
+  {
+   "bucket": "Treasury",
+   "pct": 20,
+   "vesting": "Linear 2 years"
+  },
+  {
+   "bucket": "Public sale",
+   "pct": 12,
+   "vesting": null
+  },
+  {
+   "bucket": "Angels",
+   "pct": 10,
+   "vesting": "1-year cliff (10%), then 2 years linear"
+  },
+  {
+   "bucket": "Growth",
+   "pct": 10,
+   "vesting": "Linear 4 years"
+  },
+  {
+   "bucket": "TGE campaigns",
+   "pct": 6,
+   "vesting": null
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 2,
+   "vesting": null
+  }
+ ],
+ "vesting_summary": "Auction tokens fully unlocked, claimable at TGE (2026-02-02); no lock-up.",
+ "governance_type": "foundation",
+ "governance_notes": null,
+ "dao_url": null,
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "zama",
+ "contract_address": "0xa12cc123ba206d4031d1c7f6223d1c2ec249f4f3",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-01-21",
+   "event": "Sealed-bid auction opens",
+   "source_url": "https://www.zama.org/post/118m-committed-for-the-first-encrypted-ico-on-ethereum"
+  },
+  {
+   "date": "2026-01-24",
+   "event": "Auction closes: $118.5M committed, $0.05 clearing",
+   "source_url": "https://www.zama.org/post/118m-committed-for-the-first-encrypted-ico-on-ethereum"
+  },
+  {
+   "date": "2026-02-02",
+   "event": "TGE; auction tokens claimable",
+   "source_url": "https://www.zama.org/post/zama-token-launch"
+  }
+ ],
+ "sources": [
+  "https://www.zama.org/post/118m-committed-for-the-first-encrypted-ico-on-ethereum",
+  "https://docs.zama.org/auction/facts",
+  "https://www.zama.org/post/zama-token-launch",
+  "https://docs.zama.org/protocol/zama-protocol-litepaper",
+  "https://www.linkedin.com/posts/coinlist_the-zama-token-sale-marked-the-first-fully-activity-7421578831565656065-Vbfm",
+  "https://dune.com/zama_fhe/zama-public-auction",
+  "https://api.coingecko.com/api/v3/coins/zama"
+ ],
+ "last_verified": "2026-12-01",
+ "confidence": "medium",
+ "_collector": "curated"
+}

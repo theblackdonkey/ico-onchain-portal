@@ -1,0 +1,135 @@
+{
+ "slug": "sharky",
+ "name": "Sharky",
+ "token_symbol": "SHARK",
+ "summary_pt": "A Sharky é um protocolo de empréstimo com NFTs como garantia na Solana. Venceu a rodada 1 de votação da Jupiter DAO junto com a Zeus e lançou o token SHARK no LFG em abril de 2024, oferecendo 5 milhões de tokens a cerca de US$ 1,06.",
+ "summary_en": "Sharky is an NFT-collateralized lending protocol on Solana. It won Jupiter DAO voting round #1 alongside Zeus and launched SHARK on LFG in April 2024, offering 5M tokens at about $1.06.",
+ "category": "DeFi",
+ "website": "https://sharky.fi/",
+ "x_handle": "SharkyFi",
+ "founders": [
+  {
+   "name": "Anton Vynogradenko (Restuta)",
+   "role": "Co-founder and CEO",
+   "x_or_linkedin": "https://x.com/Restuta"
+  },
+  {
+   "name": "Rea Dulcetta (Rea Loretta)",
+   "role": "Co-founder",
+   "x_or_linkedin": "https://linkedin.com/in/rea-loretta"
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "Jupiter LFG Launchpad",
+ "launchpad_url": "https://discuss.jup.ag/t/sharky-1-nft-lending-protocol-shark-application-for-lfg/5440",
+ "sale_type": "DLMM launch pool (Meteora)",
+ "sale_start": "2024-04-15",
+ "sale_end": "2024-04-15",
+ "tge_date": "2024-04-15",
+ "raise_target_usd": null,
+ "raise_amount_usd": 5300000,
+ "sale_price_usd": 1.06,
+ "fdv_at_sale_usd": null,
+ "tokens_sold": 5000000,
+ "total_supply": 100000000,
+ "tokenomics": [
+  {
+   "bucket": "Team",
+   "pct": 20,
+   "vesting": "12-month cliff added at TGE (April 2024); no team tokens sold at the time"
+  },
+  {
+   "bucket": "Liquidity (DEX & CEX)",
+   "pct": 17,
+   "vesting": null
+  },
+  {
+   "bucket": "Reserve",
+   "pct": 15,
+   "vesting": null
+  },
+  {
+   "bucket": "Seed",
+   "pct": 14.4,
+   "vesting": null
+  },
+  {
+   "bucket": "Airdrop",
+   "pct": 7.5,
+   "vesting": "Distributed in two waves"
+  },
+  {
+   "bucket": "Private",
+   "pct": 5.6,
+   "vesting": null
+  },
+  {
+   "bucket": "Marketing",
+   "pct": 5,
+   "vesting": null
+  },
+  {
+   "bucket": "VC",
+   "pct": 5,
+   "vesting": null
+  },
+  {
+   "bucket": "Future development",
+   "pct": 5,
+   "vesting": null
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 2.5,
+   "vesting": null
+  },
+  {
+   "bucket": "Honey + UGS communities",
+   "pct": 2,
+   "vesting": null
+  },
+  {
+   "bucket": "Public",
+   "pct": 1,
+   "vesting": null
+  }
+ ],
+ "vesting_summary": "Team allocation (20%) got a 12-month cliff added at TGE; airdrop (7.5%) paid in two waves. Vesting for the other buckets is not published. Allocation percentages come from a Coincu review; Sharky itself did not publish a tokenomics table on the Jupiter forum.",
+ "governance_type": null,
+ "governance_notes": "Tipo de governança não determinado: nenhuma fonte primária encontrada documenta uma DAO ou votação on-chain, mas também não afirma sua ausência. Selected by a Jupiter DAO (JUP token) vote for the LFG Launchpad; the Jupiter DAO received 0.75% of the token supply. No onchain DAO governance documented in sources reviewed. Sale figures from secondary aggregators (CoinCarp), low confidence.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "sharky-fi",
+ "contract_address": "SHARKSYJjqaNyxVfrpnBN9pjgkhwDhatnMyicWPnr1s",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2024-03-10",
+   "event": "Sharky places 2nd in LFG voting round #1 (20%), qualifying for launch",
+   "source_url": "https://vote.jup.ag/proposal/6txWyf3guJrhnNJXcAHxnV2oVxBcvebuSbfYsgB3yUKc"
+  },
+  {
+   "date": "2024-04-15",
+   "event": "SHARK launches on LFG",
+   "source_url": "https://www.coincarp.com/currencies/sharky/project-info/"
+  }
+ ],
+ "sources": [
+  "https://www.coincarp.com/currencies/sharky/project-info/",
+  "https://discuss.jup.ag/t/sharky-1-nft-lending-protocol-shark-application-for-lfg/5440",
+  "https://vote.jup.ag/proposal/6txWyf3guJrhnNJXcAHxnV2oVxBcvebuSbfYsgB3yUKc",
+  "https://www.coincu.com/sharkyfi-review-sol-largest-nft-lending-platform/",
+  "https://www.techflowpost.com/en-US/newsletter/45904",
+  "https://coinpedia.org/information/sharky-protocol-launched-listed-shark-token-on-bybit-and-mexc-crypto-exchanges/",
+  "https://phantom.com/learn/crypto-101/sharky",
+  "https://podcast.phantom.app/episodes/rea-dulcetta-and-anton-restuta-sharkyfi-co-founders-ep-17",
+  "https://app.dealroom.co/companies/sharky",
+  "https://linkedin.com/in/rea-loretta",
+  "https://www.linkedin.com/in/restuta/"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "low"
+}

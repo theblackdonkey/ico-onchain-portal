@@ -1,0 +1,278 @@
+{
+ "generated_at": "2026-12-02T03:00:15.385Z",
+ "is_sample": true,
+ "count": 3,
+ "total_raised_usd": 20200000,
+ "records": [
+  {
+   "_fake": true,
+   "x_handle": "@fake",
+   "website": "https://example.com",
+   "coingecko_id": null,
+   "contract_address": null,
+   "dao_url": null,
+   "last_verified": "2026-12-01",
+   "confidence": "low",
+   "sources": [
+    "https://example.com/fake"
+   ],
+   "slug": "fake-beta",
+   "name": "[FAKE] Beta Futarchy",
+   "token_symbol": "BETA",
+   "category": "Governança",
+   "chain": "Solana",
+   "token_chains": [
+    "Solana"
+   ],
+   "launchpad": "FakeDAOPad",
+   "launchpad_url": "https://example.com/fakedaopad",
+   "sale_type": "Raise com governança por futarquia",
+   "summary_pt": "REGISTRO FICTÍCIO. Projeto imaginário governado por mercados de previsão.",
+   "summary_en": "FAKE RECORD. Imaginary project governed by prediction markets.",
+   "founders": [
+    {
+     "name": "Carla Teste",
+     "role": "Fundadora",
+     "x_or_linkedin": "@carlatest"
+    }
+   ],
+   "sale_start": "2025-10-10",
+   "sale_end": "2025-10-14",
+   "tge_date": "2025-10-20",
+   "raise_target_usd": 2000000,
+   "raise_amount_usd": 11000000,
+   "sale_price_usd": 0.6,
+   "fdv_at_sale_usd": 60000000,
+   "tokens_sold": 18333333,
+   "total_supply": 100000000,
+   "tokenomics": [
+    {
+     "bucket": "Venda",
+     "pct": 18,
+     "vesting": "TGE"
+    },
+    {
+     "bucket": "Tesouraria futarquia",
+     "pct": 50,
+     "vesting": "Controle por mercado"
+    },
+    {
+     "bucket": "Time",
+     "pct": 12,
+     "vesting": "Por desempenho"
+    },
+    {
+     "bucket": "Liquidez",
+     "pct": 20,
+     "vesting": "Pool"
+    }
+   ],
+   "vesting_summary": "Time desbloqueia conforme metas de preço decididas pelo mercado.",
+   "governance_type": "futarchy",
+   "governance_notes": "Propostas decididas por mercados condicionais.",
+   "treasury_controlled_by_dao": true,
+   "current_status": "Ativo",
+   "timeline": [
+    {
+     "date": "2025-10-10",
+     "event": "Venda aberta",
+     "source_url": null
+    },
+    {
+     "date": "2025-10-20",
+     "event": "TGE",
+     "source_url": null
+    }
+   ],
+   "_derived": {
+    "year": 2025,
+    "days_since_sale": 414,
+    "has_prices": true,
+    "current_price_usd": 0.968564,
+    "price_as_of": "2026-11-23",
+    "roi_x": 1.6143,
+    "ath_usd": 1.10631,
+    "ath_roi_x": 1.8438,
+    "price_points": 400,
+    "completeness": 1,
+    "missing": []
+   }
+  },
+  {
+   "_fake": true,
+   "x_handle": "@fake",
+   "website": "https://example.com",
+   "coingecko_id": null,
+   "contract_address": null,
+   "dao_url": null,
+   "last_verified": "2026-12-01",
+   "confidence": "low",
+   "sources": [
+    "https://example.com/fake"
+   ],
+   "slug": "fake-gamma",
+   "name": "[FAKE] Gamma Labs",
+   "token_symbol": "GAMMA",
+   "category": "Infraestrutura",
+   "chain": "Base",
+   "token_chains": [
+    "Base"
+   ],
+   "launchpad": null,
+   "launchpad_url": null,
+   "sale_type": "Venda direta (sem launchpad)",
+   "summary_pt": "REGISTRO FICTÍCIO. Projeto sem dados de preço e vários campos vazios, para testar estados vazios da interface.",
+   "summary_en": "FAKE RECORD. No price data and many empty fields, to test UI empty states.",
+   "founders": [],
+   "sale_start": "2023-08-01",
+   "sale_end": null,
+   "tge_date": null,
+   "raise_target_usd": null,
+   "raise_amount_usd": 3000000,
+   "sale_price_usd": null,
+   "fdv_at_sale_usd": null,
+   "tokens_sold": null,
+   "total_supply": null,
+   "tokenomics": [],
+   "vesting_summary": null,
+   "governance_type": "foundation",
+   "governance_notes": null,
+   "treasury_controlled_by_dao": false,
+   "current_status": "Inativo",
+   "timeline": [],
+   "_derived": {
+    "year": 2023,
+    "days_since_sale": 1219,
+    "has_prices": false,
+    "current_price_usd": null,
+    "price_as_of": null,
+    "roi_x": null,
+    "ath_usd": null,
+    "ath_roi_x": null,
+    "price_points": 0,
+    "completeness": 0.67,
+    "missing": [
+     "founders",
+     "launchpad",
+     "tge_date",
+     "sale_price_usd",
+     "total_supply",
+     "tokenomics",
+     "vesting_summary",
+     "governance_notes",
+     "timeline"
+    ]
+   }
+  },
+  {
+   "_fake": true,
+   "x_handle": "@fake",
+   "website": "https://example.com",
+   "coingecko_id": null,
+   "contract_address": null,
+   "dao_url": null,
+   "last_verified": "2026-12-01",
+   "confidence": "low",
+   "sources": [
+    "https://example.com/fake"
+   ],
+   "slug": "fake-alpha",
+   "name": "[FAKE] Alpha Protocol",
+   "token_symbol": "ALPHA",
+   "category": "DeFi",
+   "chain": "Ethereum",
+   "token_chains": [
+    "Ethereum",
+    "Arbitrum"
+   ],
+   "launchpad": "FakePad",
+   "launchpad_url": "https://example.com/fakepad",
+   "sale_type": "Public sale (ICO)",
+   "summary_pt": "REGISTRO FICTÍCIO para desenvolvimento. Protocolo imaginário de empréstimos com venda pública.",
+   "summary_en": "FAKE RECORD for development. Imaginary lending protocol with public sale.",
+   "founders": [
+    {
+     "name": "Alice Fictícia",
+     "role": "CEO",
+     "x_or_linkedin": "@alicefake"
+    },
+    {
+     "name": "Bob Imaginário",
+     "role": "CTO",
+     "x_or_linkedin": null
+    }
+   ],
+   "sale_start": "2022-03-01",
+   "sale_end": "2022-03-05",
+   "tge_date": "2022-03-15",
+   "raise_target_usd": 5000000,
+   "raise_amount_usd": 6200000,
+   "sale_price_usd": 0.25,
+   "fdv_at_sale_usd": 25000000,
+   "tokens_sold": 24800000,
+   "total_supply": 100000000,
+   "tokenomics": [
+    {
+     "bucket": "Venda pública",
+     "pct": 25,
+     "vesting": "Sem vesting"
+    },
+    {
+     "bucket": "Time",
+     "pct": 20,
+     "vesting": "12m cliff + 24m linear"
+    },
+    {
+     "bucket": "Tesouraria",
+     "pct": 30,
+     "vesting": "Governança"
+    },
+    {
+     "bucket": "Comunidade",
+     "pct": 25,
+     "vesting": "48m linear"
+    }
+   ],
+   "vesting_summary": "Time: 12 meses de cliff e 24 meses lineares.",
+   "governance_type": "token_voting",
+   "governance_notes": "Votação simples por token (1 token = 1 voto).",
+   "treasury_controlled_by_dao": true,
+   "current_status": "Ativo",
+   "timeline": [
+    {
+     "date": "2022-02-01",
+     "event": "Anúncio da venda",
+     "source_url": "https://example.com/fake"
+    },
+    {
+     "date": "2022-03-01",
+     "event": "Início da venda pública",
+     "source_url": null
+    },
+    {
+     "date": "2022-03-15",
+     "event": "TGE e listagem",
+     "source_url": null
+    },
+    {
+     "date": "2023-06-10",
+     "event": "Lançamento da v2",
+     "source_url": null
+    }
+   ],
+   "_derived": {
+    "year": 2022,
+    "days_since_sale": 1733,
+    "has_prices": true,
+    "current_price_usd": 0.0298142,
+    "price_as_of": "2026-04-22",
+    "roi_x": 0.1193,
+    "ath_usd": 0.466037,
+    "ath_roi_x": 1.8641,
+    "price_points": 1500,
+    "completeness": 1,
+    "missing": []
+   }
+  }
+ ]
+}

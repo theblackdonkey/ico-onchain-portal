@@ -1,0 +1,101 @@
+{
+ "slug": "usd-ai",
+ "name": "USD.AI",
+ "token_symbol": "CHIP",
+ "summary_pt": "USD.AI é um protocolo de stablecoin com rendimento (USDai/sUSDai) que financia hardware de IA (GPUs) como colateral, desenvolvido pela Permian Labs. Vendeu CHIP na CoinList em fevereiro de 2026: 7% da oferta a US$ 0,03 (FDV de US$ 300 milhões), captando cerca de US$ 19,4 milhões.",
+ "summary_en": "USD.AI is a yield-bearing stablecoin protocol (USDai/sUSDai) financing AI hardware (GPUs) as collateral, built by Permian Labs. It sold CHIP on CoinList in February 2026: 7% of supply at $0.03 ($300M FDV), raising ~$19.4M.",
+ "category": "DeFi",
+ "website": "https://usd.ai/",
+ "x_handle": "USDai_Official",
+ "founders": [
+  {
+   "name": "David Choi",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Conor Moore",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Ivan Sergeev",
+   "role": "Co-founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Arbitrum",
+  "Ethereum",
+  "Base",
+  "Solana"
+ ],
+ "launchpad": "CoinList",
+ "launchpad_url": "https://coinlist.co",
+ "sale_type": "fixed price",
+ "sale_start": "2026-02-22",
+ "sale_end": "2026-02-27",
+ "tge_date": null,
+ "raise_target_usd": 21000000,
+ "raise_amount_usd": 19400000,
+ "sale_price_usd": 0.03,
+ "fdv_at_sale_usd": 300000000,
+ "tokens_sold": 700000000,
+ "total_supply": 10000000000,
+ "tokenomics": [
+  {
+   "bucket": "Investors",
+   "pct": 29.6,
+   "vesting": "0% before month 12; 33% at month 12, remaining 67% in equal monthly installments over the next 24 months"
+  },
+  {
+   "bucket": "Ecosystem bootstrapping",
+   "pct": 27.5,
+   "vesting": "First 10% distributed in Season 1 (Allo Game); rest for airdrops and incentive programs"
+  },
+  {
+   "bucket": "Core contributors",
+   "pct": 23.1,
+   "vesting": "0% before month 12; 33% at month 12, remaining 67% monthly over the next 24 months"
+  },
+  {
+   "bucket": "Reserve",
+   "pct": 19.8,
+   "vesting": "Future grants, partnerships and R&D"
+  }
+ ],
+ "vesting_summary": "Docs pie chart: investors 29.6%, ecosystem bootstrapping 27.5%, core contributors 23.1%, reserve 19.8%. Team and investors: 12-month cliff (33%), then 67% monthly over 24 months. The 7% CoinList sale is not shown as a separate slice in the docs; ICO tokens were 100% unlocked at TGE (US accredited buyers 1-year lock).",
+ "governance_type": "token_voting",
+ "governance_notes": "CHIP documented as the governance token (docs.usd.ai/chip/governance).",
+ "dao_url": null,
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "chip-2",
+ "contract_address": "0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-02-22",
+   "event": "CoinList sale opens",
+   "source_url": "https://blog.coinlist.co/announcing-the-usd-ai-token-sale-on-coinlist/"
+  },
+  {
+   "date": "2026-02-27",
+   "event": "Sale closes ~$19.4M",
+   "source_url": "https://www.tekedia.com/usd-ai-successfully-closed-its-chip-token-sale-raising-over-19-4m/"
+  }
+ ],
+ "sources": [
+  "https://blog.coinlist.co/announcing-the-usd-ai-token-sale-on-coinlist/",
+  "https://incrypted.com/en/tokensale/usd-ai/",
+  "https://www.tekedia.com/usd-ai-successfully-closed-its-chip-token-sale-raising-over-19-4m/",
+  "https://docs.usd.ai/chip/governance/tokenomics",
+  "https://www.datawallet.com/crypto/usd-ai-chip-explained",
+  "https://api.coingecko.com/api/v3/coins/chip-2",
+  "https://docs.usd.ai/governance/tokenomics.md",
+  "https://docs.usd.ai/governance/chip.md"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium",
+ "_collector": "curated"
+}

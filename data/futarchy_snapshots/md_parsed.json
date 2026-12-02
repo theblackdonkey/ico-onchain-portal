@@ -1,0 +1,1354 @@
+{
+ "final": {
+  "ico_close": "2026-11-10",
+  "cliff_end": "2028-05-03",
+  "pkg": "6.94M FINAL",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Update FINAL token image and rebrand links in metadata",
+    "url": "https://www.01resolved.com/final/proposals/FRNt6dd1wATu1EgvEUq5yjEgvdf9msC3nyNTGdbb2rjA",
+    "start": "2026-11-19",
+    "end": "2026-11-29",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "A multichain self custody financial account powered by Ika dWallets. Crypto users must manage separate wallets, seed phrases, bridges, exchanges and payment apps across different chains. Centralized platforms simplify this but take custody of users\u2019 assets. We give people and businesses one secure account to control native multichain assets without surrendering ownership. Active crypto users, remote workers and onchain businesses that hold assets across Bitcoin, Ethereum, Solana and other chains and currently rely on multiple wallets, exchanges and bridges. One account for native multichain as",
+  "status_line": null
+ },
+ "paystream": {
+  "ico_close": "2025-10-27",
+  "cliff_end": "2027-04-20",
+  "pkg": "11.85M PAYS",
+  "status": "liquidated",
+  "proposals": [
+   {
+    "title": "Liquidate Paystream",
+    "url": "https://www.01resolved.com/paystream/proposals/7dDZKPT7RG8W8pm2sejwzDBbSP8iR7jHq4Kh1ch4TVJS",
+    "start": "2026-09-05",
+    "end": "2026-09-08",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Restructure Paystream",
+    "url": "https://www.01resolved.com/paystream/proposals/2VmEeSdSfwDBWUYHH61iJCz8TwdmEqhTSmXWBgpHrWzN",
+    "start": "2026-05-26",
+    "end": "2026-05-29",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "PAYS $225k Buyback",
+    "url": "https://www.01resolved.com/paystream/proposals/7nBSHmeTi2KXZMYmcynZVNm38KvaLP7FUuGSsU7nxG17",
+    "start": "2026-01-16",
+    "end": "2026-01-19",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "Paystream is a Solana lending and liquidity protocol offering peer-to-peer matching and leveraged liquidity provisioning for optimized yields.",
+  "status_line": "liquidated"
+ },
+ "rip-cars": {
+  "ico_close": "2026-07-25",
+  "cliff_end": null,
+  "pkg": "12.9M CARS",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Unlock $250K for Inventory",
+    "url": "https://www.01resolved.com/rip-cars/proposals/Ccj44rzUxSGxYtojj3xgcFqg4AkQFUcUqxRhxavZD6uP",
+    "start": "2026-10-02",
+    "end": "2026-10-05",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Sell up to 12.9M CARS at market price or premium",
+    "url": "https://www.01resolved.com/rip-cars/proposals/HuVPzh1ECSvuJ5bELraGBVT97HEAATys4fhg4v8u2Mtn",
+    "start": "2026-09-25",
+    "end": "2026-09-28",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Reconfigure Founder Liquidity",
+    "url": "https://www.01resolved.com/rip-cars/proposals/72aLDtyaw75QCVg92qFFnoErNxZfXVBEmfTq8b9VVN92",
+    "start": "2026-09-03",
+    "end": "2026-09-06",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Rip Cars \u2014 Additional Capital for Launch",
+    "url": "https://www.01resolved.com/rip-cars/proposals/Bxdwr1xjvYvVFtXGxyXynH4ZHeKHhGmf78ssGM53nj5B",
+    "start": "2026-08-14",
+    "end": "2026-08-17",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "Rip Cars is building the first Hot Wheels gacha platform where users open digital mystery packs backed by real inventory, instantly reveal a collectible, and choose to either hold it digitally, redeem the physical car, or instantly sell it back to the platform.",
+  "status_line": null
+ },
+ "omnipair": {
+  "ico_close": "2025-07-28",
+  "cliff_end": null,
+  "pkg": null,
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Convert up to $130,000 of Omnipair Treasury USDC to USDv",
+    "url": "https://www.01resolved.com/omnipair/proposals/4oueUQbiTSm2UnqrjKyCJo4Lw4xGmByBirq2qbG9u3F9",
+    "start": "2026-09-17",
+    "end": "2026-09-20",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "OMFG-005: Strategic Raise via OTC Sale at a premium or higher",
+    "url": "https://www.01resolved.com/omnipair/proposals/B8LxDoqY4irmCLYxYskPdF24vGfETsX56NBoMYtXfu9c",
+    "start": "2026-05-05",
+    "end": "2026-05-08",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "OMFG-004 Strategic Ecosystem Investment",
+    "url": "https://www.01resolved.com/omnipair/proposals/8WcHZ6U5PPa98xwXwKJxNKAhgKNdYMrwoUSpEyMdSww9",
+    "start": "2026-03-13",
+    "end": "2026-03-16",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "OMFG-003 Migrate To V0.6",
+    "url": "https://www.01resolved.com/omnipair/proposals/3zsLbaVTYkJb7a4ETyxLeedemkrFkFi3MiJketcRNXDS",
+    "start": "2026-02-16",
+    "end": "2026-02-19",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "OMFG-002 - Fund Omnipair Security Audits?",
+    "url": "https://www.01resolved.com/omnipair/proposals/Eo4WZMiU6UHwxDh3Tn6ygX5Pmr5xMWeR1bYL1CSqhY1j",
+    "start": "2025-10-31",
+    "end": "2025-11-03",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "OMFG-001 - Increase Allowance To 50k/mo?",
+    "url": "https://www.01resolved.com/omnipair/proposals/8JqhQuZN52iiGirwrs6gamckBUCTLohhRjr2UpXL9CET",
+    "start": "2025-10-03",
+    "end": "2025-10-06",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "Where every asset finds a market. Trade, Borrow, and Leverage any token\u2014without permission.",
+  "status_line": null
+ },
+ "mtncapital": {
+  "ico_close": "2025-04-09",
+  "cliff_end": null,
+  "pkg": null,
+  "status": "liquidated",
+  "proposals": [
+   {
+    "title": "Redeem MTN for Treasury?",
+    "url": "https://www.01resolved.com/mtncapital/proposals/DMvjMUJ9ePr9NYJjzMemJqVzWqyz1SECxWHpDtRXgbJ",
+    "start": "2025-09-02",
+    "end": "2025-09-05",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Allocate 250k USDC to invest at mtndao?",
+    "url": "https://www.01resolved.com/mtncapital/proposals/xgWF4u76zLFE8z2KN8VYLxWYanEB836K9fVqe8uF35j",
+    "start": "2025-07-29",
+    "end": "2025-08-01",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Buy $1M RAY OTC at Discounted Terms?",
+    "url": "https://www.01resolved.com/mtncapital/proposals/H2ZD9qpixYRLLDtSaSyN7GaMX3jLWwVLwHPmyxPbJGQw",
+    "start": "2025-06-17",
+    "end": "2025-06-20",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Buyback MTN with 1.5M USDC?",
+    "url": "https://www.01resolved.com/mtncapital/proposals/CV5gPgHMyJQV3a9m5FZnAxvRXsAn65dMScsANTCydHrX",
+    "start": "2025-06-03",
+    "end": "2025-06-06",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Bid up $MTN to NAV?",
+    "url": "https://www.01resolved.com/mtncapital/proposals/25bHitCexf2zbPXifqsANgEX28V5Bhn3HzK85zPVJ73n",
+    "start": "2025-05-04",
+    "end": "2025-05-07",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Should mtnCap invest $200k into Menace Finance?",
+    "url": "https://www.01resolved.com/mtncapital/proposals/3hhWb9eWaGmPPaCJ8TCb9ZEyogpJT9NXNmPWL3YsFuyh",
+    "start": "2025-05-01",
+    "end": "2025-05-04",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Should mtnCapital Deploy $4M Idle USDC",
+    "url": "https://www.01resolved.com/mtncapital/proposals/68auBXt4sVbs23SZLW8DzJFJBwRVMDEKhWXQ9a9Ar2X7",
+    "start": "2025-04-25",
+    "end": "2025-04-28",
+    "status": "Resolved",
+    "result": "Rejected"
+   }
+  ],
+  "words": "The first-ever fund to be governed by futarchy.",
+  "status_line": "liquidated"
+ },
+ "drawup": {
+  "ico_close": "2026-10-20",
+  "cliff_end": "2028-04-12",
+  "pkg": "12.9M DRAWUP",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Redeploys the Meteora LP managed by Spark",
+    "url": "https://www.01resolved.com/drawup/proposals/CTSJ5hWGsXwZPEJdDSDKTtWSJV24AzVcedcvKM6wbq8b",
+    "start": "2026-10-20",
+    "end": "2026-10-23",
+    "status": "Resolved",
+    "result": "Rejected"
+   }
+  ],
+  "words": "DRAWUP is a gacha for prop-firm trading challenges: pay for a draw, get a challenge for a random account size, pass it to trade a funded account.",
+  "status_line": null
+ },
+ "loyal": {
+  "ico_close": "2025-10-22",
+  "cliff_end": "2027-04-15",
+  "pkg": "8.07M LOYAL",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Withdraw half of the DAO's futarchy AMM liquidity to the treasury",
+    "url": "https://www.01resolved.com/loyal/proposals/FdH8ypaerttJ6A8AoeVDVCt44JQLCYU1qY6SbTmm2wZN",
+    "start": "2026-10-31",
+    "end": "2026-11-03",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Autonomous treasury vaults, OTC, incentives and governance updates",
+    "url": "https://www.01resolved.com/loyal/proposals/98zXsz1RtvYw4zHrxaZDdGBU3BgqfsX9XJbXBLSJUBST",
+    "start": "2026-07-23",
+    "end": "2026-07-26",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Liquidity Adjustment Proposal",
+    "url": "https://www.01resolved.com/loyal/proposals/GXdWao4Cy6EsvvS9atMb1kCPEAFwPXBe5kKCeLDtRJNm",
+    "start": "2025-12-23",
+    "end": "2025-12-26",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Buyback Loyal Up To NAV",
+    "url": "https://www.01resolved.com/loyal/proposals/2VjKHNQdkLfHtoH1GtPVseJv1kP3VUoLGcZLc29SttgS",
+    "start": "2025-11-26",
+    "end": "2025-11-29",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "Permissionless private decentralized intelligence.",
+  "status_line": null
+ },
+ "laso-finance": {
+  "ico_close": "2026-07-04",
+  "cliff_end": "2028-06-23",
+  "pkg": "17.1M LASO",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Increase Team Allowance to $68,333/mo",
+    "url": "https://www.01resolved.com/laso-finance/proposals/92kEtJgE2ghT8WXxbJ1kcSrNodKisdZAJqHosoHzbYy4",
+    "start": "2026-09-26",
+    "end": "2026-09-29",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "Spend your crypto privately. No ID upload. Privacy for humans. Frictionless for agents.",
+  "status_line": null
+ },
+ "kimia": {
+  "ico_close": "2026-08-05",
+  "cliff_end": "2028-01-27",
+  "pkg": "12.9M KIMIA",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Authorizes the orderly liquidation of the Kimia treasury and the return of IP to the original owners",
+    "url": "https://www.01resolved.com/kimia/proposals/Bb8gWoduPTsZ1Jqg2qazvgQq87xTaf1TyshjnWkEfSPY",
+    "start": "2026-08-19",
+    "end": "2026-08-22",
+    "status": "Resolved",
+    "result": "Rejected"
+   }
+  ],
+  "words": "Kimia is a Solana native fixed income protocol. It combines an onchain perpetual futures exchange, a delta neutral yield vault, and a tokenization layer that splits yield-bearing positions into Principal (PT) and Yield (YT) tokens, so traders can lock fixed rates, speculate on funding, or earn passively.",
+  "status_line": null
+ },
+ "mori-finance": {
+  "ico_close": "2026-11-13",
+  "cliff_end": "2028-05-06",
+  "pkg": "12.9M MORI",
+  "status": "active",
+  "proposals": [],
+  "words": "## Problem Holders of Solana tokens have few good ways to earn on what they own. Lending yields have compressed, and options venues like Deribit only list majors like BTC and ETH. Long-tail tokens like PENGU have no options market at all. So holders either leave tokens idle, lend them for low single-digit yield, or sell and try to buy back lower. Treasuries, DAOs and funds face the same problem at size. They want to earn on their holdings and set the prices at which they\u2019d sell or buy, without dumping tokens on the market. ## Solution Mori is building the options layer for Solana. It's a DeFi ",
+  "status_line": null
+ },
+ "cope": {
+  "ico_close": "2026-11-03",
+  "cliff_end": "2028-04-26",
+  "pkg": "12.9M COPE",
+  "status": "active",
+  "proposals": [],
+  "words": "Lose a trade, own a piece of the vault: cashback comes as $COPIUM, shares of the pool you traded against, while $COPE holders own and run the protocol. Degen perp traders want extreme leverage, and the market has no good place for it. Hyperliquid stops at 40x, and Solana perps stop well below 1000x. On order-book venues, fees are charged on position size: at 1000x, a 0.045% taker fee costs about 45% of the margin just to open, plus funding and slippage. When the trade loses, which most do, the trader gets nothing back. The one venue that offered 1000x, Papertrade on HyperEVM, proved the demand",
+  "status_line": null
+ },
+ "mimikrew": {
+  "ico_close": "2026-10-13",
+  "cliff_end": "2028-04-05",
+  "pkg": "12.9M KREW",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Redeploys the Meteora LP managed by Spark by transferring 1 CBH8 token to an external wallet",
+    "url": "https://www.01resolved.com/mimikrew/proposals/By8PXKSn9Tf3hfcv8RAUS7bAefF9pEdbNy2FazRcCxcb",
+    "start": "2026-10-13",
+    "end": "2026-10-16",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "MimiKrew combines shared funding, live group reveals and proportional payouts, letting collectors enjoy Pok\u00e9mon gacha together through public Hunts or private Krews.",
+  "status_line": null
+ },
+ "futardio-cult": {
+  "ico_close": "2026-03-04",
+  "cliff_end": "2027-08-26",
+  "pkg": "500K FUTARDIO",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Acquire META, OMFG and SOLO by selling FUTARDIO above market",
+    "url": "https://www.01resolved.com/futardio-cult/proposals/5qQQqgJ6WcMQsvL8BCK9HDxnv36ggkMNx5UjuFb4BCKk",
+    "start": "2026-11-25",
+    "end": "2026-11-28",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Blockformer x Futardio Cult \u2014 Q4 2026 Growth Partnership Renewal",
+    "url": "https://www.01resolved.com/futardio-cult/proposals/7KyJt7qSHZTrq6Au8FPkzvANo3snViaCbzZmcdwDivi8",
+    "start": "2026-09-28",
+    "end": "2026-10-01",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Blockformer x Futardio Cult \u2014 3-Month Growth Partnership Renewal",
+    "url": "https://www.01resolved.com/futardio-cult/proposals/BbGa5nx6owLwJ9Wt9Pr3FHccpove9uSvNX4C59Andxf3",
+    "start": "2026-07-30",
+    "end": "2026-08-02",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Proposal: Hire @vukan0x and His Team as Lead Content Creator / Social Media Manager",
+    "url": "https://www.01resolved.com/futardio-cult/proposals/E5AEP2hCTfYVq4Rnc1TKZjTauSSEYFFBr8g49ktoN3pU",
+    "start": "2026-05-11",
+    "end": "2026-05-14",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "HJWbYbt7v5gDmg8AmgcyCgf5F4S4MU2xrx2V2Ku4sBCA",
+    "url": "https://www.01resolved.com/futardio-cult/proposals/HJWbYbt7v5gDmg8AmgcyCgf5F4S4MU2xrx2V2Ku4sBCA",
+    "start": "2026-04-12",
+    "end": "2026-04-15",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Allocate $10,000 to Create a FUTARDIO\u2013USDC Meteora DLMM Liquidity Pool",
+    "url": "https://www.01resolved.com/futardio-cult/proposals/HiihSh8H6D1JAPpDeD8oNwqQ8AkTmYA9QS82p5NPSRhN",
+    "start": "2026-03-23",
+    "end": "2026-03-26",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "FUTARDIO-001 - Omnibus Proposal",
+    "url": "https://www.01resolved.com/futardio-cult/proposals/Hw4KF6uZxdu8demt2z1Z9ePSF9Bxuyqtt3nFgoLK9EHu",
+    "start": "2026-03-04",
+    "end": "2026-03-07",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "The first futarchy governed meme coin. We will make tokens great again",
+  "status_line": null
+ },
+ "accrue": {
+  "ico_close": "2026-09-15",
+  "cliff_end": "2028-03-08",
+  "pkg": "1 ACCRUE",
+  "status": "liquidated",
+  "proposals": [
+   {
+    "title": "Authorizes the termination of the DAO LLC, the release of IP, and MetaDAO's execution of liquidation and redemption",
+    "url": "https://www.01resolved.com/accrue/proposals/DACyvJvSEtPNnAaCX3DerMRxRsx2i5DXWSp6gsBzwtEC",
+    "start": "2026-11-11",
+    "end": "2026-11-12",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Moves the Meteora LP position to Spark and shortens decision markets to 24 hours",
+    "url": "https://www.01resolved.com/accrue/proposals/Eq85eaV5SBZHUtgiQ8xTd46xLpJt2rekDfxqD4ifrbN8",
+    "start": "2026-09-15",
+    "end": "2026-09-18",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "Accrue should be a vault where you deposit tokenized stocks and earn extra yield on them. Every step happens on-chain, rules are enforced by code, and there is no human in the loop.",
+  "status_line": "liquidated"
+ },
+ "areal-finance": {
+  "ico_close": "2026-06-24",
+  "cliff_end": "2027-12-16",
+  "pkg": "12.9M ARL",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "This proposal liquidates the company and returns IP and rights back to the operators and terminates the SP.",
+    "url": "https://www.01resolved.com/areal-finance/proposals/HqrhRsWL8fESRM1ySpW2pnU6hT5kvLW6Tnde7cox1nWa",
+    "start": "2026-10-17",
+    "end": "2026-10-20",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "ARL Supply Cap and Treasury Allocation",
+    "url": "https://www.01resolved.com/areal-finance/proposals/C6XbC4GN8oL4eJanrnYGYZL8449MtejEnLxw5GcCVYrw",
+    "start": "2026-10-14",
+    "end": "2026-10-17",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Early Participant Rewards and RWT Retirement",
+    "url": "https://www.01resolved.com/areal-finance/proposals/Ga9kSRYnbgiLxPKQjnCmuJXCuCkHEMbCnUVJJ4xCxe6i",
+    "start": "2026-10-10",
+    "end": "2026-10-13",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "ARL-001: Foundation",
+    "url": "https://www.01resolved.com/areal-finance/proposals/GEceJFcxQtY2epA6hp4zvjTr94umRRQvd9Tb2czngmEm",
+    "start": "2026-10-06",
+    "end": "2026-10-09",
+    "status": "Resolved",
+    "result": "Rejected"
+   }
+  ],
+  "words": "Areal Finance turns cash-flowing real businesses into tradable, yield-paying, community-governed on-chain primitives.",
+  "status_line": null
+ },
+ "credible": {
+  "ico_close": "2026-07-17",
+  "cliff_end": "2028-01-08",
+  "pkg": "4.53M CRED",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "$500,000 USDC, drawn from Credible's own raised treasury, 3-month rolling facility",
+    "url": "https://www.01resolved.com/credible/proposals/2NT1e3H3Vae529cmhhaoPN22ofiaxfv2KzCRcSFbcPkU",
+    "start": "2026-09-24",
+    "end": "2026-09-27",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Convert up to $250,000 of Credible Treasury USDC to USDv",
+    "url": "https://www.01resolved.com/credible/proposals/2pBnSWosWrRXyVWUhskG6QoY9rurZrp961nANqXd3BEz",
+    "start": "2026-09-16",
+    "end": "2026-09-19",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "The payments rail for businesses traditional gateways won\u2019t touch, built for risk-aware verticals, faster settlement, and permissionless prefunding.",
+  "status_line": null
+ },
+ "hivebits": {
+  "ico_close": "2026-09-14",
+  "cliff_end": "2028-03-07",
+  "pkg": "1 NECTAR",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Switch to the action catalog",
+    "url": "https://www.01resolved.com/hivebits/proposals/5X8q6HHz7f3i66wfUMLxKcyWLeA82Nx5UHo1jzpZNbAN",
+    "start": "2026-10-31",
+    "end": "2026-11-03",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Transfers 92,000 USDC from the treasury to an external wallet",
+    "url": "https://www.01resolved.com/hivebits/proposals/DxARjjgB2ug25qicWHLqnJLwb1HyChQaMAP3PS3GibDT",
+    "start": "2026-10-28",
+    "end": "2026-10-31",
+    "status": "Resolved",
+    "result": "Rejected"
+   }
+  ],
+  "words": "Democratizing beekeeping through Web3 technology and sustainable innovation.",
+  "status_line": null
+ },
+ "orendal": {
+  "ico_close": "2026-10-24",
+  "cliff_end": "2028-04-16",
+  "pkg": "12.9M ORENDAL",
+  "status": "active",
+  "proposals": [],
+  "words": "Orendal continuously normalizes terms, live demand and outcomes across launchpads into comparable project pages, alerts and personalized AI research. Early token launches are scattered across launchpads, blockchains, social feeds and explorers. Each venue uses different terms and presents demand differently, so backers must manually reconstruct what is launching, how the raise works, whether the data is current and what happened in comparable launches. That work is slow, easy to get wrong and often happens while the funding window is closing. Self-directed crypto participants researching early",
+  "status_line": null
+ },
+ "the-inner-table": {
+  "ico_close": "2026-10-24",
+  "cliff_end": "2028-10-13",
+  "pkg": "12.9M POKER",
+  "status": "active",
+  "proposals": [],
+  "words": "The Inner Table is building India\u2019s next generation of poker studios: spaces and content that treat poker as a game of intelligence, for students, young professionals and anyone who wants to sharpen how they think.",
+  "status_line": null
+ },
+ "ranger": {
+  "ico_close": "2026-01-06",
+  "cliff_end": "2027-07-04",
+  "pkg": "7.6M RNGR",
+  "status": "liquidated",
+  "proposals": [
+   {
+    "title": "Liquidate Ranger Finance",
+    "url": "https://www.01resolved.com/ranger/proposals/DPATwR2HLcGZCBZCTffzagV4r7dp5FF2C9aJmiuCDUpS",
+    "start": "2026-03-02",
+    "end": "2026-03-05",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "RNGR $2M Buyback",
+    "url": "https://www.01resolved.com/ranger/proposals/6cdhy4j6CAAJjE1z2iQDsFda2BrqJkhtHrRWT9QasSoa",
+    "start": "2026-01-13",
+    "end": "2026-01-16",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "Unlocking the Potential of the Markets",
+  "status_line": "liquidated"
+ },
+ "metadao": {
+  "ico_close": "2024-02-10",
+  "cliff_end": null,
+  "pkg": null,
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Donate the Ownership Capital Escrow to a MetaDAO LLC Ecosystem Fund",
+    "url": "https://www.01resolved.com/metadao/proposals/ALmPskjuCmrVYTEcDjcWGmz2uNGn9W9xVKjBaKgsT8Uc",
+    "start": "2026-10-26",
+    "end": "2026-10-29",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Treasury Utilization For Ownerships Tokens",
+    "url": "https://www.01resolved.com/metadao/proposals/Fy5NzNUqnawZuZrXaXgEi1eGPi9gjgwNQ6BgM63mFCLG",
+    "start": "2026-09-06",
+    "end": "2026-09-09",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Convert $2,000,000 of MetaDAO Treasury USDC to USDv",
+    "url": "https://www.01resolved.com/metadao/proposals/CbtEC2YdNyh1kE7HmgyCfZLtecs414aEBUtfjM8nYgp6",
+    "start": "2026-08-20",
+    "end": "2026-08-23",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Incubate Ownership Capital",
+    "url": "https://www.01resolved.com/metadao/proposals/8HW2EN4eczYhdQWMERS8GwJzLq1884WRfrFAQNTxABzv",
+    "start": "2026-06-05",
+    "end": "2026-06-08",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Engage Groom Lake Security Initiative - $360,000 USDC",
+    "url": "https://www.01resolved.com/metadao/proposals/FG93KeoUdUmBtTcxWhJZicc6ef824qccpFdesbw2RJjM",
+    "start": "2026-05-15",
+    "end": "2026-05-18",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Fund Futarchy applications research \u2014 Dr. Robin Hanson, George Mason University",
+    "url": "https://www.01resolved.com/metadao/proposals/Dt6QxTtaPz87oEK4m95ztP36wZCXA9LGLrJf1sDYAwxi",
+    "start": "2026-03-20",
+    "end": "2026-03-23",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Fund META Market Making",
+    "url": "https://www.01resolved.com/metadao/proposals/8PHuBBwqsL9EzNT1PXSs5ZEnTVDCQ6UcvUC4iCgCMynx",
+    "start": "2026-01-23",
+    "end": "2026-01-26",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Omnibus Proposal - Migrate and Update",
+    "url": "https://www.01resolved.com/metadao/proposals/Bzoap95gjbokTaiEqwknccktfNSvkPe4ZbAdcJF1yiEK",
+    "start": "2026-01-02",
+    "end": "2026-01-05",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Sell up to 2M META at market price or premium?",
+    "url": "https://www.01resolved.com/metadao/proposals/GfJhLniJENRzYTrYA9x75JaMc3DcEvoLKijtynx3yRSQ",
+    "start": "2025-10-15",
+    "end": "2025-10-18",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Engage in $6M OTC with DBA and Variant?",
+    "url": "https://www.01resolved.com/metadao/proposals/HmAuSUjYzuEdkGvBe19JxK3pUYKNf4JPCkWY2nCFNYNB",
+    "start": "2025-10-09",
+    "end": "2025-10-12",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Authorize MetaLex Partnership?",
+    "url": "https://www.01resolved.com/metadao/proposals/7XMU3qTYrXe3yccr4qCLEPvmENGmC22MyMKMX9zJAi9x",
+    "start": "2025-09-19",
+    "end": "2025-09-22",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Migrate META Token",
+    "url": "https://www.01resolved.com/metadao/proposals/4grb3pea8ZSqE3ghx76Fn43Q97mAh64XjgwL9AXaB3Pe",
+    "start": "2025-08-07",
+    "end": "2025-08-10",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Engage in $630,000 OTC Trade with Theia?",
+    "url": "https://www.01resolved.com/metadao/proposals/vEMYm3RaJjyuxXbD6EasE9wZpFdCNPGZi1VXt5i8cUb",
+    "start": "2025-07-21",
+    "end": "2025-07-24",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Release a Launchpad?",
+    "url": "https://www.01resolved.com/metadao/proposals/HREoLZVrY5FHhPgBFXGGc6XAA3hPjZw1UZcahhumFkef",
+    "start": "2025-02-26",
+    "end": "2025-03-01",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Should MetaDAO Hire Robin Hanson As An Advisor?",
+    "url": "https://www.01resolved.com/metadao/proposals/AnCu4QFDmoGpebfAM8Aa7kViouAk1JW6LJCJJer6ELBF",
+    "start": "2025-02-10",
+    "end": "2025-02-13",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Perform Token Split and Adopt Elastic Supply for META?",
+    "url": "https://www.01resolved.com/metadao/proposals/CBhieBvzo5miQBrdaM7vALpgNLt4Q5XYCDfNLaE2wXJA",
+    "start": "2025-01-28",
+    "end": "2025-01-31",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Engage in $700,000 OTC Trade with Theia?",
+    "url": "https://www.01resolved.com/metadao/proposals/BnfFejPpykmTtM5TyNEySgRCctRizmrZe9Bbe8V1UTon",
+    "start": "2025-01-03",
+    "end": "2025-01-06",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Swap $150,000 into ISC?",
+    "url": "https://www.01resolved.com/metadao/proposals/Gp3ANMRTdGLPNeMGFUrzVFaodouwJSEXHbg5rFUi9roJ",
+    "start": "2024-10-30",
+    "end": "2024-11-03",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Hire Advaith Sekharan as Founding Engineer?",
+    "url": "https://www.01resolved.com/metadao/proposals/B82Dw1W6cfngH7BRukAyKXvXzP4T2cDsxwKYfxCftoC2",
+    "start": "2024-10-22",
+    "end": "2024-10-26",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Enter Services Agreement with Organization Technology LLC?",
+    "url": "https://www.01resolved.com/metadao/proposals/53EDms4zPkp4khbwBT3eXWhMALiMwssg7f5zckq22tH5",
+    "start": "2024-08-31",
+    "end": "2024-09-03",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Develop Memecoin Launchpad?",
+    "url": "https://www.01resolved.com/metadao/proposals/J57DcV2yQGiDpSetQHui6Piwjwsbet2ozXVPG77kTvTd",
+    "start": "2024-08-14",
+    "end": "2024-08-18",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Approve Q3 Roadmap?",
+    "url": "https://www.01resolved.com/metadao/proposals/7AbivixQZTrgnqpmyxW2j1dd4Jyy15K3T2T7MEgfg8DZ",
+    "start": "2024-08-03",
+    "end": "2024-08-07",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Approve MetaDAO Fundraise #2?",
+    "url": "https://www.01resolved.com/metadao/proposals/9BMRY1HBe61MJoKEd9AAW5iNQyws2vGK6vuL49oR3AzX",
+    "start": "2024-06-26",
+    "end": "2024-06-30",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Approve Performance-Based Compensation Package for Proph3t and Nallok?",
+    "url": "https://www.01resolved.com/metadao/proposals/BgHv9GutbnsXZLZQHqPL8BbGWwtcaRDWx82aeRMNmJbG",
+    "start": "2024-05-27",
+    "end": "2024-05-31",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Proposal iPzWdGBZ",
+    "url": "https://www.01resolved.com/metadao/proposals/iPzWdGBZiHMT5YhR2m4WtTNbFW3KgExH2dRAsgWydPf",
+    "start": "2024-05-27",
+    "end": "2024-05-31",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Migrate Autocrat Program to v0.2?",
+    "url": "https://www.01resolved.com/metadao/proposals/HXohDRKtDcXNKnWysjyjK8S5SvBe76J5o4NdcF4jj963",
+    "start": "2024-03-28",
+    "end": "2024-04-03",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Appoint Nallok and Proph3t Benevolent Dictators for Three Months?",
+    "url": "https://www.01resolved.com/metadao/proposals/BqMrwwZYdpbXNsfpcxxG2DyiQ7uuKB69PznPWZ33GrZW",
+    "start": "2024-03-26",
+    "end": "2024-03-31",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Engage in $250,000 OTC Trade with Colosseum?",
+    "url": "https://www.01resolved.com/metadao/proposals/5qEyKCVyJZMFZSb3yxh6rQjqDYxASiLW7vFuuUTCYnb1",
+    "start": "2024-03-19",
+    "end": "2024-03-24",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Develop Futarchy as a Service (FaaS)?",
+    "url": "https://www.01resolved.com/metadao/proposals/D9pGGmG2rCJ5BXzbDoct7EcQL6F6A57azqYHdpWJL9Cc",
+    "start": "2024-03-13",
+    "end": "2024-03-19",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Burn 99.3% of META in Treasury?",
+    "url": "https://www.01resolved.com/metadao/proposals/ELwCkHt1U9VBpUFJ7qGoVMatEwLSr1HYj9q9t8JQ1NcU",
+    "start": "2024-03-03",
+    "end": "2024-03-08",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Increase META Liquidity via a Dutch Auction?",
+    "url": "https://www.01resolved.com/metadao/proposals/Dn638yPirR3e2UNNECpLNJApDhxsjhJTAv9uEd9LBVVT",
+    "start": "2024-02-26",
+    "end": "2024-03-02",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Develop Multi-Option Proposals?",
+    "url": "https://www.01resolved.com/metadao/proposals/J7dWFgSSuMg3BNZBAKYp3AD5D2yuaaLUmyKqvxBZgHht",
+    "start": "2024-02-20",
+    "end": "2024-02-25",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Engage in $50,000 OTC Trade with Pantera Capital?",
+    "url": "https://www.01resolved.com/metadao/proposals/H59VHchVsy8UVLotZLs7YaFv2FqTH5HAeXc4Y48kxieY",
+    "start": "2024-02-18",
+    "end": "2024-02-23",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Engage in $50,000 OTC Trade with Ben Hawkins?",
+    "url": "https://www.01resolved.com/metadao/proposals/US8j6iLf9GkokZbk89Bo1qnGBees5etv5sEfsfvCoZK",
+    "start": "2024-02-13",
+    "end": "2024-02-18",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Execute Creation of Spot Market for META?",
+    "url": "https://www.01resolved.com/metadao/proposals/HyA2h16uPQBFjezKf77wThNGsEoesUjeQf9rFvfAy4tF",
+    "start": "2024-02-05",
+    "end": "2024-02-10",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Develop AMM Program for Futarchy?",
+    "url": "https://www.01resolved.com/metadao/proposals/CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1PG",
+    "start": "2024-01-24",
+    "end": "2024-01-29",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Create Spot Market for META?",
+    "url": "https://www.01resolved.com/metadao/proposals/9ABv3Phb44BNF4VFteSi9qcWEyABdnRqkorNuNtzdh2b",
+    "start": "2024-01-12",
+    "end": "2024-01-18",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Develop a Saber Vote Market?",
+    "url": "https://www.01resolved.com/metadao/proposals/GPT8dFcpHfssMuULYKT9qERPY3heMoxwZHxgKgPw3TYM",
+    "start": "2023-12-16",
+    "end": "2023-12-22",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Migrate Autocrat Program to v0.1?",
+    "url": "https://www.01resolved.com/metadao/proposals/AkLsnieYpCU2UsSqUNrbMrQNi9bvdnjxx75mZbJns9zi",
+    "start": "2023-12-03",
+    "end": "2023-12-13",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Develop a LST Vote Market?",
+    "url": "https://www.01resolved.com/metadao/proposals/9RisXkQCFLt7NA29vt5aWatcnU8SkyBgS95HxXhwXhW",
+    "start": "2023-11-18",
+    "end": "2023-11-29",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "A fundraising and governance platform for high-quality founders and their communities",
+  "status_line": null
+ },
+ "gesim": {
+  "ico_close": "2026-06-09",
+  "cliff_end": "2027-12-01",
+  "pkg": "12.9M GSIM",
+  "status": "active",
+  "proposals": [],
+  "words": "Private Mobile Data for On-Chain Lives & Journalists",
+  "status_line": null
+ },
+ "superclaw": {
+  "ico_close": "2026-03-05",
+  "cliff_end": "2027-08-27",
+  "pkg": "2M SUPER",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Burn 2M Team Performance Package + Approve Q2 Roadmap",
+    "url": "https://www.01resolved.com/superclaw/proposals/2kKjgU1s3u1ADGyX5Yiv5aJ11biL9W1jTwHmbCUC926a",
+    "start": "2026-04-15",
+    "end": "2026-04-18",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Liquidation Proposal for $SUPER",
+    "url": "https://www.01resolved.com/superclaw/proposals/FZNt29qdEhvnJWswpoWvvAFV5TBhnpBzUaFced3ZFx1X",
+    "start": "2026-03-27",
+    "end": "2026-03-30",
+    "status": "Resolved",
+    "result": "Rejected"
+   }
+  ],
+  "words": "Infra for autonomous, self-improving AI agents",
+  "status_line": null
+ },
+ "p2p-protocol": {
+  "ico_close": "2026-04-01",
+  "cliff_end": "2027-09-23",
+  "pkg": "7.74M P2P",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "P2P Buyback Program",
+    "url": "https://www.01resolved.com/p2p-protocol/proposals/AerjTFvEUDDfgpCCeMfgR1v9FtH4UiEgHCehBhV8CExF",
+    "start": "2026-04-03",
+    "end": "2026-04-06",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "P2P Protocol is a non-custodial fiat-to-stablecoin on/off-ramp that matches users with merchants onchain.",
+  "status_line": null
+ },
+ "defi-drones": {
+  "ico_close": "2026-11-24",
+  "cliff_end": "2028-05-17",
+  "pkg": "12.9M DFD",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "3999 USDC to Accelerate DeFi Drones Development",
+    "url": "https://www.01resolved.com/defi-drones/proposals/DKGXPTZEJKeUNR6P14Kj2QD4bCBPqWd6LpKhKXJV433d",
+    "start": "2026-11-28",
+    "end": "2026-11-30",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "Instead of a deposit-and-wait pool, each player flies a wallet-bound drone on a daily expedition: its class sets the risk profile, and its level, bought with EXP, raises the odds. A typical Solana user ends up with $10\u201315 scattered across a wallet \u2014 leftovers from trades, airdrops and old positions. Staking that amount earns roughly 5% a year, about 50 cents, so nobody bothers and the money sits idle. No-loss lotteries were built for bigger wallets: PoolTogether's own figures put its average deposit in the thousands of dollars ($51M across 22,000 depositors), and large deposits dominated its p",
+  "status_line": null
+ },
+ "1609sat": {
+  "ico_close": "2026-11-09",
+  "cliff_end": "2028-05-02",
+  "pkg": "1 SAT",
+  "status": "active",
+  "proposals": [],
+  "words": "## Problem SAT prep today is the same for everyone. Students grind through hundreds of practice questions and full tests, but nobody turns that work into insight: why a question was missed, which skills keep costing points, and what to practice next. A test ends with a score and nothing else. So students repeat what they already know, avoid what they don't, and progress slowly. Tutors can personalize, but they are expensive and out of reach for most families, especially outside the US. Group courses move at one pace for the whole class. The result is wasted time in the most stressful year of s",
+  "status_line": null
+ },
+ "umbra": {
+  "ico_close": "2025-10-10",
+  "cliff_end": "2027-04-03",
+  "pkg": "13.5M UMBRA",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Umbra: Budget Increase Proposal (V2 Launch)",
+    "url": "https://www.01resolved.com/umbra/proposals/13baNpxYCRjSdrVSBpQuzqqtoDtW1hAXm9kRszZK2dY2",
+    "start": "2026-10-20",
+    "end": "2026-10-23",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Optimist\u2013Nimbus Partnership Proposal",
+    "url": "https://www.01resolved.com/umbra/proposals/D3dbiHmUYceurHbjRZJuUvnRrGgGcHhHDx6LkLVh37E9",
+    "start": "2026-10-16",
+    "end": "2026-10-19",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Liquidity Consolidation Proposal",
+    "url": "https://www.01resolved.com/umbra/proposals/CYdZd78jm4iH6XBDRdSTHdpkvp4F81y3YL4reeGTaxfD",
+    "start": "2026-10-09",
+    "end": "2026-10-12",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Convert Up to $300,000 of Umbra (Phoenix DAO) Treasury USDC to USDv",
+    "url": "https://www.01resolved.com/umbra/proposals/2gp6SCEYhMRymhA6BrwxYkxr1zmfCgHnsoxT5hXNWV4r",
+    "start": "2026-09-15",
+    "end": "2026-09-18",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "UMBRA Buyback",
+    "url": "https://www.01resolved.com/umbra/proposals/GmifYiQGc7nE6PSbWQVmPFq2HCkrCeJwvwwu6EsvrHyB",
+    "start": "2026-09-08",
+    "end": "2026-09-11",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Transfers 1,568,349.29 USDC from the treasury to an external wallet",
+    "url": "https://www.01resolved.com/umbra/proposals/8sysa3XPrvKPmUA4qoZCn9h4vp7Mb45Ynezg542nui8Q",
+    "start": "2026-07-31",
+    "end": "2026-08-03",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "UMBRA-003: Align Strategic Investors and Rebalance Liquidity",
+    "url": "https://www.01resolved.com/umbra/proposals/2a5qE2E8pSv2EqHAfDvAuKHqMpMubBVjGPZr7bChiZKy",
+    "start": "2026-05-01",
+    "end": "2026-05-04",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Umbra: Road to Mainnet & Operational Expansion",
+    "url": "https://www.01resolved.com/umbra/proposals/3seyB3i5bLQcUReaQoLkgwkNbVH7U7nnfiAFVaNawU6F",
+    "start": "2026-01-14",
+    "end": "2026-01-17",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Umbra-001 - Fund Umbra Security Audits",
+    "url": "https://www.01resolved.com/umbra/proposals/71nYHjLpgY7evn9G4UaGCBd6cYHpGWzrzd3ESs2KUduG",
+    "start": "2025-11-12",
+    "end": "2025-11-15",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "Umbra Privacy is a Solana-based protocol designed to enable private transactions onchain. Umbra powers private swaps, transfer and enables dApps to integrate privacy directly into their user experience.",
+  "status_line": null
+ },
+ "predict": {
+  "ico_close": "2026-09-22",
+  "cliff_end": "2028-03-15",
+  "pkg": "1 PREDICT",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Transfers Meteora LP to Spark",
+    "url": "https://www.01resolved.com/predict/proposals/8WnG78VL6qFCFdb8GRjAQ8W8JRG8wCCvMhpN2Jn3skVG",
+    "start": "2026-10-07",
+    "end": "2026-10-10",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Transfer $1,000 to sponsor SOLANA Hackathon",
+    "url": "https://www.01resolved.com/predict/proposals/6tXTSD3b8bULgxh149rTdgD2ApcKdouuAsucoDDCD7eY",
+    "start": "2026-09-25",
+    "end": "2026-09-28",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Transfers Meteora LP to Spark, shortens decision markets to 24 hours, and mints 2,000,000 tokens to an external wallet",
+    "url": "https://www.01resolved.com/predict/proposals/4z6vt1RYz8aBrVqQovEecDszNvPFECEmmm2W1Br1Gnua",
+    "start": "2026-09-22",
+    "end": "2026-09-25",
+    "status": "Resolved",
+    "result": "Rejected"
+   }
+  ],
+  "words": "Most prediction market volume runs on order books, because generic AMMs are a poor fit for outcome tokens. Paradigm's pm-AMM fixes this: it is the AMM whose liquidity providers lose value at a uniform rate, whatever the price, and \u2014 in its dynamic form \u2014 whatever the time left. Predict is an open-source implementation of that paper on Solana.",
+  "status_line": null
+ },
+ "avici": {
+  "ico_close": "2025-10-18",
+  "cliff_end": null,
+  "pkg": null,
+  "status": "active",
+  "proposals": [
+   {
+    "title": "#1 - Go Big Or Go Home",
+    "url": "https://www.01resolved.com/avici/proposals/6UimhcMfgLM3fH3rxqXgLxs6cJwmfGLCLQEZG9jjA3Ry",
+    "start": "2026-04-01",
+    "end": "2026-04-04",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "Distributed Internet banking infrastructure",
+  "status_line": null
+ },
+ "lfown": {
+  "ico_close": "2026-09-08",
+  "cliff_end": "2028-03-01",
+  "pkg": "1 LFOWN",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Allocate $500 USDC for LFOWN Marketing",
+    "url": "https://www.01resolved.com/lfown/proposals/8hSfRmJW9e4RHZSvGiJKepQowmHwasnr72huZ8fm5RB3",
+    "start": "2026-10-06",
+    "end": "2026-10-07",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Moves the Meteora LP position to Spark and shortens decision markets to 24 hours",
+    "url": "https://www.01resolved.com/lfown/proposals/8vYoXqxgM119w8zXNNMNJmWiCPNTErRi3BS9vhRhNrP3",
+    "start": "2026-09-15",
+    "end": "2026-09-18",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Recognize Spark as Core Contributor and Authorize a $58.71/mo Allowance",
+    "url": "https://www.01resolved.com/lfown/proposals/8bfQksywKgigkvQKznzfaQs9bBtw1fP9vexD3addi2dk",
+    "start": "2026-09-10",
+    "end": "2026-09-13",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "LFOwn is a memecoin launchpad where the pair asset is an ownership coin from MetaDAO instead of USDC, SOL or stocks.",
+  "status_line": null
+ },
+ "solomon": {
+  "ico_close": "2025-11-18",
+  "cliff_end": "2027-05-12",
+  "pkg": "12.9M SOLO",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "DP-00005 (MEM): Productive Liquidity",
+    "url": "https://www.01resolved.com/solomon/proposals/4j99XLhrJU1Jtr2zfHrfpC9UE1hsowMHsB9ev9o1bXhf",
+    "start": "2026-10-09",
+    "end": "2026-10-12",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Preparing SOLO for Global Markets",
+    "url": "https://www.01resolved.com/solomon/proposals/27rdT5piqGstQXcGxnNiAKzd7FG3VeihL5mvF5AVceWk",
+    "start": "2026-09-04",
+    "end": "2026-09-07",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "DP-00003 (MEM): The Gigabus Proposal",
+    "url": "https://www.01resolved.com/solomon/proposals/55Sdas9PeRW3tdLn885WWCgRKTsPiYMug1EbJNFSERTj",
+    "start": "2026-04-20",
+    "end": "2026-04-23",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "DP-00002 (MEM): SOLO Acquisition and Restricted Incentives Reserve Framework",
+    "url": "https://www.01resolved.com/solomon/proposals/wwRoJYcur3EjnQCLodUhLqCs6H9NQ97RvP6JNV4b9F6",
+    "start": "2026-03-13",
+    "end": "2026-03-16",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "DP-00001 (MEM): Treasury Subcommittee (Pre-Formation) and Legal Budget",
+    "url": "https://www.01resolved.com/solomon/proposals/8c9sFZ5Z46ZLnhywkWuJ5BhJK4Wrj19AN4gzQicyBKjK",
+    "start": "2026-03-05",
+    "end": "2026-03-08",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "Solomon builds infrastructure for productive dollars and programmable asset economics. USDv is Solomon's liquid, reserve-backed onchain dollar. Eligible holders can earn while continuing to hold and use the same asset. SOLO is the ownership asset of Solomon. If Solomon creates durable value, SOLO is the asset through which that value is intended to be reflected.",
+  "status_line": null
+ },
+ "ordr.trade": {
+  "ico_close": "2026-07-31",
+  "cliff_end": "2028-01-22",
+  "pkg": "12.9M ORDR",
+  "status": "active",
+  "proposals": [],
+  "words": "A fully on chain order book exchange on Solana that gives market makers their own private accounts, cheap repricing, and protection from toxic arbitrage. The result: tighter spreads and better prices for everyone.",
+  "status_line": null
+ },
+ "zklsol": {
+  "ico_close": "2025-10-24",
+  "cliff_end": null,
+  "pkg": null,
+  "status": "liquidated",
+  "proposals": [
+   {
+    "title": "Take ZKFG private round 2",
+    "url": "https://www.01resolved.com/zklsol/proposals/APk1tpQq75LyrMmE4ryhuEjV37qggVaqrJgYpzKJ975z",
+    "start": "2026-06-17",
+    "end": "2026-06-20",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Take ZKFG private",
+    "url": "https://www.01resolved.com/zklsol/proposals/Fi9CjytnPxRjyPjCcy7AoowoY9sDHfBSWo65iR6mGXfU",
+    "start": "2026-06-12",
+    "end": "2026-06-15",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Authorize ZKFG Liquidation Offer Capped at $0.15 per Token",
+    "url": "https://www.01resolved.com/zklsol/proposals/BWachMwZJZS9y6pDuYFr7xusQZU3azNGSsm2jeRj7qXb",
+    "start": "2026-06-09",
+    "end": "2026-06-12",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Authorize OTC Sale of up to 2,000,000 ZKFG at a 25% Market Discount",
+    "url": "https://www.01resolved.com/zklsol/proposals/71YB7b8WdVLkCwTuoBP7wxae49PMYmoAUnd3r1ZzNEQM",
+    "start": "2026-06-04",
+    "end": "2026-06-07",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "ZKFG Restructuring Proposal",
+    "url": "https://www.01resolved.com/zklsol/proposals/Gte4BCXKvQdzzN8sXMCXNwvKdrYSUHkTQWZVA8DECM2y",
+    "start": "2026-02-07",
+    "end": "2026-02-10",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Sets up a recurring DCA order to buy ZKFG tokens using 575,000 USDC from the treasury",
+    "url": "https://www.01resolved.com/zklsol/proposals/54eAuD8NKHvJy7WurCwZirFEJfVvmH6cz8yYPDWpwLTc",
+    "start": "2026-02-06",
+    "end": "2026-02-09",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "ZKFG $200k Buyback",
+    "url": "https://www.01resolved.com/zklsol/proposals/4P35jGwheMhNCk1UNfeTdMYUfrSWyV41sFwWeMLAV7zx",
+    "start": "2026-01-20",
+    "end": "2026-01-23",
+    "status": "Resolved",
+    "result": "Rejected"
+   },
+   {
+    "title": "Burn team performance package",
+    "url": "https://www.01resolved.com/zklsol/proposals/CYr2YPr7MEUHZrdRs6ZbHMKXVBHPAwR4aocvwnUzHoj2",
+    "start": "2025-11-22",
+    "end": "2025-11-25",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "Permissionless yield generating privacy protocol.",
+  "status_line": "liquidated"
+ },
+ "basket": {
+  "ico_close": "2026-08-05",
+  "cliff_end": "2028-01-27",
+  "pkg": "12.9M BASKET",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Updates the DAO parameters to set proposal duration to 24 hours and TWAP start delay to 8 hours",
+    "url": "https://www.01resolved.com/basket/proposals/GXLyov42sH9xerSt5BUP7C6rRJWa63j1DkvZrWRGpcFG",
+    "start": "2026-09-02",
+    "end": "2026-09-05",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Redeploys 25% of the futarchy AMM liquidity to Omnipair, moving 479,000 tokens and 382 USDC",
+    "url": "https://www.01resolved.com/basket/proposals/5K42ZzoS5VfSBmcr27XqQmd9DF7c6q3WiqGpPsjfQq1a",
+    "start": "2026-08-15",
+    "end": "2026-08-18",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "Basket turns a whole thematic portfolio into a single SPL token. Instead of buying and managing 7 tokens by hand, you mint one share and hold the entire basket: AI compute, DePIN, LSTs, bluechips, RWAs, and more. Redemption is atomic, so you burn the share and get the underlying components back anytime.",
+  "status_line": null
+ },
+ "jurassic-finance": {
+  "ico_close": "2026-05-15",
+  "cliff_end": "2027-11-06",
+  "pkg": "12.9M RAWR",
+  "status": "active",
+  "proposals": [
+   {
+    "title": "Sell up to 6M RAWR at Market Price or Premium",
+    "url": "https://www.01resolved.com/jurassic-finance/proposals/BU165bXZphPHdFHV6q3ho4ggjcDN2Tb4mh7wkQt7AAh9",
+    "start": "2026-11-11",
+    "end": "2026-11-14",
+    "status": "Resolved",
+    "result": "Approved"
+   },
+   {
+    "title": "Establish Legal Structure for First SPV",
+    "url": "https://www.01resolved.com/jurassic-finance/proposals/8M93PPtyJFthyy8MyiQ5ayxrg2KG7LwemoTEYo7ikc5j",
+    "start": "2026-06-02",
+    "end": "2026-06-05",
+    "status": "Resolved",
+    "result": "Approved"
+   }
+  ],
+  "words": "Jurassic Finance: Tokenizing Museum-Grade Dinosaur Fossils on Solana",
+  "status_line": null
+ },
+ "the-syndicate": {
+  "ico_close": "2026-10-11",
+  "cliff_end": "2028-04-03",
+  "pkg": "12.9M GANG",
+  "status": "active",
+  "proposals": [],
+  "words": "The Syndicate is a mafia strategy game on Solana where users can play for free and earn real cash rewards.",
+  "status_line": null
+ }
+}

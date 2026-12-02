@@ -1,0 +1,3834 @@
+{
+ "1609sat": {
+  "slug": "1609sat",
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 10,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 2.9,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 0,
+     "color": "#52D29C"
+    },
+    {
+     "name": "Additional Allocation Vault",
+     "value": 87.1,
+     "color": "#F6C64E"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.01",
+   "unixTimestampStarted": 1793905201,
+   "secondsForLaunch": 345600,
+   "totalSupply": "100000001",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 227,
+    "transactionCount": 298,
+    "contributedQuote": "7911340.211404"
+   },
+   "totalContributors": 227,
+   "totalTransactions": 298,
+   "totalQuoteAmount": "7911340.211404",
+   "averageContribution": "34851.71899296916299559471",
+   "medianContribution": "1500",
+   "committedAmount": "7911340.211404",
+   "minimumRaiseAmount": "100000",
+   "fundsAccepted": "100000"
+  }
+ },
+ "accrue": {
+  "slug": "accrue",
+  "mkt": {
+   "baseMint": "31hoVYavdrwYVcbWoZtXpUvf84D5Zroqai2wSnkAmeta",
+   "totalSupply": "10031723.106274",
+   "decimals": 6,
+   "tokenSymbol": "ACCRUE",
+   "tokenPrice": "0.0014589350463489353",
+   "tokenPriceUSDChange24h": "0",
+   "volumeChanged24h": "0",
+   "circulatingSupply": null,
+   "icoPrice": 0.001,
+   "projectDescription": "Accrue should be a vault where you deposit tokenized stocks and earn extra yield on them. Every step happens on-chain, rules are enforced by code, and there is no human in the loop.",
+   "projectSubDescription": "A Spark idea: yield on tokenized stocks, fully on-chain. \nNo team yet: builders compete for the treasury and a decision market picks the winner. No winner? Full refund.",
+   "organizationDescription": "Accrue should be a vault where you deposit tokenized stocks and earn extra yield on them. Every step happens on-chain, rules are enforced by code, and there is no human in the loop."
+  },
+  "org": {
+   "name": "ACCRUE",
+   "slug": "accrue",
+   "url": "https://justspark.fun/ideas/accrue",
+   "description": "Accrue should be a vault where you deposit tokenized stocks and earn extra yield on them. Every step happens on-chain, rules are enforced by code, and there is no human in the loop.",
+   "socials": [
+    {
+     "id": 1996,
+     "createdAt": "2026-09-14T16:14:50.350Z",
+     "updatedAt": "2026-09-15T16:16:15.264Z",
+     "type": "x",
+     "value": "https://x.com/justsparkideas?s=11",
+     "slug": "accrue"
+    },
+    {
+     "id": 1997,
+     "createdAt": "2026-09-14T16:14:50.350Z",
+     "updatedAt": "2026-09-15T16:16:15.264Z",
+     "type": "telegram",
+     "value": "https://t.me/sparkdotfun/10203",
+     "slug": "accrue"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-09-15T16:16:04.000Z",
+   "isAccelerated": true
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 77.52,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 22.48,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 0,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.001",
+   "unixTimestampStarted": 1789402480,
+   "secondsForLaunch": 86400,
+   "totalSupply": "10031723.106274",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 39,
+    "transactionCount": 49,
+    "contributedQuote": "55402.5"
+   },
+   "totalContributors": 39,
+   "totalTransactions": 49,
+   "totalQuoteAmount": "55402.5",
+   "averageContribution": "1420.57692307692307692308",
+   "medianContribution": "999.5",
+   "committedAmount": "55402.5",
+   "minimumRaiseAmount": "10000",
+   "fundsAccepted": "10000"
+  },
+  "treasury": {
+   "nav": "10159.80374336",
+   "monthlyAllowance": "1.00000000"
+  }
+ },
+ "areal-finance": {
+  "slug": "areal-finance",
+  "mkt": {
+   "baseMint": "6JSXRGMH6wNiukuLi4x6rSHazJMQL51WGbzirXxsmeta",
+   "totalSupply": "25790675.160936",
+   "decimals": 6,
+   "tokenSymbol": "ARL",
+   "tokenPrice": "0.0016040816775799945",
+   "tokenPriceUSDChange24h": "-0.832974890563226916",
+   "volumeChanged24h": "4.796521311705051",
+   "circulatingSupply": "12890675.160936",
+   "icoPrice": 0.001,
+   "projectDescription": "Areal Finance turns cash-flowing real businesses into tradable, yield-paying, community-governed on-chain primitives.",
+   "projectSubDescription": "DeFi RWA hub with yield-bearing tokens",
+   "organizationDescription": "Areal Finance turns cash-flowing real businesses into tradable, yield-paying, community-governed on-chain primitives."
+  },
+  "org": {
+   "name": "Areal Finance",
+   "slug": "areal-finance",
+   "url": "https://areal.finance/",
+   "description": "Areal Finance turns cash-flowing real businesses into tradable, yield-paying, community-governed on-chain primitives.",
+   "socials": [
+    {
+     "id": 1443,
+     "createdAt": "2026-04-15T17:33:57.869Z",
+     "updatedAt": "2026-05-19T19:00:14.087Z",
+     "type": "docs",
+     "value": "https://docs.areal.finance/get-started/introduction",
+     "slug": "areal-finance"
+    },
+    {
+     "id": 949,
+     "createdAt": "2026-03-12T09:57:37.560Z",
+     "updatedAt": "2026-06-24T19:45:52.498Z",
+     "type": "x",
+     "value": "https://x.com/areal_finance",
+     "slug": "areal-finance"
+    },
+    {
+     "id": 1444,
+     "createdAt": "2026-04-15T17:33:57.869Z",
+     "updatedAt": "2026-06-24T17:59:58.641Z",
+     "type": "website",
+     "value": "https://areal.finance/",
+     "slug": "areal-finance"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-06-24T19:45:35.000Z",
+   "isAccelerated": true
+  },
+  "token": {
+   "publicKey": "6JSXRGMH6wNiukuLi4x6rSHazJMQL51WGbzirXxsmeta",
+   "name": "Areal Finance",
+   "symbol": "ARL",
+   "totalSupply": "25790675.160936",
+   "coingeckoId": "areal-finance",
+   "usdPrice": "0.0016040816775799945",
+   "holders": "59"
+  },
+  "ico": {
+   "icoPrice": "0.001",
+   "unixTimestampStarted": 1782323985,
+   "secondsForLaunch": 3600,
+   "totalSupply": "25800000",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 10,
+    "transactionCount": 13,
+    "contributedQuote": "17279"
+   },
+   "totalContributors": 10,
+   "totalTransactions": 13,
+   "totalQuoteAmount": "17279",
+   "averageContribution": "1727.9",
+   "medianContribution": "736",
+   "committedAmount": "10010",
+   "minimumRaiseAmount": "10000",
+   "fundsAccepted": "10000"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "treasury": {
+   "nav": "2790.85827087",
+   "monthlyAllowance": "1650.00000000"
+  }
+ },
+ "avici": {
+  "slug": "avici",
+  "mkt": {
+   "baseMint": "BANKJmvhT8tiJRsBSS1n2HryMBPvT5Ze4HU95DUAmeta",
+   "totalSupply": "12899500.86063",
+   "decimals": 6,
+   "tokenSymbol": "AVICI",
+   "tokenPrice": "0.23814398004949577",
+   "tokenPriceUSDChange24h": "0.228963069519622307",
+   "volumeChanged24h": "11528.8669626686965",
+   "circulatingSupply": "12899500.86062",
+   "icoPrice": 0.35,
+   "projectDescription": "Distributed Internet banking infrastructure ",
+   "projectSubDescription": "Distributed Internet banking infrastructure ",
+   "organizationDescription": "Distributed Internet banking infrastructure "
+  },
+  "org": {
+   "name": "Avici",
+   "slug": "avici",
+   "url": "https://avici.money/",
+   "description": "Distributed Internet banking infrastructure ",
+   "socials": [
+    {
+     "id": 108,
+     "createdAt": "2025-12-26T10:18:51.338Z",
+     "updatedAt": "2026-06-07T00:00:11.111Z",
+     "type": "x",
+     "value": "https://x.com/AviciMoney",
+     "slug": "avici"
+    },
+    {
+     "id": 109,
+     "createdAt": "2025-12-26T10:18:51.338Z",
+     "updatedAt": "2026-06-07T00:00:11.111Z",
+     "type": "website",
+     "value": "https://avici.money/",
+     "slug": "avici"
+    },
+    {
+     "id": 110,
+     "createdAt": "2025-12-26T10:18:51.338Z",
+     "updatedAt": "2026-06-07T00:00:11.111Z",
+     "type": "discord",
+     "value": "https://discord.gg/SJyNkRa6tg",
+     "slug": "avici"
+    },
+    {
+     "id": 111,
+     "createdAt": "2025-12-26T10:18:51.338Z",
+     "updatedAt": "2026-06-07T00:00:11.111Z",
+     "type": "telegram",
+     "value": "https://t.me/Aviciclub",
+     "slug": "avici"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2025-10-18T18:05:17.027Z",
+   "isAccelerated": false
+  },
+  "token": {
+   "publicKey": "BANKJmvhT8tiJRsBSS1n2HryMBPvT5Ze4HU95DUAmeta",
+   "name": "Avici",
+   "symbol": "AVICI",
+   "totalSupply": "12899500.86063",
+   "coingeckoId": "avici",
+   "usdPrice": "0.23814398004949577",
+   "holders": "11927"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 77.52,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 22.48,
+     "color": "#52B8D3"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.35",
+   "unixTimestampStarted": 1760457599,
+   "secondsForLaunch": 345600,
+   "totalSupply": "12899500.86063",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 7352,
+    "transactionCount": 9311,
+    "contributedQuote": "34230976"
+   },
+   "totalContributors": 7352,
+   "totalTransactions": 9311,
+   "totalQuoteAmount": "34230976",
+   "averageContribution": "4656.00870511425462459195",
+   "medianContribution": "499",
+   "committedAmount": "34230976",
+   "minimumRaiseAmount": "2000000",
+   "fundsAccepted": "3500000"
+  },
+  "treasury": {
+   "nav": "2076122.34541697",
+   "monthlyAllowance": "100000.00000000"
+  }
+ },
+ "basket": {
+  "slug": "basket",
+  "mkt": {
+   "baseMint": "2rNBaMg5VAr1aMNCwAPdDZVgzzdTaNDebUnNqPFNmeta",
+   "totalSupply": "25799067.989717",
+   "decimals": 6,
+   "tokenSymbol": "BASKET",
+   "tokenPrice": "0.0007210162507901686",
+   "tokenPriceUSDChange24h": "0",
+   "volumeChanged24h": "0.0007206956565986962",
+   "circulatingSupply": "12832257.710042",
+   "icoPrice": 0.001,
+   "projectDescription": "Basket turns a whole thematic portfolio into a single SPL token. Instead of buying and managing 7 tokens by hand, you mint one share and hold the entire basket: AI compute, DePIN, LSTs, bluechips, RWAs, and more. Redemption is atomic, so you burn the share and get the underlying components back anytime.",
+   "projectSubDescription": "Curated thematic index tokens on Solana. Mint one share, hold the whole basket.",
+   "organizationDescription": "Basket turns a whole thematic portfolio into a single SPL token. Instead of buying and managing 7 tokens by hand, you mint one share and hold the entire basket: AI compute, DePIN, LSTs, bluechips, RWAs, and more. Redemption is atomic, so you burn the share and get the underlying components back anytime."
+  },
+  "org": {
+   "name": "Basket",
+   "slug": "basket",
+   "url": "https://basketsolana.xyz",
+   "description": "Basket turns a whole thematic portfolio into a single SPL token. Instead of buying and managing 7 tokens by hand, you mint one share and hold the entire basket: AI compute, DePIN, LSTs, bluechips, RWAs, and more. Redemption is atomic, so you burn the share and get the underlying components back anytime.",
+   "socials": [
+    {
+     "id": 1943,
+     "createdAt": "2026-07-29T16:00:33.046Z",
+     "updatedAt": "2026-08-05T16:03:55.770Z",
+     "type": "x",
+     "value": "https://x.com/Basket_on_sol",
+     "slug": "basket"
+    },
+    {
+     "id": 1944,
+     "createdAt": "2026-07-29T16:00:33.046Z",
+     "updatedAt": "2026-08-05T16:03:55.770Z",
+     "type": "telegram",
+     "value": "t.me/sparkdotfun/5240",
+     "slug": "basket"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-08-05T16:03:41.000Z",
+   "isAccelerated": true
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.001",
+   "unixTimestampStarted": 1785340819,
+   "secondsForLaunch": 604800,
+   "totalSupply": "25799067.989717",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 29,
+    "transactionCount": 34,
+    "contributedQuote": "17509"
+   },
+   "totalContributors": 29,
+   "totalTransactions": 34,
+   "totalQuoteAmount": "17509",
+   "averageContribution": "603.75862068965517241379",
+   "medianContribution": "400",
+   "committedAmount": "17509",
+   "minimumRaiseAmount": "10000",
+   "fundsAccepted": "10000"
+  },
+  "treasury": {
+   "nav": "5762.20837892",
+   "monthlyAllowance": "1000.00000000"
+  }
+ },
+ "cope": {
+  "slug": "cope",
+  "ico": {
+   "icoPrice": "0.005",
+   "unixTimestampStarted": 1793642410,
+   "secondsForLaunch": 86400,
+   "totalSupply": "25800000",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 41,
+    "transactionCount": 47,
+    "contributedQuote": "371968.71"
+   },
+   "totalContributors": 41,
+   "totalTransactions": 47,
+   "totalQuoteAmount": "371968.71",
+   "averageContribution": "9072.40756097560975609756",
+   "medianContribution": "1000",
+   "committedAmount": "371968.71",
+   "minimumRaiseAmount": "50000",
+   "fundsAccepted": "50000"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ]
+ },
+ "credible": {
+  "slug": "credible",
+  "mkt": {
+   "baseMint": "CREDBHvVqREBCAxMihzr8D1nepHMr2gmQoZWpmgGmeta",
+   "totalSupply": "22663332.250366",
+   "decimals": 6,
+   "tokenSymbol": "CRED",
+   "tokenPrice": "0.6446696077905286",
+   "tokenPriceUSDChange24h": "3.832079399732448386",
+   "volumeChanged24h": "70425.257180437202",
+   "circulatingSupply": "12899945.250366",
+   "icoPrice": 0.4,
+   "projectDescription": "The payments rail for businesses traditional gateways won\u2019t touch, built for risk-aware verticals, faster settlement, and permissionless prefunding.",
+   "projectSubDescription": "Move Money, FASTER.",
+   "organizationDescription": "The payments rail for businesses traditional gateways won\u2019t touch, built for risk-aware verticals, faster settlement, and permissionless prefunding."
+  },
+  "org": {
+   "name": "Credible Finance",
+   "slug": "credible",
+   "url": "https://credible.finance",
+   "description": "The payments rail for businesses traditional gateways won\u2019t touch, built for risk-aware verticals, faster settlement, and permissionless prefunding.",
+   "socials": [
+    {
+     "id": 2113,
+     "createdAt": "2026-10-21T11:17:37.527Z",
+     "updatedAt": "2026-10-21T11:17:37.527Z",
+     "type": "x",
+     "value": "https://x.com/crediblefin",
+     "slug": "credible"
+    },
+    {
+     "id": 2114,
+     "createdAt": "2026-10-21T11:17:37.527Z",
+     "updatedAt": "2026-10-21T11:17:37.527Z",
+     "type": "telegram",
+     "value": "https://t.me/crediblefinance",
+     "slug": "credible"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-07-17T18:59:59.000Z",
+   "isAccelerated": false
+  },
+  "token": {
+   "publicKey": "CREDBHvVqREBCAxMihzr8D1nepHMr2gmQoZWpmgGmeta",
+   "name": "Credible Finance",
+   "symbol": "CRED",
+   "totalSupply": "22663332.250366",
+   "coingeckoId": "credible-finance",
+   "usdPrice": "0.6446696077905286",
+   "holders": "1985"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 44.12,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 12.8,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 20,
+     "color": "#52D29C"
+    },
+    {
+     "name": "Additional Allocation Vault",
+     "value": 23.08,
+     "color": "#F6C64E"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.4",
+   "unixTimestampStarted": 1783962001,
+   "secondsForLaunch": 345600,
+   "totalSupply": "22663332.250366",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 790,
+    "transactionCount": 1019,
+    "contributedQuote": "32775016"
+   },
+   "totalContributors": 790,
+   "totalTransactions": 1019,
+   "totalQuoteAmount": "32775016",
+   "averageContribution": "41487.36202531645569620253",
+   "medianContribution": "5000",
+   "committedAmount": "32775016",
+   "minimumRaiseAmount": "2000000",
+   "fundsAccepted": "4000000"
+  },
+  "treasury": {
+   "nav": "2812821.53849929",
+   "monthlyAllowance": "250000.00000000"
+  }
+ },
+ "defi-drones": {
+  "slug": "defi-drones",
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.001",
+   "unixTimestampStarted": 1795275025,
+   "secondsForLaunch": 259200,
+   "totalSupply": "25800000",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 20,
+    "transactionCount": 24,
+    "contributedQuote": "11598.54"
+   },
+   "totalContributors": 20,
+   "totalTransactions": 24,
+   "totalQuoteAmount": "11598.54",
+   "averageContribution": "579.927",
+   "medianContribution": "369.525",
+   "committedAmount": "11598.54",
+   "minimumRaiseAmount": "10000",
+   "fundsAccepted": "10000"
+  }
+ },
+ "drawup": {
+  "slug": "drawup",
+  "mkt": {
+   "baseMint": "2HPNEWcxDDnLhdSmfsNPf6TC1byJXPNj6mczqY5ymeta",
+   "totalSupply": "25799865.227219",
+   "decimals": 6,
+   "tokenSymbol": "DRAWUP",
+   "tokenPrice": "0.0032257936476869494",
+   "tokenPriceUSDChange24h": "-18.913181406781464703",
+   "volumeChanged24h": "954.60276515811967",
+   "circulatingSupply": "12899865.227219",
+   "icoPrice": 0.002,
+   "projectDescription": "DRAWUP is a gacha for prop-firm trading challenges: pay for a draw, get a challenge for a random account size, pass it to trade a funded account.",
+   "projectSubDescription": "DRAWUP is a gacha for prop-firm trading challenges: pay for a draw, get a challenge for a random account size, pass it to trade a funded account. ",
+   "organizationDescription": "DRAWUP is a gacha for prop-firm trading challenges: pay for a draw, get a challenge for a random account size, pass it to trade a funded account."
+  },
+  "org": {
+   "name": "DRAWUP",
+   "slug": "drawup",
+   "url": "https://drawup.xyz",
+   "description": "DRAWUP is a gacha for prop-firm trading challenges: pay for a draw, get a challenge for a random account size, pass it to trade a funded account.",
+   "socials": [
+    {
+     "id": 2090,
+     "createdAt": "2026-10-16T18:42:06.974Z",
+     "updatedAt": "2026-10-20T13:11:03.218Z",
+     "type": "demo",
+     "value": "https://drawup.xyz",
+     "slug": "drawup"
+    },
+    {
+     "id": 2091,
+     "createdAt": "2026-10-16T18:42:06.974Z",
+     "updatedAt": "2026-10-20T13:11:03.218Z",
+     "type": "contact",
+     "value": "https://x.com/Xrisborg",
+     "slug": "drawup"
+    },
+    {
+     "id": 2092,
+     "createdAt": "2026-10-16T18:42:06.974Z",
+     "updatedAt": "2026-10-20T13:11:03.218Z",
+     "type": "x",
+     "value": "https://x.com/DRAWUPxyz",
+     "slug": "drawup"
+    },
+    {
+     "id": 2093,
+     "createdAt": "2026-10-16T18:42:06.974Z",
+     "updatedAt": "2026-10-20T13:11:03.218Z",
+     "type": "telegram",
+     "value": "https://t.me/sparkdotfun/12644",
+     "slug": "drawup"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-10-20T13:01:42.000Z",
+   "isAccelerated": true
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.002",
+   "unixTimestampStarted": 1792414830,
+   "secondsForLaunch": 86400,
+   "totalSupply": "25799865.227219",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 28,
+    "transactionCount": 47,
+    "contributedQuote": "348005.63"
+   },
+   "totalContributors": 28,
+   "totalTransactions": 47,
+   "totalQuoteAmount": "348005.63",
+   "averageContribution": "12428.7725",
+   "medianContribution": "3343.5",
+   "committedAmount": "348005.63",
+   "minimumRaiseAmount": "20000",
+   "fundsAccepted": "20000"
+  },
+  "treasury": {
+   "nav": "17550.52504837",
+   "monthlyAllowance": "2000.00000000"
+  }
+ },
+ "final": {
+  "slug": "final",
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 50.4,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 14.61,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 34.99,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.005085771",
+   "unixTimestampStarted": 1793923224,
+   "secondsForLaunch": 345600,
+   "totalSupply": "19841991.317514",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 54,
+    "transactionCount": 71,
+    "contributedQuote": "50857.71"
+   },
+   "totalContributors": 54,
+   "totalTransactions": 71,
+   "totalQuoteAmount": "50857.71",
+   "averageContribution": "941.80944444444444444444",
+   "medianContribution": "100",
+   "committedAmount": "50857.71",
+   "minimumRaiseAmount": "50000",
+   "fundsAccepted": "50857.71"
+  }
+ },
+ "futardio-cult": {
+  "slug": "futardio-cult",
+  "mkt": {
+   "baseMint": "Cbjr1Nvcay3QWDriyRKtokJ7V4PMknesGxeK8z7Zmeta",
+   "totalSupply": "26799828.677715",
+   "decimals": 6,
+   "tokenSymbol": "FUTARDIO",
+   "tokenPrice": "0.005784642816982198",
+   "tokenPriceUSDChange24h": "-1.33452554963010041",
+   "volumeChanged24h": "481.95834087477482",
+   "circulatingSupply": "26299162.092961",
+   "icoPrice": 0.005,
+   "projectDescription": "The first futarchy governed meme coin.\nWe will make tokens great again\n",
+   "projectSubDescription": "The first futarchy governed meme coin.\nWe will make tokens great again\n",
+   "organizationDescription": "The first futarchy governed meme coin.\nWe will make tokens great again\n"
+  },
+  "org": {
+   "name": "Futardio cult",
+   "slug": "futardio-cult",
+   "url": "",
+   "description": "The first futarchy governed meme coin.\nWe will make tokens great again\n",
+   "socials": [
+    {
+     "id": 981,
+     "createdAt": "2026-03-12T09:57:37.560Z",
+     "updatedAt": "2026-03-12T09:57:37.560Z",
+     "type": "x",
+     "value": "",
+     "slug": "futardio-cult"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-03-04T19:56:31.954Z",
+   "isAccelerated": true
+  },
+  "token": {
+   "publicKey": "Cbjr1Nvcay3QWDriyRKtokJ7V4PMknesGxeK8z7Zmeta",
+   "name": "Futardio cult",
+   "symbol": "FUTARDIO",
+   "totalSupply": "26799828.677715",
+   "coingeckoId": "futardio-cult",
+   "usdPrice": "0.005784642816982198",
+   "holders": "407"
+  },
+  "ico": {
+   "icoPrice": "0.005",
+   "unixTimestampStarted": 1772564006,
+   "secondsForLaunch": 86400,
+   "totalSupply": "26799828.677715",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 725,
+    "transactionCount": 1050,
+    "contributedQuote": "11402898"
+   },
+   "totalContributors": 725,
+   "totalTransactions": 1050,
+   "totalQuoteAmount": "11402898",
+   "averageContribution": "15728.13517241379310344828",
+   "medianContribution": "630",
+   "committedAmount": "11402898",
+   "minimumRaiseAmount": "50000",
+   "fundsAccepted": "50000"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 74.63,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 21.64,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 3.73,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "treasury": {
+   "nav": "32603.91548510",
+   "monthlyAllowance": "50.00000000"
+  }
+ },
+ "gesim": {
+  "slug": "gesim",
+  "mkt": {
+   "baseMint": "DwCBrWrAGokHmysLL2XbY7TCZpbRH9QUAZxHnyWxmeta",
+   "totalSupply": "25797778.756147",
+   "decimals": 6,
+   "tokenSymbol": "GSIM",
+   "tokenPrice": "0.001601587849725993",
+   "tokenPriceUSDChange24h": "-0.407499456000961738",
+   "volumeChanged24h": "9.431152643235055",
+   "circulatingSupply": "12897778.756147",
+   "icoPrice": 0.0028,
+   "projectDescription": "Private Mobile Data for On-Chain Lives & Journalists",
+   "projectSubDescription": "GeSIM is the privacy layer for on-chain lives & Journalist. Permissionless mobile data no ID, no KYC, 180+ countries - expanding from telecom into finance. Own your signal, your money, your stack",
+   "organizationDescription": "Private Mobile Data for On-Chain Lives & Journalists"
+  },
+  "org": {
+   "name": "GeSIM",
+   "slug": "gesim",
+   "url": "https://gesim.xyz/",
+   "description": "Private Mobile Data for On-Chain Lives & Journalists",
+   "socials": [
+    {
+     "id": 1917,
+     "createdAt": "2026-06-02T13:15:57.878Z",
+     "updatedAt": "2026-06-02T22:00:25.580Z",
+     "type": "x",
+     "value": "https://x.com/GeSIMxyz",
+     "slug": "gesim"
+    },
+    {
+     "id": 1918,
+     "createdAt": "2026-06-02T13:15:57.878Z",
+     "updatedAt": "2026-06-02T22:00:25.580Z",
+     "type": "website",
+     "value": "https://gesim.xyz/",
+     "slug": "gesim"
+    },
+    {
+     "id": 1919,
+     "createdAt": "2026-06-02T13:15:57.878Z",
+     "updatedAt": "2026-06-02T22:00:25.580Z",
+     "type": "blog",
+     "value": "https://www.gesim.xyz/blog",
+     "slug": "gesim"
+    },
+    {
+     "id": 1920,
+     "createdAt": "2026-06-02T13:15:57.878Z",
+     "updatedAt": "2026-06-02T22:00:25.580Z",
+     "type": "linkedin",
+     "value": "https://www.linkedin.com/company/gesim-xyz/",
+     "slug": "gesim"
+    },
+    {
+     "id": 1921,
+     "createdAt": "2026-06-02T13:15:57.878Z",
+     "updatedAt": "2026-06-02T22:00:25.580Z",
+     "type": "telegram",
+     "value": "https://t.me/gesimxyz",
+     "slug": "gesim"
+    },
+    {
+     "id": 1922,
+     "createdAt": "2026-06-02T13:15:57.878Z",
+     "updatedAt": "2026-06-02T22:00:25.580Z",
+     "type": "docs",
+     "value": "https://gesim.gitbook.io/gesim",
+     "slug": "gesim"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-06-09T22:02:31.000Z",
+   "isAccelerated": true
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.0028",
+   "unixTimestampStarted": 1780437612,
+   "secondsForLaunch": 604800,
+   "totalSupply": "25797778.756147",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 47,
+    "transactionCount": 65,
+    "contributedQuote": "200500"
+   },
+   "totalContributors": 47,
+   "totalTransactions": 65,
+   "totalQuoteAmount": "200500",
+   "averageContribution": "4265.95744680851063829787",
+   "medianContribution": "500",
+   "committedAmount": "200500",
+   "minimumRaiseAmount": "28000",
+   "fundsAccepted": "28000"
+  },
+  "treasury": {
+   "nav": "9047.22410387",
+   "monthlyAllowance": "4600.00000000"
+  }
+ },
+ "hivebits": {
+  "slug": "hivebits",
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 77.52,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 22.48,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 0,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.014",
+   "unixTimestampStarted": 1788796802,
+   "secondsForLaunch": 604800,
+   "totalSupply": "12899173.271227",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 150,
+    "transactionCount": 186,
+    "contributedQuote": "242675"
+   },
+   "totalContributors": 150,
+   "totalTransactions": 186,
+   "totalQuoteAmount": "242675",
+   "averageContribution": "1617.83333333333333333333",
+   "medianContribution": "138",
+   "committedAmount": "242675",
+   "minimumRaiseAmount": "140000",
+   "fundsAccepted": "140000"
+  },
+  "treasury": {
+   "nav": "101111.13245637",
+   "monthlyAllowance": "10000.00000000"
+  },
+  "mkt": {
+   "baseMint": "CMFmrTNfNEYNnauug1mi2LMkghaVT3Sx6CxJ8xLcmeta",
+   "tokenSymbol": "NECTAR",
+   "tokenPrice": "0.006484623978786278",
+   "decimals": 6,
+   "priceChange24h": {
+    "pct": "0",
+    "deltaUsd": "0"
+   },
+   "priceChange7d": {
+    "pct": "-14.220758834771987189",
+    "deltaUsd": "-0.001075041845600758"
+   },
+   "liquidity": {
+    "usd": "43941.633845690209965552621284",
+    "poolCount": 3
+   },
+   "volume24h": {
+    "usd": "0",
+    "changePct": "-100"
+   },
+   "marketCap": {
+    "usd": "83646.281816493659056081823106",
+    "circulatingSupply": "12899172.271227000000000000"
+   },
+   "fdv": {
+    "usd": "83646.288301117637842359823106",
+    "totalSupply": "12899173.271227000000000000",
+    "maxSupply": null
+   },
+   "icoReturn": {
+    "pct": "-53.681257294383728571",
+    "icoPrice": "0.014"
+   },
+   "nav": {
+    "usd": "101111.13245637",
+    "adjustedSupply": "9068569.461449000000000000",
+    "navPerAdjustedSupplyUsd": "0.011149623199799828",
+    "navPerAdjustedShareUsd": "0.011149623199799828",
+    "snapshotAt": "2026-12-02T02:00:10.517Z"
+   },
+   "premiumDiscountPct": "-41.839971965127052522",
+   "discount": {
+    "pct": "-41.839971965127052522"
+   }
+  },
+  "org": {
+   "name": "HiveBits",
+   "slug": "hivebits",
+   "url": "https://hivebits.io",
+   "description": "Democratizing beekeeping through Web3 technology and sustainable innovation.",
+   "socials": [
+    {
+     "id": 2115,
+     "createdAt": "2026-10-23T02:46:37.121Z",
+     "updatedAt": "2026-10-23T02:46:37.121Z",
+     "type": "x",
+     "value": "https://x.com/hivebits_io",
+     "slug": "hivebits"
+    },
+    {
+     "id": 2116,
+     "createdAt": "2026-10-23T02:46:37.121Z",
+     "updatedAt": "2026-10-23T02:46:37.121Z",
+     "type": "telegram",
+     "value": "https://t.me/+_Tgi-On3ACQzMmZk",
+     "slug": "hivebits"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-09-14T16:01:34.000Z",
+   "isAccelerated": true
+  }
+ },
+ "jurassic-finance": {
+  "slug": "jurassic-finance",
+  "mkt": {
+   "baseMint": "4K1m7gAMDKzrxQn68yuZAd767w57Fw7Ykw69dG3umeta",
+   "totalSupply": "37798398.517466",
+   "decimals": 6,
+   "tokenSymbol": "RAWR",
+   "tokenPrice": "0.030174997662300813",
+   "tokenPriceUSDChange24h": "-1.809195544801969055",
+   "volumeChanged24h": "17137.640088477418",
+   "circulatingSupply": "14861956.517466",
+   "icoPrice": 0.02,
+   "projectDescription": "Jurassic Finance: Tokenizing Museum-Grade Dinosaur Fossils on Solana",
+   "projectSubDescription": "Tokenized Dinosaurs",
+   "organizationDescription": "Jurassic Finance: Tokenizing Museum-Grade Dinosaur Fossils on Solana"
+  },
+  "org": {
+   "name": "Jurassic Finance",
+   "slug": "jurassic-finance",
+   "url": "https://jurassic.finance/",
+   "description": "Jurassic Finance: Tokenizing Museum-Grade Dinosaur Fossils on Solana",
+   "socials": [
+    {
+     "id": 1547,
+     "createdAt": "2026-05-05T16:18:45.970Z",
+     "updatedAt": "2026-05-08T12:00:23.731Z",
+     "type": "x",
+     "value": "https://x.com/JurassicFi",
+     "slug": "jurassic-finance"
+    },
+    {
+     "id": 1548,
+     "createdAt": "2026-05-05T16:18:45.970Z",
+     "updatedAt": "2026-05-08T12:00:23.731Z",
+     "type": "website",
+     "value": "https://jurassic.finance/",
+     "slug": "jurassic-finance"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-05-15T12:07:43.730Z",
+   "isAccelerated": true
+  },
+  "token": {
+   "publicKey": "4K1m7gAMDKzrxQn68yuZAd767w57Fw7Ykw69dG3umeta",
+   "name": "Jurassic",
+   "symbol": "RAWR",
+   "totalSupply": "37798398.517466",
+   "coingeckoId": "jurassic-finance",
+   "usdPrice": "0.030174997662300813",
+   "holders": "1604"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "treasury": {
+   "nav": "280489.95299635",
+   "monthlyAllowance": "8000.00000000"
+  },
+  "ico": {
+   "icoPrice": "0.02",
+   "unixTimestampStarted": 1778241609,
+   "secondsForLaunch": 604800,
+   "totalSupply": "37798398.517466",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 906,
+    "transactionCount": 1184,
+    "contributedQuote": "15287173.3"
+   },
+   "totalContributors": 906,
+   "totalTransactions": 1184,
+   "totalQuoteAmount": "15287173.3",
+   "averageContribution": "16873.2597130242825607064",
+   "medianContribution": "549",
+   "committedAmount": "15287173.3",
+   "minimumRaiseAmount": "200000",
+   "fundsAccepted": "200000"
+  }
+ },
+ "kimia": {
+  "slug": "kimia",
+  "mkt": {
+   "baseMint": "BGLJaGukwopAFUaVC9iJNqMYEeKwRf3LK65NttPVmeta",
+   "totalSupply": "25799979.293487",
+   "decimals": 6,
+   "tokenSymbol": "KIMIA",
+   "tokenPrice": "0.002838403532391156",
+   "tokenPriceUSDChange24h": "0",
+   "volumeChanged24h": "0",
+   "circulatingSupply": "12899979.293487",
+   "icoPrice": 0.006,
+   "projectDescription": "Kimia is a Solana native fixed income protocol. It combines an onchain perpetual futures exchange, a delta neutral yield vault, and a tokenization layer that splits yield-bearing positions into Principal (PT) and Yield (YT) tokens, so traders can lock fixed rates, speculate on funding, or earn passively.",
+   "projectSubDescription": "Market-neutral yield on Solana, built on the network's first perps exchange with a true funding rate.",
+   "organizationDescription": "Kimia is a Solana native fixed income protocol. It combines an onchain perpetual futures exchange, a delta neutral yield vault, and a tokenization layer that splits yield-bearing positions into Principal (PT) and Yield (YT) tokens, so traders can lock fixed rates, speculate on funding, or earn passively."
+  },
+  "org": {
+   "name": "Kimia",
+   "slug": "kimia",
+   "url": "https://kimia.live/",
+   "description": "Kimia is a Solana native fixed income protocol. It combines an onchain perpetual futures exchange, a delta neutral yield vault, and a tokenization layer that splits yield-bearing positions into Principal (PT) and Yield (YT) tokens, so traders can lock fixed rates, speculate on funding, or earn passively.",
+   "socials": [
+    {
+     "id": 2098,
+     "createdAt": "2026-10-18T05:40:04.544Z",
+     "updatedAt": "2026-10-18T05:40:04.544Z",
+     "type": "x",
+     "value": "https://x.com/KimiaProtocol",
+     "slug": "kimia"
+    },
+    {
+     "id": 2099,
+     "createdAt": "2026-10-18T05:40:04.544Z",
+     "updatedAt": "2026-10-18T05:40:04.544Z",
+     "type": "telegram",
+     "value": "https://t.me/kimiadotchat",
+     "slug": "kimia"
+    },
+    {
+     "id": 2100,
+     "createdAt": "2026-10-18T05:40:04.544Z",
+     "updatedAt": "2026-10-18T05:40:04.544Z",
+     "type": "docs",
+     "value": "https://docs.kimia.live/introduction",
+     "slug": "kimia"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-08-05T15:59:31.000Z",
+   "isAccelerated": true
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.006",
+   "unixTimestampStarted": 1785600001,
+   "secondsForLaunch": 345600,
+   "totalSupply": "25799979.293487",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 58,
+    "transactionCount": 63,
+    "contributedQuote": "727114"
+   },
+   "totalContributors": 58,
+   "totalTransactions": 63,
+   "totalQuoteAmount": "727114",
+   "averageContribution": "12536.44827586206896551724",
+   "medianContribution": "425",
+   "committedAmount": "727114",
+   "minimumRaiseAmount": "60000",
+   "fundsAccepted": "60000"
+  },
+  "treasury": {
+   "nav": "17836.28141587",
+   "monthlyAllowance": "9600.00000000"
+  }
+ },
+ "laso-finance": {
+  "slug": "laso-finance",
+  "mkt": {
+   "baseMint": "LASocYgQAo8GfypSjedNQgLft8y8DVGg1kSqR3smeta",
+   "totalSupply": "29999941.556072",
+   "decimals": 6,
+   "tokenSymbol": "LASO",
+   "tokenPrice": "0.08001907261459802",
+   "tokenPriceUSDChange24h": "0.010801080428827456",
+   "volumeChanged24h": "82.354384581234824",
+   "circulatingSupply": "12899941.556072",
+   "icoPrice": 0.1,
+   "projectDescription": "Spend your crypto privately. No ID upload. Privacy for humans. Frictionless for agents.",
+   "projectSubDescription": "Spend your crypto privately. No ID upload. Privacy for humans. Frictionless for agents.",
+   "organizationDescription": "Spend your crypto privately. No ID upload. Privacy for humans. Frictionless for agents."
+  },
+  "org": {
+   "name": "Laso Finance",
+   "slug": "laso-finance",
+   "url": "https://laso.finance",
+   "description": "Spend your crypto privately. No ID upload. Privacy for humans. Frictionless for agents.",
+   "socials": [],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-07-04T19:00:35.000Z",
+   "isAccelerated": false
+  },
+  "token": {
+   "publicKey": "LASocYgQAo8GfypSjedNQgLft8y8DVGg1kSqR3smeta",
+   "name": "Laso Finance",
+   "symbol": "LASO",
+   "totalSupply": "29999941.556072",
+   "coingeckoId": "laso-finance",
+   "usdPrice": "0.08001907261459802",
+   "holders": "423"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 33.33,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 9.67,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 57,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.1",
+   "unixTimestampStarted": 1782838823,
+   "secondsForLaunch": 345600,
+   "totalSupply": "29999941.556072",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 715,
+    "transactionCount": 938,
+    "contributedQuote": "25637316"
+   },
+   "totalContributors": 715,
+   "totalTransactions": 938,
+   "totalQuoteAmount": "25637316",
+   "averageContribution": "35856.38601398601398601399",
+   "medianContribution": "3121",
+   "committedAmount": "25637316",
+   "minimumRaiseAmount": "750000",
+   "fundsAccepted": "1000000"
+  },
+  "treasury": {
+   "nav": "752346.68424096",
+   "monthlyAllowance": "68333.00000000"
+  }
+ },
+ "lfown": {
+  "slug": "lfown",
+  "mkt": {
+   "baseMint": "5gDnzAC4EEFmTjFzFjHUXS7wx5Cdvi2NTKGZT61meta",
+   "totalSupply": "12899633.809214",
+   "decimals": 6,
+   "tokenSymbol": "LFOWN",
+   "tokenPrice": "0.0010675081808401217",
+   "tokenPriceUSDChange24h": "0",
+   "volumeChanged24h": "0",
+   "circulatingSupply": "12895402.59715",
+   "icoPrice": 0.001,
+   "projectDescription": "LFOwn is a memecoin launchpad where the pair asset is an ownership coin from MetaDAO instead of USDC, SOL or stocks.",
+   "projectSubDescription": "MemeCoin launcher paired with OwnershipCoins\nAn idea from Vibhu, funded before a team exists. Come take the lead. Powered by Spark.",
+   "organizationDescription": "LFOwn is a memecoin launchpad where the pair asset is an ownership coin from MetaDAO instead of USDC, SOL or stocks."
+  },
+  "org": {
+   "name": "LFOWN",
+   "slug": "lfown",
+   "url": "https://justspark.fun/ideas/memecoins-paired-with-ownership-coins",
+   "description": "LFOwn is a memecoin launchpad where the pair asset is an ownership coin from MetaDAO instead of USDC, SOL or stocks.",
+   "socials": [
+    {
+     "id": 1986,
+     "createdAt": "2026-09-07T10:32:44.217Z",
+     "updatedAt": "2026-09-08T10:34:20.468Z",
+     "type": "x",
+     "value": "https://x.com/JustSparkIdeas",
+     "slug": "lfown"
+    },
+    {
+     "id": 1987,
+     "createdAt": "2026-09-07T10:32:44.217Z",
+     "updatedAt": "2026-09-08T10:34:20.468Z",
+     "type": "telegram",
+     "value": "https://t.me/sparkdotfun/9868",
+     "slug": "lfown"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-09-08T10:34:09.000Z",
+   "isAccelerated": true
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 77.52,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 22.48,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 0,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.001",
+   "unixTimestampStarted": 1788777153,
+   "secondsForLaunch": 86400,
+   "totalSupply": "12899633.809214",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 28,
+    "transactionCount": 38,
+    "contributedQuote": "31727"
+   },
+   "totalContributors": 28,
+   "totalTransactions": 38,
+   "totalQuoteAmount": "31727",
+   "averageContribution": "1133.10714285714285714286",
+   "medianContribution": "240",
+   "committedAmount": "31727",
+   "minimumRaiseAmount": "10000",
+   "fundsAccepted": "10000"
+  },
+  "treasury": {
+   "nav": "12227.39215907",
+   "monthlyAllowance": "58.71000000"
+  }
+ },
+ "loyal": {
+  "slug": "loyal",
+  "mkt": {
+   "baseMint": "LYLikzBQtpa9ZgVrJsqYGQpR3cC1WMJrBHaXGrQmeta",
+   "totalSupply": "20571713.223714",
+   "decimals": 6,
+   "tokenSymbol": "LOYAL",
+   "tokenPrice": "0.06644475425479317",
+   "tokenPriceUSDChange24h": "0",
+   "volumeChanged24h": "0.3278312390105565",
+   "circulatingSupply": "2854735.357097",
+   "icoPrice": 0.25,
+   "projectDescription": "Permissionless private decentralized intelligence.",
+   "projectSubDescription": "Solana-based private decentralized intelligence protocol.",
+   "organizationDescription": "Permissionless private decentralized intelligence."
+  },
+  "org": {
+   "name": "Loyal",
+   "slug": "loyal",
+   "url": "https://askloyal.com/",
+   "description": "Permissionless private decentralized intelligence.",
+   "socials": [
+    {
+     "id": 1,
+     "createdAt": "2025-12-26T10:00:04.923Z",
+     "updatedAt": "2026-05-29T02:54:22.717Z",
+     "type": "discord",
+     "value": "https://discord.askloyal.com",
+     "slug": "loyal"
+    },
+    {
+     "id": 112,
+     "createdAt": "2025-12-26T10:18:51.845Z",
+     "updatedAt": "2026-06-07T00:00:10.056Z",
+     "type": "x",
+     "value": "https://x.com/loyal_hq",
+     "slug": "loyal"
+    },
+    {
+     "id": 113,
+     "createdAt": "2025-12-26T10:18:51.845Z",
+     "updatedAt": "2026-06-07T00:00:10.056Z",
+     "type": "website",
+     "value": "https://askloyal.com/",
+     "slug": "loyal"
+    },
+    {
+     "id": 115,
+     "createdAt": "2025-12-26T10:18:51.845Z",
+     "updatedAt": "2026-06-07T00:00:10.056Z",
+     "type": "telegram",
+     "value": "https://tg.askloyal.com",
+     "slug": "loyal"
+    },
+    {
+     "id": 116,
+     "createdAt": "2025-12-26T10:18:51.845Z",
+     "updatedAt": "2026-06-07T00:00:10.056Z",
+     "type": "github",
+     "value": "https://github.com/loyal-labs",
+     "slug": "loyal"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2025-10-23T00:12:19.887Z",
+   "isAccelerated": false
+  },
+  "token": {
+   "publicKey": "LYLikzBQtpa9ZgVrJsqYGQpR3cC1WMJrBHaXGrQmeta",
+   "name": "Loyal",
+   "symbol": "LOYAL",
+   "totalSupply": "20571713.223714",
+   "coingeckoId": "loyal",
+   "usdPrice": "0.06644475425479317",
+   "holders": "1323"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 47.67,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 13.83,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 38.5,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.25",
+   "unixTimestampStarted": 1760824807,
+   "secondsForLaunch": 345600,
+   "totalSupply": "20571713.223714",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 5058,
+    "transactionCount": 6304,
+    "contributedQuote": "75898233"
+   },
+   "totalContributors": 5058,
+   "totalTransactions": 6304,
+   "totalQuoteAmount": "75898233",
+   "averageContribution": "15005.58185053380782918149",
+   "medianContribution": "926",
+   "committedAmount": "75898233",
+   "minimumRaiseAmount": "500000",
+   "fundsAccepted": "2500000"
+  },
+  "treasury": {
+   "nav": "118491.24092555",
+   "monthlyAllowance": "60000.00000000"
+  }
+ },
+ "metadao": {
+  "slug": "metadao",
+  "supply_chart": [
+   [
+    {
+     "name": "DAO Treasury",
+     "value": 99,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Community Airdrop",
+     "value": 0.94,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Founder Airdrop",
+     "value": 0.06,
+     "color": "#F6C64E"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.024",
+   "unixTimestampStarted": 1707523200,
+   "secondsForLaunch": 0,
+   "totalSupply": "22684684.644192",
+   "icoSupply": 3100000,
+   "supplyAtIco": 999885000,
+   "note": {
+    "paragraphs": [
+     "META launched by airdrop in November 2023, with no ICO. Its first token sale is used as the ICO instead. That sale was approved in January 2024 and closed in February 2024. It offered 3,100 META against a $75,000 hard cap, or $24.19 each.",
+     "Figures are shown in today\u2019s META. The META token migration in August 2025 split each META into 1,000, so 3,100 META is 3.1M today and $24.19 is about $0.024. An earlier split proposal in January 2025 was rejected. Dollar amounts are not changed by the split.",
+     "At the sale the supply was about 1M META (1B today), almost all of it held by the DAO treasury. In March 2024 the DAO burned 979,000 treasury META, leaving 20,885 (20.9M today). ICO Valuation uses the supply at the sale, so it includes the treasury tokens that were later burned. This is why the price has risen much more than the valuation since the sale."
+    ],
+    "sources": [
+     {
+      "title": "Create Spot Market for META?",
+      "proposalPublicKey": "9ABv3Phb44BNF4VFteSi9qcWEyABdnRqkorNuNtzdh2b",
+      "result": "approved",
+      "endedAt": 1705536000
+     },
+     {
+      "title": "Execute Creation of Spot Market for META?",
+      "proposalPublicKey": "HyA2h16uPQBFjezKf77wThNGsEoesUjeQf9rFvfAy4tF",
+      "result": "approved",
+      "endedAt": 1707523200
+     },
+     {
+      "title": "Burn 99.3% of META in Treasury?",
+      "proposalPublicKey": "ELwCkHt1U9VBpUFJ7qGoVMatEwLSr1HYj9q9t8JQ1NcU",
+      "result": "approved",
+      "endedAt": 1709856000
+     },
+     {
+      "title": "Perform Token Split and Adopt Elastic Supply for META?",
+      "proposalPublicKey": "CBhieBvzo5miQBrdaM7vALpgNLt4Q5XYCDfNLaE2wXJA",
+      "result": "rejected",
+      "endedAt": 1738281600
+     },
+     {
+      "title": "Migrate META Token",
+      "proposalPublicKey": "4grb3pea8ZSqE3ghx76Fn43Q97mAh64XjgwL9AXaB3Pe",
+      "result": "approved",
+      "endedAt": 1754784000
+     }
+    ]
+   }
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "unavailable",
+    "completeness": "not_verified",
+    "contributorCount": null,
+    "transactionCount": null,
+    "contributedQuote": null
+   },
+   "totalContributors": 0,
+   "totalTransactions": 0,
+   "totalQuoteAmount": "0",
+   "averageContribution": "0",
+   "medianContribution": "0",
+   "committedAmount": "75000",
+   "minimumRaiseAmount": "75000",
+   "fundsAccepted": "75000"
+  },
+  "mkt": {
+   "baseMint": "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta",
+   "totalSupply": "22684684.644192",
+   "decimals": 6,
+   "tokenSymbol": "META",
+   "tokenPrice": "2.5285659521372232",
+   "tokenPriceUSDChange24h": "2.473068893882076609",
+   "volumeChanged24h": "133991.69598193087",
+   "circulatingSupply": "22117702.836101",
+   "icoPrice": 0.024,
+   "projectDescription": "A fundraising and governance platform for high-quality founders and their communities",
+   "projectSubDescription": "A fundraising and governance platform for high-quality founders and their communities.",
+   "organizationDescription": "A fundraising and governance platform for high-quality founders and their communities"
+  },
+  "org": {
+   "name": "MetaDAO",
+   "slug": "metadao",
+   "url": "https://metadao.fi",
+   "description": "A fundraising and governance platform for high-quality founders and their communities",
+   "socials": [
+    {
+     "id": 53,
+     "createdAt": "2025-12-26T10:18:45.265Z",
+     "updatedAt": "2026-06-07T00:00:14.223Z",
+     "type": "x",
+     "value": "https://x.com/MetaDAOProject",
+     "slug": "metadao"
+    },
+    {
+     "id": 54,
+     "createdAt": "2025-12-26T10:18:45.265Z",
+     "updatedAt": "2026-06-07T00:00:14.223Z",
+     "type": "github",
+     "value": "https://github.com/MetaDAOProject",
+     "slug": "metadao"
+    },
+    {
+     "id": 55,
+     "createdAt": "2025-12-26T10:18:45.265Z",
+     "updatedAt": "2026-06-07T00:00:14.223Z",
+     "type": "discord",
+     "value": "https://discord.gg/metadao",
+     "slug": "metadao"
+    },
+    {
+     "id": 56,
+     "createdAt": "2025-12-26T10:18:45.265Z",
+     "updatedAt": "2026-06-07T00:00:14.223Z",
+     "type": "website",
+     "value": "https://metadao.fi",
+     "slug": "metadao"
+    },
+    {
+     "id": 5,
+     "createdAt": "2025-12-26T10:00:04.923Z",
+     "updatedAt": "2026-05-29T02:54:22.717Z",
+     "type": "telegram",
+     "value": "https://t.co/bdFKTZ33nh",
+     "slug": "metadao"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-01-02T18:31:49.215Z",
+   "isAccelerated": false
+  },
+  "token": {
+   "publicKey": "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta",
+   "name": "MetaDAO",
+   "symbol": "META",
+   "totalSupply": "22684684.644192",
+   "coingeckoId": "meta-2-2",
+   "usdPrice": "2.5285659521372232",
+   "holders": "6781"
+  },
+  "treasury": {
+   "nav": "9648625.06086992",
+   "monthlyAllowance": "240000.00000000"
+  }
+ },
+ "mimikrew": {
+  "slug": "mimikrew",
+  "mkt": {
+   "baseMint": "5Xg5fq7PgLNafbgXYfpWNmPhYpkSMEAqb7SPeHNdmeta",
+   "totalSupply": "25800000",
+   "decimals": 6,
+   "tokenSymbol": "KREW",
+   "tokenPrice": "0.00232740602498003",
+   "tokenPriceUSDChange24h": "0",
+   "volumeChanged24h": "0",
+   "circulatingSupply": "12899953.175808",
+   "icoPrice": 0.002,
+   "projectDescription": "MimiKrew combines shared funding, live group reveals and proportional payouts, letting collectors enjoy Pok\u00e9mon gacha together through public Hunts or private Krews.",
+   "projectSubDescription": "First Collective Pokemon Gacha on Solana\nFund together. Rip together. Win together. Own together.",
+   "organizationDescription": "MimiKrew combines shared funding, live group reveals and proportional payouts, letting collectors enjoy Pok\u00e9mon gacha together through public Hunts or private Krews."
+  },
+  "org": {
+   "name": "MimiKrew",
+   "slug": "mimikrew",
+   "url": "https://mimikrew.xyz",
+   "description": "MimiKrew combines shared funding, live group reveals and proportional payouts, letting collectors enjoy Pok\u00e9mon gacha together through public Hunts or private Krews.",
+   "socials": [
+    {
+     "id": 2006,
+     "createdAt": "2026-10-14T02:23:36.674Z",
+     "updatedAt": "2026-10-14T06:20:11.293Z",
+     "type": "demo",
+     "value": "https://mimikrew.xyz",
+     "slug": "mimikrew"
+    },
+    {
+     "id": 2007,
+     "createdAt": "2026-10-14T02:23:36.674Z",
+     "updatedAt": "2026-10-14T06:20:11.293Z",
+     "type": "contact",
+     "value": "https://x.com/cryp_theo",
+     "slug": "mimikrew"
+    },
+    {
+     "id": 2008,
+     "createdAt": "2026-10-14T02:23:36.674Z",
+     "updatedAt": "2026-10-14T06:20:11.293Z",
+     "type": "x",
+     "value": "https://x.com/MimiKrew",
+     "slug": "mimikrew"
+    },
+    {
+     "id": 2009,
+     "createdAt": "2026-10-14T02:23:36.674Z",
+     "updatedAt": "2026-10-14T06:20:11.293Z",
+     "type": "telegram",
+     "value": "https://t.me/sparkdotfun/12250",
+     "slug": "mimikrew"
+    },
+    {
+     "id": 2010,
+     "createdAt": "2026-10-14T02:23:36.674Z",
+     "updatedAt": "2026-10-14T06:20:11.293Z",
+     "type": "other",
+     "value": "https://fairscale.xyz/business/mimikrew",
+     "slug": "mimikrew"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-10-13T16:20:51.000Z",
+   "isAccelerated": true
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.002",
+   "unixTimestampStarted": 1791823772,
+   "secondsForLaunch": 86400,
+   "totalSupply": "25800000",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 51,
+    "transactionCount": 61,
+    "contributedQuote": "354144.953719"
+   },
+   "totalContributors": 51,
+   "totalTransactions": 61,
+   "totalQuoteAmount": "354144.953719",
+   "averageContribution": "6944.01870037254901960784",
+   "medianContribution": "750",
+   "committedAmount": "354144.953719",
+   "minimumRaiseAmount": "20000",
+   "fundsAccepted": "20000"
+  },
+  "treasury": {
+   "nav": "16535.45210172",
+   "monthlyAllowance": "2000.00000000"
+  }
+ },
+ "mori-finance": {
+  "slug": "mori-finance",
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.025",
+   "unixTimestampStarted": 1794250810,
+   "secondsForLaunch": 345600,
+   "totalSupply": "25799993.321058",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 248,
+    "transactionCount": 298,
+    "contributedQuote": "7700010.170956"
+   },
+   "totalContributors": 248,
+   "totalTransactions": 298,
+   "totalQuoteAmount": "7700010.170956",
+   "averageContribution": "31048.42810869354838709677",
+   "medianContribution": "4000",
+   "committedAmount": "7700010.170956",
+   "minimumRaiseAmount": "250000",
+   "fundsAccepted": "250000"
+  }
+ },
+ "mtncapital": {
+  "slug": "mtncapital",
+  "mkt": {
+   "baseMint": "mtnc7NNSpAJuvYNmayXU63WhWZGgFzwQ2yeYWqemeta",
+   "totalSupply": "5490484.574273",
+   "decimals": 6,
+   "tokenSymbol": "MTN",
+   "tokenPrice": "0.5544481403825497",
+   "tokenPriceUSDChange24h": "0",
+   "volumeChanged24h": "0",
+   "circulatingSupply": null,
+   "icoPrice": 0.5758964,
+   "projectDescription": "The first-ever fund to be governed by futarchy.",
+   "projectSubDescription": "First futarchy-governed investment fund",
+   "organizationDescription": "The first-ever fund to be governed by futarchy."
+  },
+  "org": {
+   "name": "mtnCapital",
+   "slug": "mtncapital",
+   "url": "https://www.mtncapital.xyz/",
+   "description": "The first-ever fund to be governed by futarchy.",
+   "socials": [
+    {
+     "id": 90,
+     "createdAt": "2025-12-26T10:18:48.808Z",
+     "updatedAt": "2026-06-07T00:00:07.968Z",
+     "type": "x",
+     "value": "https://www.x.com/mtndao",
+     "slug": "mtncapital"
+    },
+    {
+     "id": 91,
+     "createdAt": "2025-12-26T10:18:48.808Z",
+     "updatedAt": "2026-06-07T00:00:07.968Z",
+     "type": "github",
+     "value": "https://github.com/mtnCapital",
+     "slug": "mtncapital"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.4",
+   "timestamp": "2025-04-09T13:01:57.771Z",
+   "isAccelerated": true
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 77.52,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 22.48,
+     "color": "#52B8D3"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.5758964",
+   "unixTimestampStarted": 1743598805,
+   "secondsForLaunch": 604800,
+   "totalSupply": "5490484.574273",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 1930,
+    "transactionCount": 2661,
+    "contributedQuote": "5758964"
+   },
+   "totalContributors": 1930,
+   "totalTransactions": 2661,
+   "totalQuoteAmount": "5758964",
+   "averageContribution": "2983.91917098445595854922",
+   "medianContribution": "500",
+   "committedAmount": "5758964",
+   "minimumRaiseAmount": "0",
+   "fundsAccepted": "5758964"
+  },
+  "treasury": {
+   "nav": null,
+   "monthlyAllowance": null
+  }
+ },
+ "omnipair": {
+  "slug": "omnipair",
+  "mkt": {
+   "baseMint": "omfgRBnxHsNJh6YeGbGAmWenNkenzsXyBXm3WDhmeta",
+   "totalSupply": "13799973.589734",
+   "decimals": 6,
+   "tokenSymbol": "OMFG",
+   "tokenPrice": "0.11105410727566853",
+   "tokenPriceUSDChange24h": "-0.079972337769340113",
+   "volumeChanged24h": "5874.0827041785284",
+   "circulatingSupply": "13606460.802318",
+   "icoPrice": 0.1118102,
+   "projectDescription": "Where every asset finds a market. Trade, Borrow, and Leverage any token\u2014without permission.",
+   "projectSubDescription": "Permissionless borrowing and leverage on Solana.",
+   "organizationDescription": "Where every asset finds a market. Trade, Borrow, and Leverage any token\u2014without permission."
+  },
+  "org": {
+   "name": "Omnipair",
+   "slug": "omnipair",
+   "url": "https://omnipair.fi",
+   "description": "Where every asset finds a market. Trade, Borrow, and Leverage any token\u2014without permission.",
+   "socials": [
+    {
+     "id": 4,
+     "createdAt": "2025-12-26T10:00:04.923Z",
+     "updatedAt": "2026-05-29T02:54:22.717Z",
+     "type": "discord",
+     "value": "https://t.co/GxTfMP19AC",
+     "slug": "omnipair"
+    },
+    {
+     "id": 45,
+     "createdAt": "2025-12-26T10:18:44.252Z",
+     "updatedAt": "2026-06-07T00:00:03.327Z",
+     "type": "x",
+     "value": "https://x.com/omnipair",
+     "slug": "omnipair"
+    },
+    {
+     "id": 46,
+     "createdAt": "2025-12-26T10:18:44.252Z",
+     "updatedAt": "2026-06-07T00:00:03.327Z",
+     "type": "website",
+     "value": "https://www.omnipair.fi/",
+     "slug": "omnipair"
+    },
+    {
+     "id": 47,
+     "createdAt": "2025-12-26T10:18:44.252Z",
+     "updatedAt": "2026-06-07T00:00:03.327Z",
+     "type": "github",
+     "value": "https://github.com/omnipair",
+     "slug": "omnipair"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-02-06T22:25:19.315Z",
+   "isAccelerated": false
+  },
+  "token": {
+   "publicKey": "omfgRBnxHsNJh6YeGbGAmWenNkenzsXyBXm3WDhmeta",
+   "name": "Omnipair",
+   "symbol": "OMFG",
+   "totalSupply": "13799973.589734",
+   "coingeckoId": "omnipair",
+   "usdPrice": "0.11105410727566853",
+   "holders": "1728"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 83.33,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 16.67,
+     "color": "#52B8D3"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.1118102",
+   "unixTimestampStarted": 1753113496,
+   "secondsForLaunch": 604800,
+   "totalSupply": "13799973.589734",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 322,
+    "transactionCount": 442,
+    "contributedQuote": "1118102"
+   },
+   "totalContributors": 322,
+   "totalTransactions": 442,
+   "totalQuoteAmount": "1118102",
+   "averageContribution": "3472.36645962732919254658",
+   "medianContribution": "1000",
+   "committedAmount": "1118102",
+   "minimumRaiseAmount": "300000",
+   "fundsAccepted": "1118102"
+  },
+  "treasury": {
+   "nav": "786182.43145179",
+   "monthlyAllowance": "50000.00000000"
+  }
+ },
+ "ordr.trade": {
+  "slug": "ordr.trade",
+  "mkt": {
+   "baseMint": "FgVcn25UXf4MoNf4coaz2o5xDGPK1goMbUBfyUgrmeta",
+   "totalSupply": "25799067.848764",
+   "decimals": 6,
+   "tokenSymbol": "ORDR",
+   "tokenPrice": "0.00546676410683327",
+   "tokenPriceUSDChange24h": "-23.265583684542603402",
+   "volumeChanged24h": "3096.3953923989611",
+   "circulatingSupply": "12899067.848764",
+   "icoPrice": 0.015,
+   "projectDescription": "A fully on chain order book exchange on Solana that gives market makers their own private accounts, cheap repricing, and protection from toxic arbitrage. The result: tighter spreads and better prices for everyone.",
+   "projectSubDescription": "A fully on chain order book exchange on Solana that gives market makers their own private accounts, cheap repricing, and protection from toxic arbitrage.",
+   "organizationDescription": "A fully on chain order book exchange on Solana that gives market makers their own private accounts, cheap repricing, and protection from toxic arbitrage. The result: tighter spreads and better prices for everyone."
+  },
+  "org": {
+   "name": "ordr.trade",
+   "slug": "ordr.trade",
+   "url": "https://ordrtrade.com",
+   "description": "A fully on chain order book exchange on Solana that gives market makers their own private accounts, cheap repricing, and protection from toxic arbitrage. The result: tighter spreads and better prices for everyone.",
+   "socials": [
+    {
+     "id": 1936,
+     "createdAt": "2026-07-26T09:01:45.588Z",
+     "updatedAt": "2026-07-31T16:03:30.293Z",
+     "type": "x",
+     "value": "https://x.com/ordrtrade",
+     "slug": "ordr.trade"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-07-31T16:02:59.000Z",
+   "isAccelerated": true
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.015",
+   "unixTimestampStarted": 1785168015,
+   "secondsForLaunch": 345600,
+   "totalSupply": "25799067.848764",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 293,
+    "transactionCount": 413,
+    "contributedQuote": "9286571"
+   },
+   "totalContributors": 293,
+   "totalTransactions": 413,
+   "totalQuoteAmount": "9286571",
+   "averageContribution": "31694.78156996587030716724",
+   "medianContribution": "4999",
+   "committedAmount": "9286571",
+   "minimumRaiseAmount": "150000",
+   "fundsAccepted": "150000"
+  },
+  "treasury": {
+   "nav": "63112.72644687",
+   "monthlyAllowance": "15000.00000000"
+  }
+ },
+ "orendal": {
+  "slug": "orendal",
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.002",
+   "unixTimestampStarted": 1792274308,
+   "secondsForLaunch": 604800,
+   "totalSupply": "25800000",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 19,
+    "transactionCount": 22,
+    "contributedQuote": "20000.43"
+   },
+   "totalContributors": 19,
+   "totalTransactions": 22,
+   "totalQuoteAmount": "20000.43",
+   "averageContribution": "1052.65421052631578947368",
+   "medianContribution": "509.04",
+   "committedAmount": "20000.43",
+   "minimumRaiseAmount": "20000",
+   "fundsAccepted": "20000"
+  }
+ },
+ "p2p-protocol": {
+  "slug": "p2p-protocol",
+  "mkt": {
+   "baseMint": "P2PXup1ZvMpCDkJn3PQxtBYgxeCSfH39SFeurGSmeta",
+   "totalSupply": "25799918.980002",
+   "decimals": 6,
+   "tokenSymbol": "P2P",
+   "tokenPrice": "0.38658837677458496",
+   "tokenPriceUSDChange24h": "2.001236941708085182",
+   "volumeChanged24h": "15078.624759517716",
+   "circulatingSupply": "11959123.512002",
+   "icoPrice": 0.6,
+   "projectDescription": "P2P Protocol is a non-custodial fiat-to-stablecoin on/off-ramp that matches users with merchants onchain.",
+   "projectSubDescription": "Decentralised Stablecoin On/Off Ramp for Emerging Markets",
+   "organizationDescription": "P2P Protocol is a non-custodial fiat-to-stablecoin on/off-ramp that matches users with merchants onchain."
+  },
+  "org": {
+   "name": "P2P Protocol",
+   "slug": "p2p-protocol",
+   "url": "https://p2p.foundation",
+   "description": "P2P Protocol is a non-custodial fiat-to-stablecoin on/off-ramp that matches users with merchants onchain.",
+   "socials": [
+    {
+     "id": 1895,
+     "createdAt": "2026-05-29T02:54:22.717Z",
+     "updatedAt": "2026-05-29T02:54:22.717Z",
+     "type": "x",
+     "value": "https://x.com/P2Pdotme",
+     "slug": "p2p-protocol"
+    },
+    {
+     "id": 1896,
+     "createdAt": "2026-05-29T02:54:22.717Z",
+     "updatedAt": "2026-05-29T02:54:22.717Z",
+     "type": "telegram",
+     "value": "https://t.me/P2Pdotme",
+     "slug": "p2p-protocol"
+    },
+    {
+     "id": 1897,
+     "createdAt": "2026-05-29T02:54:22.717Z",
+     "updatedAt": "2026-05-29T02:54:22.717Z",
+     "type": "github",
+     "value": "https://github.com/p2pdotme",
+     "slug": "p2p-protocol"
+    },
+    {
+     "id": 1898,
+     "createdAt": "2026-05-29T02:54:22.717Z",
+     "updatedAt": "2026-05-29T02:54:22.717Z",
+     "type": "discord",
+     "value": "https://discord.gg/p2pfoundation",
+     "slug": "p2p-protocol"
+    },
+    {
+     "id": 1899,
+     "createdAt": "2026-05-29T02:54:22.717Z",
+     "updatedAt": "2026-05-29T02:54:22.717Z",
+     "type": "fundraise_page",
+     "value": "https://www.metadao.fi/projects/p2p-protocol/fundraise",
+     "slug": "p2p-protocol"
+    },
+    {
+     "id": 1900,
+     "createdAt": "2026-05-29T02:54:22.717Z",
+     "updatedAt": "2026-05-29T02:54:22.717Z",
+     "type": "docs",
+     "value": "https://docs.p2p.foundation/",
+     "slug": "p2p-protocol"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-04-01T14:01:16.608Z",
+   "isAccelerated": false
+  },
+  "token": {
+   "publicKey": "P2PXup1ZvMpCDkJn3PQxtBYgxeCSfH39SFeurGSmeta",
+   "name": "P2P Protocol",
+   "symbol": "P2P",
+   "totalSupply": "25799918.980002",
+   "coingeckoId": "p2p-protocol",
+   "usdPrice": "0.38658837677458496",
+   "holders": "555"
+  },
+  "ico": {
+   "icoPrice": "0.6",
+   "unixTimestampStarted": 1774483204,
+   "secondsForLaunch": 518400,
+   "totalSupply": "25799918.980002",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 759,
+    "transactionCount": 949,
+    "contributedQuote": "7155515"
+   },
+   "totalContributors": 759,
+   "totalTransactions": 949,
+   "totalQuoteAmount": "7155515",
+   "averageContribution": "9427.55599472990777338603",
+   "medianContribution": "98",
+   "committedAmount": "7155515",
+   "minimumRaiseAmount": "6000000",
+   "fundsAccepted": "6000000"
+  },
+  "treasury": {
+   "nav": "3775713.12833714",
+   "monthlyAllowance": "175000.00000000"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 30,
+     "color": "#52D29C"
+    },
+    {
+     "name": "Investor",
+     "value": 20,
+     "color": "#F6C64E"
+    }
+   ]
+  ]
+ },
+ "paystream": {
+  "slug": "paystream",
+  "mkt": {
+   "baseMint": "PAYZP1W3UmdEsNLJwmH61TNqACYJTvhXy8SCN4Tmeta",
+   "totalSupply": "24749887.981095",
+   "decimals": 6,
+   "tokenSymbol": "PAYS",
+   "tokenPrice": "0.028100518716694074",
+   "tokenPriceUSDChange24h": "0",
+   "volumeChanged24h": "0.42373876985493297",
+   "circulatingSupply": "1466814.682024",
+   "icoPrice": 0.075,
+   "projectDescription": "Paystream is a Solana lending and liquidity protocol offering peer-to-peer matching and leveraged liquidity provisioning for optimized yields.",
+   "projectSubDescription": "Liquidity Optimizer For Solana",
+   "organizationDescription": "Paystream is a Solana lending and liquidity protocol offering peer-to-peer matching and leveraged liquidity provisioning for optimized yields."
+  },
+  "org": {
+   "name": "Paystream",
+   "slug": "paystream",
+   "url": "https://paystream.finance/",
+   "description": "Paystream is a Solana lending and liquidity protocol offering peer-to-peer matching and leveraged liquidity provisioning for optimized yields.",
+   "socials": [
+    {
+     "id": 3,
+     "createdAt": "2025-12-26T10:00:04.923Z",
+     "updatedAt": "2026-05-29T02:54:22.717Z",
+     "type": "discord",
+     "value": "https://discord.gg/SJjXC77nsj",
+     "slug": "paystream"
+    },
+    {
+     "id": 99,
+     "createdAt": "2025-12-26T10:18:50.326Z",
+     "updatedAt": "2026-06-07T00:00:09.543Z",
+     "type": "x",
+     "value": "https://x.com/paystreamlabs/",
+     "slug": "paystream"
+    },
+    {
+     "id": 100,
+     "createdAt": "2025-12-26T10:18:50.326Z",
+     "updatedAt": "2026-06-07T00:00:09.543Z",
+     "type": "website",
+     "value": "https://paystream.finance/",
+     "slug": "paystream"
+    },
+    {
+     "id": 102,
+     "createdAt": "2025-12-26T10:18:50.326Z",
+     "updatedAt": "2026-06-07T00:00:09.543Z",
+     "type": "telegram",
+     "value": "https://t.me/paystreamfi",
+     "slug": "paystream"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2025-10-27T18:01:26.940Z",
+   "isAccelerated": false
+  },
+  "token": {
+   "publicKey": "PAYZP1W3UmdEsNLJwmH61TNqACYJTvhXy8SCN4Tmeta",
+   "name": "Paystream",
+   "symbol": "PAYS",
+   "totalSupply": "24749887.981095",
+   "coingeckoId": "paystream",
+   "usdPrice": "0.028100518716694074",
+   "holders": "504"
+  },
+  "ico": {
+   "icoPrice": "0.075",
+   "unixTimestampStarted": 1761238801,
+   "secondsForLaunch": 345600,
+   "totalSupply": "24749887.981095",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 1837,
+    "transactionCount": 2173,
+    "contributedQuote": "6149247"
+   },
+   "totalContributors": 1837,
+   "totalTransactions": 2173,
+   "totalQuoteAmount": "6149247",
+   "averageContribution": "3347.43984757757212847033",
+   "medianContribution": "490",
+   "committedAmount": "6149247",
+   "minimumRaiseAmount": "550000",
+   "fundsAccepted": "750000"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 40.4,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.72,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 47.88,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "treasury": {
+   "nav": "38071.82520793",
+   "monthlyAllowance": null
+  }
+ },
+ "predict": {
+  "slug": "predict",
+  "mkt": {
+   "baseMint": "5FtV5gisCyCqJHsiCne4pX2r6d2YPRF9Kcfx2DKvmeta",
+   "totalSupply": "12897483.609499",
+   "decimals": 6,
+   "tokenSymbol": "PREDICT",
+   "tokenPrice": "0.0008556458056724491",
+   "tokenPriceUSDChange24h": "-8.307703482889585712",
+   "volumeChanged24h": "113.249921051706852",
+   "circulatingSupply": "12897482.609499",
+   "icoPrice": 0.001,
+   "projectDescription": "Most prediction market volume runs on order books, because generic AMMs are a poor fit for outcome tokens. Paradigm's pm-AMM fixes this: it is the AMM whose liquidity providers lose value at a uniform rate, whatever the price, and \u2014 in its dynamic form \u2014 whatever the time left. Predict is an open-source implementation of that paper on Solana.",
+   "projectSubDescription": "The open-source prediction-market AMM engine, live on Solana.\nA new Spark idea: the engine exists, the apps don't. Builders compete for the treasury, a decision market picks the winner.",
+   "organizationDescription": "Most prediction market volume runs on order books, because generic AMMs are a poor fit for outcome tokens. Paradigm's pm-AMM fixes this: it is the AMM whose liquidity providers lose value at a uniform rate, whatever the price, and \u2014 in its dynamic form \u2014 whatever the time left. Predict is an open-source implementation of that paper on Solana."
+  },
+  "org": {
+   "name": "PREDICT",
+   "slug": "predict",
+   "url": "https://predict-pm-amm.dev/",
+   "description": "Most prediction market volume runs on order books, because generic AMMs are a poor fit for outcome tokens. Paradigm's pm-AMM fixes this: it is the AMM whose liquidity providers lose value at a uniform rate, whatever the price, and \u2014 in its dynamic form \u2014 whatever the time left. Predict is an open-source implementation of that paper on Solana.",
+   "socials": [
+    {
+     "id": 2002,
+     "createdAt": "2026-09-21T16:08:27.891Z",
+     "updatedAt": "2026-09-22T16:54:52.912Z",
+     "type": "x",
+     "value": "https://x.com/Predict_PM_AMM",
+     "slug": "predict"
+    },
+    {
+     "id": 2003,
+     "createdAt": "2026-09-21T16:08:27.891Z",
+     "updatedAt": "2026-09-22T16:54:52.912Z",
+     "type": "telegram",
+     "value": "https://t.me/sparkdotfun/4496",
+     "slug": "predict"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-09-22T16:40:34.000Z",
+   "isAccelerated": true
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 77.52,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 22.48,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 0,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.001",
+   "unixTimestampStarted": 1790006899,
+   "secondsForLaunch": 86400,
+   "totalSupply": "12897483.609499",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 52,
+    "transactionCount": 66,
+    "contributedQuote": "163023"
+   },
+   "totalContributors": 52,
+   "totalTransactions": 66,
+   "totalQuoteAmount": "163023",
+   "averageContribution": "3135.05769230769230769231",
+   "medianContribution": "500",
+   "committedAmount": "163023",
+   "minimumRaiseAmount": "10000",
+   "fundsAccepted": "10000"
+  },
+  "treasury": {
+   "nav": "9936.00389337",
+   "monthlyAllowance": "1.00000000"
+  }
+ },
+ "ranger": {
+  "slug": "ranger",
+  "mkt": {
+   "baseMint": "RNGRtJMbCveqCp7AC6U95KmrdKecFckaJZiWbPGmeta",
+   "totalSupply": "4658906.740413",
+   "decimals": 6,
+   "tokenSymbol": "RNGR",
+   "tokenPrice": "0.020764963621112163",
+   "tokenPriceUSDChange24h": "0",
+   "volumeChanged24h": "10.490767829994002",
+   "circulatingSupply": "59439",
+   "icoPrice": 0.8,
+   "projectDescription": "Unlocking the Potential of the Markets",
+   "projectSubDescription": "Unlocking the Potential of the Markets",
+   "organizationDescription": "Unlocking the Potential of the Markets"
+  },
+  "org": {
+   "name": "Ranger",
+   "slug": "ranger",
+   "url": "https://ranger.finance/",
+   "description": "Unlocking the Potential of the Markets",
+   "socials": [
+    {
+     "id": 231,
+     "createdAt": "2026-01-09T13:42:50.840Z",
+     "updatedAt": "2026-06-07T00:00:04.357Z",
+     "type": "x",
+     "value": "https://x.com/ranger_finance",
+     "slug": "ranger"
+    },
+    {
+     "id": 232,
+     "createdAt": "2026-01-09T13:42:50.840Z",
+     "updatedAt": "2026-06-07T00:00:04.357Z",
+     "type": "telegram",
+     "value": "http://t.me/rangerfinancehq",
+     "slug": "ranger"
+    },
+    {
+     "id": 233,
+     "createdAt": "2026-01-09T13:42:50.840Z",
+     "updatedAt": "2026-05-29T02:54:22.717Z",
+     "type": "github",
+     "value": "https://github.com/ranger-finance",
+     "slug": "ranger"
+    },
+    {
+     "id": 235,
+     "createdAt": "2026-01-09T14:23:30.461Z",
+     "updatedAt": "2026-06-07T00:00:04.357Z",
+     "type": "website",
+     "value": "https://ranger.finance",
+     "slug": "ranger"
+    },
+    {
+     "id": 238,
+     "createdAt": "2026-01-09T14:23:30.461Z",
+     "updatedAt": "2026-06-07T00:00:04.357Z",
+     "type": "linkedin",
+     "value": "https://www.linkedin.com/company/rangerfinance/",
+     "slug": "ranger"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-01-10T18:17:40.399Z",
+   "isAccelerated": false
+  },
+  "token": {
+   "publicKey": "RNGRtJMbCveqCp7AC6U95KmrdKecFckaJZiWbPGmeta",
+   "name": "Ranger",
+   "symbol": "RNGR",
+   "totalSupply": "4658906.740413",
+   "coingeckoId": "ranger",
+   "usdPrice": "0.020764963621112163",
+   "holders": "2012"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 39.02,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.32,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 29.66,
+     "color": "#52D29C"
+    },
+    {
+     "name": "Investor",
+     "value": 20,
+     "color": "#F6C64E"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.8",
+   "unixTimestampStarted": 1767715203,
+   "secondsForLaunch": 0,
+   "totalSupply": "4658906.740413",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 8761,
+    "transactionCount": 10921,
+    "contributedQuote": "86398012.123099"
+   },
+   "totalContributors": 8761,
+   "totalTransactions": 10921,
+   "totalQuoteAmount": "86398012.123099",
+   "averageContribution": "9861.66101165380664307727",
+   "medianContribution": "500",
+   "committedAmount": "86398012.123099",
+   "minimumRaiseAmount": "6000000",
+   "fundsAccepted": "8000000"
+  },
+  "treasury": {
+   "nav": "5047258.88986878",
+   "monthlyAllowance": null
+  }
+ },
+ "rip-cars": {
+  "slug": "rip-cars",
+  "mkt": {
+   "baseMint": "CARSsxWPkpQWvfyRBwfGMGvysJBHdHGfE46X5MNgmeta",
+   "totalSupply": "38699547.990695",
+   "decimals": 6,
+   "tokenSymbol": "CARS",
+   "tokenPrice": "0.21393614501409927",
+   "tokenPriceUSDChange24h": "15.883223576922281473",
+   "volumeChanged24h": "292377.74410771841",
+   "circulatingSupply": "25799547.720695",
+   "icoPrice": 0.025,
+   "projectDescription": "Rip Cars is building the first Hot Wheels gacha platform where users open digital mystery packs backed by real inventory, instantly reveal a collectible, and choose to either hold it digitally, redeem the physical car, or instantly sell it back to the platform.",
+   "projectSubDescription": "The world\u2019s first Hot Wheels gacha platform",
+   "organizationDescription": "Rip Cars is building the first Hot Wheels gacha platform where users open digital mystery packs backed by real inventory, instantly reveal a collectible, and choose to either hold it digitally, redeem the physical car, or instantly sell it back to the platform."
+  },
+  "org": {
+   "name": "Rip Cars",
+   "slug": "rip-cars",
+   "url": "https://ripcars.io",
+   "description": "Rip Cars is building the first Hot Wheels gacha platform where users open digital mystery packs backed by real inventory, instantly reveal a collectible, and choose to either hold it digitally, redeem the physical car, or instantly sell it back to the platform.",
+   "socials": [
+    {
+     "id": 1935,
+     "createdAt": "2026-07-25T18:00:18.574Z",
+     "updatedAt": "2026-07-25T18:00:18.574Z",
+     "type": "website",
+     "value": "https://ripcars.io",
+     "slug": "rip-cars"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-07-25T17:59:45.000Z",
+   "isAccelerated": false
+  },
+  "token": {
+   "publicKey": "CARSsxWPkpQWvfyRBwfGMGvysJBHdHGfE46X5MNgmeta",
+   "name": "Rip Cars",
+   "symbol": "CARS",
+   "totalSupply": "38699547.990695",
+   "coingeckoId": "rip-cars",
+   "usdPrice": "0.21393614501409927",
+   "holders": "1292"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.025",
+   "unixTimestampStarted": 1784653170,
+   "secondsForLaunch": 345600,
+   "totalSupply": "38699548.349197",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 723,
+    "transactionCount": 931,
+    "contributedQuote": "31968872"
+   },
+   "totalContributors": 723,
+   "totalTransactions": 931,
+   "totalQuoteAmount": "31968872",
+   "averageContribution": "44216.97372060857538035961",
+   "medianContribution": "3000",
+   "committedAmount": "31968872",
+   "minimumRaiseAmount": "250000",
+   "fundsAccepted": "250000"
+  },
+  "treasury": {
+   "nav": "1498020.96223240",
+   "monthlyAllowance": "40000.00000000"
+  }
+ },
+ "solomon": {
+  "slug": "solomon",
+  "mkt": {
+   "baseMint": "SoLo9oxzLDpcq1dpqAgMwgce5WqkRDtNXK7EPnbmeta",
+   "totalSupply": "25799933.938836",
+   "decimals": 6,
+   "tokenSymbol": "SOLO",
+   "tokenPrice": "0.48855797789353933",
+   "tokenPriceUSDChange24h": "0.070274949339373158",
+   "volumeChanged24h": "9211.905660190358",
+   "circulatingSupply": "10524274.451607",
+   "icoPrice": 0.8,
+   "projectDescription": "Solomon builds infrastructure for productive dollars and programmable asset economics. USDv is Solomon's liquid, reserve-backed onchain dollar. Eligible holders can earn while continuing to hold and use the same asset. SOLO is the ownership asset of Solomon. If Solomon creates durable value, SOLO is the asset through which that value is intended to be reflected.",
+   "projectSubDescription": "The composable dollar that always earns",
+   "organizationDescription": "Solomon builds infrastructure for productive dollars and programmable asset economics. USDv is Solomon's liquid, reserve-backed onchain dollar. Eligible holders can earn while continuing to hold and use the same asset. SOLO is the ownership asset of Solomon. If Solomon creates durable value, SOLO is the asset through which that value is intended to be reflected."
+  },
+  "org": {
+   "name": "Solomon",
+   "slug": "solomon",
+   "url": "https://solomonlabs.org/",
+   "description": "Solomon builds infrastructure for productive dollars and programmable asset economics. USDv is Solomon's liquid, reserve-backed onchain dollar. Eligible holders can earn while continuing to hold and use the same asset. SOLO is the ownership asset of Solomon. If Solomon creates durable value, SOLO is the asset through which that value is intended to be reflected.",
+   "socials": [
+    {
+     "id": 117,
+     "createdAt": "2025-12-26T10:18:52.352Z",
+     "updatedAt": "2026-06-07T00:00:11.635Z",
+     "type": "x",
+     "value": "https://x.com/solomon_labs",
+     "slug": "solomon"
+    },
+    {
+     "id": 118,
+     "createdAt": "2025-12-26T10:18:52.352Z",
+     "updatedAt": "2026-06-07T00:00:11.635Z",
+     "type": "website",
+     "value": "https://solomonlabs.org",
+     "slug": "solomon"
+    },
+    {
+     "id": 120,
+     "createdAt": "2025-12-26T10:18:52.352Z",
+     "updatedAt": "2026-06-07T00:00:11.635Z",
+     "type": "blog",
+     "value": "https://blog.solomonlabs.org",
+     "slug": "solomon"
+    },
+    {
+     "id": 121,
+     "createdAt": "2025-12-26T10:18:52.352Z",
+     "updatedAt": "2026-06-07T00:00:11.635Z",
+     "type": "telegram",
+     "value": "https://t.me/solomonlabs/1",
+     "slug": "solomon"
+    },
+    {
+     "id": 122,
+     "createdAt": "2025-12-26T10:18:52.352Z",
+     "updatedAt": "2026-06-07T00:00:11.635Z",
+     "type": "linkedin",
+     "value": "https://www.linkedin.com/company/solomon-labs-org/",
+     "slug": "solomon"
+    },
+    {
+     "id": 123,
+     "createdAt": "2025-12-26T10:18:52.352Z",
+     "updatedAt": "2026-06-07T00:00:11.635Z",
+     "type": "discord",
+     "value": " https://discord.gg/solomonlabs",
+     "slug": "solomon"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2025-11-18T19:34:39.780Z",
+   "isAccelerated": false
+  },
+  "token": {
+   "publicKey": "SoLo9oxzLDpcq1dpqAgMwgce5WqkRDtNXK7EPnbmeta",
+   "name": "Solomon",
+   "symbol": "SOLO",
+   "totalSupply": "25799933.938836",
+   "coingeckoId": "solomon",
+   "usdPrice": "0.48855797789353933",
+   "holders": "3064"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.8",
+   "unixTimestampStarted": 1763145002,
+   "secondsForLaunch": 345600,
+   "totalSupply": "25799933.938836",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 6604,
+    "transactionCount": 8844,
+    "contributedQuote": "102932673.07806"
+   },
+   "totalContributors": 6604,
+   "totalTransactions": 8844,
+   "totalQuoteAmount": "102932673.07806",
+   "averageContribution": "15586.41324622350090854028",
+   "medianContribution": "900",
+   "committedAmount": "102932673.07806",
+   "minimumRaiseAmount": "2000000",
+   "fundsAccepted": "8000000"
+  },
+  "treasury": {
+   "nav": "4864989.49968506",
+   "monthlyAllowance": "100000.00000000"
+  }
+ },
+ "superclaw": {
+  "slug": "superclaw",
+  "mkt": {
+   "baseMint": "5TbDn1dFEcUTJp69Fxnu5wbwNec6LmoK42Sr5mmNmeta",
+   "totalSupply": "14899606.088034",
+   "decimals": 6,
+   "tokenSymbol": "SUPER",
+   "tokenPrice": "0.00038475687015503195",
+   "tokenPriceUSDChange24h": "0",
+   "volumeChanged24h": "0",
+   "circulatingSupply": "12899606.088034",
+   "icoPrice": 0.005,
+   "projectDescription": "Infra for autonomous, self-improving AI agents",
+   "projectSubDescription": "Infra for autonomous, self-improving AI agents",
+   "organizationDescription": "Infra for autonomous, self-improving AI agents"
+  },
+  "org": {
+   "name": "Superclaw",
+   "slug": "superclaw",
+   "url": "https://superclaw.org/",
+   "description": "Infra for autonomous, self-improving AI agents",
+   "socials": [
+    {
+     "id": 833,
+     "createdAt": "2026-03-10T07:21:27.313Z",
+     "updatedAt": "2026-06-07T00:00:12.146Z",
+     "type": "x",
+     "value": "https://x.com/tridashgame",
+     "slug": "superclaw"
+    },
+    {
+     "id": 834,
+     "createdAt": "2026-03-10T07:21:27.313Z",
+     "updatedAt": "2026-06-07T00:00:12.146Z",
+     "type": "telegram",
+     "value": "https://t.me/tridashgame",
+     "slug": "superclaw"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-03-05T16:19:28.098Z",
+   "isAccelerated": true
+  },
+  "token": {
+   "publicKey": "5TbDn1dFEcUTJp69Fxnu5wbwNec6LmoK42Sr5mmNmeta",
+   "name": "Superclaw",
+   "symbol": "SUPER",
+   "totalSupply": "14899606.088034",
+   "coingeckoId": "superclaw",
+   "usdPrice": "0.00038475687015503195",
+   "holders": "181"
+  },
+  "ico": {
+   "icoPrice": "0.005",
+   "unixTimestampStarted": 1772639427,
+   "secondsForLaunch": 86400,
+   "totalSupply": "14899606.088034",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 290,
+    "transactionCount": 395,
+    "contributedQuote": "5950859"
+   },
+   "totalContributors": 290,
+   "totalTransactions": 395,
+   "totalQuoteAmount": "5950859",
+   "averageContribution": "20520.20344827586206896552",
+   "medianContribution": "1000",
+   "committedAmount": "5950859",
+   "minimumRaiseAmount": "50000",
+   "fundsAccepted": "50000"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 67.12,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 19.46,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 13.42,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "treasury": {
+   "nav": "2784.67601387",
+   "monthlyAllowance": "5000.00000000"
+  }
+ },
+ "the-inner-table": {
+  "slug": "the-inner-table",
+  "mkt": {
+   "baseMint": "GYYCX5q47qDU7ctwCjZv7KKgW2L3788f4vtdR3Kjmeta",
+   "totalSupply": "25800000",
+   "decimals": 6,
+   "tokenSymbol": "POKER",
+   "tokenPrice": "0.006966715328680833",
+   "tokenPriceUSDChange24h": "-3.090151335071714812",
+   "volumeChanged24h": "350.81712375691336",
+   "circulatingSupply": "12900000",
+   "icoPrice": 0.015945435,
+   "projectDescription": "The Inner Table is building India\u2019s next generation of poker studios: spaces and content that treat poker as a game of intelligence, for students, young professionals and anyone who wants to sharpen how they think.",
+   "projectSubDescription": "We're a poker and entertainment brand building physical and online poker studios across India. ",
+   "organizationDescription": "The Inner Table is building India\u2019s next generation of poker studios: spaces and content that treat poker as a game of intelligence, for students, young professionals and anyone who wants to sharpen how they think."
+  },
+  "org": {
+   "name": "The Inner Table",
+   "slug": "the-inner-table",
+   "url": "https://theinnertable.studio/",
+   "description": "The Inner Table is building India\u2019s next generation of poker studios: spaces and content that treat poker as a game of intelligence, for students, young professionals and anyone who wants to sharpen how they think.",
+   "socials": [
+    {
+     "id": 2101,
+     "createdAt": "2026-10-18T16:11:55.253Z",
+     "updatedAt": "2026-10-20T17:30:16.511Z",
+     "type": "demo",
+     "value": "https://app.theinnertable.studio/",
+     "slug": "the-inner-table"
+    },
+    {
+     "id": 2102,
+     "createdAt": "2026-10-18T16:11:55.253Z",
+     "updatedAt": "2026-10-20T17:30:16.511Z",
+     "type": "x",
+     "value": "https://x.com/TheInnerTable",
+     "slug": "the-inner-table"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-10-24T17:31:51.000Z",
+   "isAccelerated": true
+  },
+  "ico": {
+   "icoPrice": "0.015945435",
+   "unixTimestampStarted": 1792517408,
+   "secondsForLaunch": 345600,
+   "totalSupply": "25800000",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 81,
+    "transactionCount": 94,
+    "contributedQuote": "159454.35"
+   },
+   "totalContributors": 81,
+   "totalTransactions": 94,
+   "totalQuoteAmount": "159454.35",
+   "averageContribution": "1968.57222222222222222222",
+   "medianContribution": "250",
+   "committedAmount": "159454.35",
+   "minimumRaiseAmount": "150000",
+   "fundsAccepted": "159454.35"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 38.76,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 11.24,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 50,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "treasury": {
+   "nav": "98744.90399137",
+   "monthlyAllowance": "25000.00000000"
+  }
+ },
+ "the-syndicate": {
+  "slug": "the-syndicate",
+  "mkt": {
+   "baseMint": "syQqkspvb2PRr1meJ5pJDmhgxwc4hUou2TMjjrTmeta",
+   "totalSupply": "27157777.62944",
+   "decimals": 6,
+   "tokenSymbol": "GANG",
+   "tokenPrice": "0.03197908403268162",
+   "tokenPriceUSDChange24h": "0.159416849162299566",
+   "volumeChanged24h": "141.43289633156937",
+   "circulatingSupply": "12899883.62944",
+   "icoPrice": 0.06,
+   "projectDescription": "The Syndicate is a mafia strategy game on Solana where users can play for free and earn real cash rewards.",
+   "projectSubDescription": "The Syndicate is a mafia strategy game on Solana where users can play for free and earn real cash rewards.",
+   "organizationDescription": "The Syndicate is a mafia strategy game on Solana where users can play for free and earn real cash rewards."
+  },
+  "org": {
+   "name": "The Syndicate",
+   "slug": "the-syndicate",
+   "url": "https://thesyndicate.games",
+   "description": "The Syndicate is a mafia strategy game on Solana where users can play for free and earn real cash rewards.",
+   "socials": [
+    {
+     "id": 2026,
+     "createdAt": "2026-10-14T02:25:30.506Z",
+     "updatedAt": "2026-10-14T02:25:30.506Z",
+     "type": "demo",
+     "value": "https://thesyndicate.games",
+     "slug": "the-syndicate"
+    },
+    {
+     "id": 2027,
+     "createdAt": "2026-10-14T02:25:30.506Z",
+     "updatedAt": "2026-10-14T02:25:30.506Z",
+     "type": "x",
+     "value": "https://x.com/syndicategameHQ",
+     "slug": "the-syndicate"
+    },
+    {
+     "id": 2028,
+     "createdAt": "2026-10-14T02:25:30.506Z",
+     "updatedAt": "2026-10-14T02:25:30.506Z",
+     "type": "discord",
+     "value": "https://discord.gg/thesyndicategame",
+     "slug": "the-syndicate"
+    },
+    {
+     "id": 2029,
+     "createdAt": "2026-10-14T02:25:30.506Z",
+     "updatedAt": "2026-10-14T02:25:30.506Z",
+     "type": "other",
+     "value": "https://thesyndicate.games/gang-dashboard",
+     "slug": "the-syndicate"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2026-10-11T18:30:00.000Z",
+   "isAccelerated": true
+  },
+  "token": {
+   "publicKey": "syQqkspvb2PRr1meJ5pJDmhgxwc4hUou2TMjjrTmeta",
+   "name": "The Syndicate",
+   "symbol": "GANG",
+   "totalSupply": "27157777.62944",
+   "coingeckoId": "the-syndicate",
+   "usdPrice": "0.03197908403268162",
+   "holders": "221"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 36.82,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 10.68,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 47.5,
+     "color": "#52D29C"
+    },
+    {
+     "name": "Additional Allocation Vault",
+     "value": 5,
+     "color": "#F6C64E"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.06",
+   "unixTimestampStarted": 1791394201,
+   "secondsForLaunch": 345600,
+   "totalSupply": "27157777.62944",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 200,
+    "transactionCount": 242,
+    "contributedQuote": "631770.75"
+   },
+   "totalContributors": 200,
+   "totalTransactions": 242,
+   "totalQuoteAmount": "631770.75",
+   "averageContribution": "3158.85375",
+   "medianContribution": "324.345",
+   "committedAmount": "631770.75",
+   "minimumRaiseAmount": "250000",
+   "fundsAccepted": "600000"
+  },
+  "treasury": {
+   "nav": "484523.81807439",
+   "monthlyAllowance": "41666.00000000"
+  }
+ },
+ "umbra": {
+  "slug": "umbra",
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 35.09,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 17.54,
+     "color": "#52B8D3"
+    },
+    {
+     "name": "Team",
+     "value": 47.37,
+     "color": "#52D29C"
+    }
+   ]
+  ],
+  "mkt": {
+   "baseMint": "PRVT6TB7uss3FrUd2D9xs2zqDBsa3GbMJMwCQsgmeta",
+   "totalSupply": "27344353.214951",
+   "decimals": 6,
+   "tokenSymbol": "UMBRA",
+   "tokenPrice": "0.2503825014350662",
+   "tokenPriceUSDChange24h": "0.624786517675920007",
+   "volumeChanged24h": "4806.1928911596426",
+   "circulatingSupply": "12869690.129477",
+   "icoPrice": 0.3,
+   "projectDescription": "Umbra Privacy is a Solana-based protocol designed to enable private transactions onchain. Umbra powers private swaps, transfer and enables dApps to integrate privacy directly into their user experience.",
+   "projectSubDescription": "Privacy for swaps and transfers, built on Arcium.",
+   "organizationDescription": "Umbra Privacy is a Solana-based protocol designed to enable private transactions onchain. Umbra powers private swaps, transfer and enables dApps to integrate privacy directly into their user experience."
+  },
+  "org": {
+   "name": "Umbra",
+   "slug": "umbra",
+   "url": "https://umbraprivacy.com",
+   "description": "Umbra Privacy is a Solana-based protocol designed to enable private transactions onchain. Umbra powers private swaps, transfer and enables dApps to integrate privacy directly into their user experience.",
+   "socials": [
+    {
+     "id": 96,
+     "createdAt": "2025-12-26T10:18:49.820Z",
+     "updatedAt": "2026-06-07T00:00:09.022Z",
+     "type": "x",
+     "value": "https://x.com/UmbraPrivacy",
+     "slug": "umbra"
+    },
+    {
+     "id": 97,
+     "createdAt": "2025-12-26T10:18:49.820Z",
+     "updatedAt": "2026-06-07T00:00:09.022Z",
+     "type": "website",
+     "value": "https://www.umbraprivacy.com/",
+     "slug": "umbra"
+    },
+    {
+     "id": 98,
+     "createdAt": "2025-12-26T10:18:49.820Z",
+     "updatedAt": "2026-06-07T00:00:09.022Z",
+     "type": "github",
+     "value": "https://github.com/umbra-defi",
+     "slug": "umbra"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2025-10-10T15:25:07.936Z",
+   "isAccelerated": false
+  },
+  "token": {
+   "publicKey": "PRVT6TB7uss3FrUd2D9xs2zqDBsa3GbMJMwCQsgmeta",
+   "name": "Umbra",
+   "symbol": "UMBRA",
+   "totalSupply": "27344353.214951",
+   "coingeckoId": "umbra",
+   "usdPrice": "0.2503825014350662",
+   "holders": "6488"
+  },
+  "ico": {
+   "icoPrice": "0.3",
+   "unixTimestampStarted": 1759759063,
+   "secondsForLaunch": 345600,
+   "totalSupply": "27344353.214951",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 10519,
+    "transactionCount": 12677,
+    "contributedQuote": "154943746"
+   },
+   "totalContributors": 10519,
+   "totalTransactions": 12677,
+   "totalQuoteAmount": "154943746",
+   "averageContribution": "14729.89314573628671926989",
+   "medianContribution": "300",
+   "committedAmount": "154943746",
+   "minimumRaiseAmount": "750000",
+   "fundsAccepted": "3000000"
+  },
+  "treasury": {
+   "nav": "1842127.01256327",
+   "monthlyAllowance": "150000.00000000"
+  }
+ },
+ "zklsol": {
+  "slug": "zklsol",
+  "mkt": {
+   "baseMint": "ZKFHiLAfAFMTcDAuCtjNW54VzpERvoe7PBF9mYgmeta",
+   "totalSupply": "4227256.160617",
+   "decimals": 6,
+   "tokenSymbol": "ZKFG",
+   "tokenPrice": "0.14088148927566455",
+   "tokenPriceUSDChange24h": "0",
+   "volumeChanged24h": "5.8992366016712345",
+   "circulatingSupply": null,
+   "icoPrice": 0.096942,
+   "projectDescription": "Permissionless yield generating privacy protocol.",
+   "projectSubDescription": "Permissionless yield generating privacy protocol.",
+   "organizationDescription": "Permissionless yield generating privacy protocol."
+  },
+  "org": {
+   "name": "ZKLSOL",
+   "slug": "zklsol",
+   "url": "https://zklsol.org/",
+   "description": "Permissionless yield generating privacy protocol.",
+   "socials": [
+    {
+     "id": 2,
+     "createdAt": "2025-12-26T10:00:04.923Z",
+     "updatedAt": "2026-05-29T02:54:22.717Z",
+     "type": "github",
+     "value": "https://github.com/ZKLSOL",
+     "slug": "zklsol"
+    },
+    {
+     "id": 92,
+     "createdAt": "2025-12-26T10:18:49.314Z",
+     "updatedAt": "2026-06-07T00:00:08.486Z",
+     "type": "x",
+     "value": "https://x.com/ZKLSOL",
+     "slug": "zklsol"
+    },
+    {
+     "id": 93,
+     "createdAt": "2025-12-26T10:18:49.314Z",
+     "updatedAt": "2026-06-07T00:00:08.486Z",
+     "type": "website",
+     "value": "https://zklsol.org/",
+     "slug": "zklsol"
+    },
+    {
+     "id": 95,
+     "createdAt": "2025-12-26T10:18:49.314Z",
+     "updatedAt": "2026-06-07T00:00:08.486Z",
+     "type": "telegram",
+     "value": "https://tg.zklsol.org/",
+     "slug": "zklsol"
+    }
+   ],
+   "network": {
+    "id": 1,
+    "network": "mainnet",
+    "isActive": true,
+    "name": "Solana",
+    "logo": "https://solana.com/src/img/branding/solanaLogoMark.svg"
+   },
+   "version": "0.6",
+   "timestamp": "2025-10-24T06:02:01.679Z",
+   "isAccelerated": false
+  },
+  "token": {
+   "publicKey": "ZKFHiLAfAFMTcDAuCtjNW54VzpERvoe7PBF9mYgmeta",
+   "name": "ZKFG",
+   "symbol": "ZKFG",
+   "totalSupply": "4227256.160617",
+   "coingeckoId": "zklsol",
+   "usdPrice": "0.14088148927566455",
+   "holders": "530"
+  },
+  "supply_chart": [
+   [
+    {
+     "name": "Public Sale/ICO",
+     "value": 77.52,
+     "color": "#5367F4"
+    },
+    {
+     "name": "Liquidity",
+     "value": 22.48,
+     "color": "#52B8D3"
+    }
+   ]
+  ],
+  "ico": {
+   "icoPrice": "0.096942",
+   "unixTimestampStarted": 1760936403,
+   "secondsForLaunch": 345600,
+   "totalSupply": "4227256.160617",
+   "icoSupply": 10000000,
+   "supplyAtIco": null,
+   "note": null
+  },
+  "contrib": {
+   "contributionCoverage": {
+    "scope": "project_all_launches",
+    "status": "indexed",
+    "completeness": "not_verified",
+    "contributorCount": 2290,
+    "transactionCount": 2724,
+    "contributedQuote": "14886359"
+   },
+   "totalContributors": 2290,
+   "totalTransactions": 2724,
+   "totalQuoteAmount": "14886359",
+   "averageContribution": "6500.59344978165938864629",
+   "medianContribution": "500",
+   "committedAmount": "14886359",
+   "minimumRaiseAmount": "300000",
+   "fundsAccepted": "969420"
+  },
+  "treasury": {
+   "nav": "356860.97392548",
+   "monthlyAllowance": null
+  }
+ }
+}

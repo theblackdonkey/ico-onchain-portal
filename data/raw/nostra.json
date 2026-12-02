@@ -1,0 +1,110 @@
+{
+ "slug": "nostra",
+ "name": "Nostra Finance",
+ "token_symbol": "NSTR",
+ "summary_pt": "Nostra é um super-app DeFi da Starknet com empréstimos, DEX e stablecoin. O token NSTR foi vendido em um LBP na Fjord Foundry em junho de 2024, arrecadando US$ 974,8 mil com 5,45 milhões de tokens vendidos. O token perdeu a maior parte do valor desde então.",
+ "summary_en": "Nostra is a Starknet DeFi super-app offering lending, a DEX and a stablecoin. The NSTR token was sold in a Fjord Foundry LBP in June 2024, raising $974.8K with 5.45M tokens sold. The token has lost most of its value since.",
+ "category": "DeFi",
+ "website": "https://nostra.finance",
+ "x_handle": "nostrafinance",
+ "founders": [
+  {
+   "name": "David Garai",
+   "role": "Founder; CEO until Aug 2024, then Chairman of the Board",
+   "x_or_linkedin": "https://linkedin.com/in/davidgarai"
+  },
+  {
+   "name": "Đorđe Mijović",
+   "role": "Co-founder (CTO of predecessor Tempus Finance)",
+   "x_or_linkedin": "https://linkedin.com/in/mijovic88"
+  }
+ ],
+ "chain": "Starknet",
+ "token_chains": [
+  "Starknet",
+  "Ethereum",
+  "Arbitrum",
+  "Base",
+  "Solana"
+ ],
+ "launchpad": "Fjord Foundry",
+ "launchpad_url": "https://app.fjordfoundry.com/token-sales/0xe9C6FACC1205565d0625407EB55d0236B411730d",
+ "sale_type": "LBP",
+ "sale_start": "2024-06-10",
+ "sale_end": "2024-06-13",
+ "tge_date": "2024-06-17",
+ "raise_target_usd": null,
+ "raise_amount_usd": 974800,
+ "sale_price_usd": 0.21765,
+ "fdv_at_sale_usd": 21010000,
+ "tokens_sold": 5452944,
+ "total_supply": 100000000,
+ "tokenomics": [
+  {
+   "bucket": "Investors",
+   "pct": 26.23,
+   "vesting": "100% unlocked at TGE (no vesting); investor wallets tagged on-chain"
+  },
+  {
+   "bucket": "Team",
+   "pct": 23.77,
+   "vesting": "100% unlocked at launch (no vesting); team wallets tagged on-chain"
+  },
+  {
+   "bucket": "Treasury (Nostra DAO)",
+   "pct": 25,
+   "vesting": "Controlled by the Nostra DAO; up to 12% of total supply sold in the Fjord LBP, remainder stays in treasury"
+  },
+  {
+   "bucket": "Future airdrops",
+   "pct": 14,
+   "vesting": "Unlocked at TGE but controlled by the Nostra DAO, which decides when/how to distribute"
+  },
+  {
+   "bucket": "Community airdrop",
+   "pct": 11,
+   "vesting": "Airdropped at TGE to active Starknet/Nostra users; no vesting"
+  }
+ ],
+ "vesting_summary": "100% of the 100M NSTR supply was unlocked at launch (no vesting for team or investors; insider wallets tagged on-chain). 12M NSTR (12% of supply) came from the Treasury allocation and were sold in the Fjord LBP; all proceeds went to the DAO treasury.",
+ "governance_type": "foundation",
+ "governance_notes": "No on-chain DAO controlling the treasury was verified.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "nostra",
+ "contract_address": "0x00c530f2c0aa4c16a0806365b0898499fba372e5df7a7172dc6fe9ba777e8007",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2024-06-10",
+   "event": "Fjord LBP opens",
+   "source_url": "https://www.bitget.com/news/detail/12560604047208"
+  },
+  {
+   "date": "2024-06-13",
+   "event": "LBP closes: US$974.8K raised",
+   "source_url": "https://www.coinlive.com/news-flash/541724"
+  },
+  {
+   "date": "2024-06-17",
+   "event": "TGE",
+   "source_url": "https://icodrops.com/nostra/"
+  }
+ ],
+ "sources": [
+  "https://www.coinlive.com/news-flash/541724",
+  "https://www.bitget.com/news/detail/12560604047208",
+  "https://paragraph.com/@nostra/nostra-lbp-faqs",
+  "https://icodrops.com/nostra/",
+  "https://www.coingecko.com/en/coins/nostra",
+  "https://paragraph.com/@nostra/nostra-liquidity-bootstrapping-pool-everything-you-need-to-know",
+  "https://paragraph.com/@nostra/introducing-nstr-the-fairest-launch-in-defi",
+  "https://www.theblock.co/news/business/2024-06-28-nostra-ceo-steps-down-11-days-after-token-airdrop-with-no-vesting-periods-302502",
+  "https://tracxn.com/d/companies/nostra/__YZdPp0MmwDu2cCnAlm61L6wWTxHnXmKbdoUsq6WGwbo",
+  "https://linkedin.com/in/davidgarai",
+  "https://linkedin.com/in/mijovic88",
+  "http://www.rootdata.com/projects/detail/Nostra?k=MzExMA%3D%3D"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

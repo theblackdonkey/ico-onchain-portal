@@ -1,0 +1,78 @@
+{
+ "slug": "the-inner-table",
+ "name": "The Inner Table",
+ "token_symbol": "POKER",
+ "summary_pt": "The Inner Table é uma marca de pôquer e entretenimento que constrói estúdios físicos e online de pôquer na Índia, tratando o jogo como esporte de inteligência. Levantou cerca de US$ 159 mil na Backable em outubro de 2026.",
+ "summary_en": "The Inner Table is a poker and entertainment brand building physical and online poker studios across India, treating poker as a game of intelligence. It raised about $159K on Backable in October 2026.",
+ "category": "consumer",
+ "website": "https://theinnertable.studio/",
+ "x_handle": "TheInnerTable",
+ "founders": [
+  {
+   "name": "Harkirat Singh",
+   "role": "Founder/CEO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "Futardio / Backable (MetaDAO permissionless)",
+ "launchpad_url": "https://backable.biz/raises/BGyEf4Ew3VYhrfJBh7aAfr1CR73YivmsGNnaNC3JibRz",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-10-20",
+ "sale_end": "2026-10-24",
+ "tge_date": "2026-10-24",
+ "raise_target_usd": 150000,
+ "raise_amount_usd": 159454.35,
+ "sale_price_usd": 0.015945435,
+ "fdv_at_sale_usd": 411392.22,
+ "tokens_sold": 10000000,
+ "total_supply": 25800000,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 38.76,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 11.24,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 50,
+   "vesting": "Performance package (12.9M POKER): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2028-10-13"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (12.9M POKER) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2028-10-13.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $159,454.35; contributors: 81.",
+ "dao_url": "https://www.01resolved.com/the-inner-table/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": null,
+ "contract_address": "GYYCX5q47qDU7ctwCjZv7KKgW2L3788f4vtdR3Kjmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-10-20",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://backable.biz/raises/BGyEf4Ew3VYhrfJBh7aAfr1CR73YivmsGNnaNC3JibRz"
+  },
+  {
+   "date": "2026-10-24",
+   "event": "Sale closes: $159,454.35 committed by 81 wallets, $159,454.35 accepted at $0.015945435 per token",
+   "source_url": "https://www.01resolved.com/the-inner-table/overview"
+  }
+ ],
+ "sources": [
+  "https://backable.biz/raises/BGyEf4Ew3VYhrfJBh7aAfr1CR73YivmsGNnaNC3JibRz",
+  "https://www.01resolved.com/the-inner-table/overview",
+  "https://www.01resolved.com/ai/projects/the-inner-table.md",
+  "https://backable.biz/raises/BGyEf4Ew3VYhrfJBh7aAfr1CR73YivmsGNnaNC3JibRz/agents.md"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

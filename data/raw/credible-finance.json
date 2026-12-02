@@ -1,0 +1,99 @@
+{
+ "slug": "credible-finance",
+ "name": "Credible Finance",
+ "token_symbol": "CRED",
+ "summary_pt": "A Credible Finance é um provedor de pagamentos para empresas de setores de alto risco que gateways tradicionais recusam, com liquidação rápida e pré-financiamento sem permissão. Vendeu o token CRED na MetaDAO em julho de 2026, aceitando US$ 4 milhões de US$ 32,8 milhões comprometidos.",
+ "summary_en": "Credible Finance is a payments rail for risk-aware verticals that traditional gateways refuse, offering faster settlement and permissionless prefunding. It sold CRED on MetaDAO in July 2026, accepting $4M of $32.8M committed.",
+ "category": "DeFi",
+ "website": "https://credible.finance",
+ "x_handle": "crediblefin",
+ "founders": [
+  {
+   "name": "Shrikant Bhalerao",
+   "role": "Co-founder & CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Akshay Soam",
+   "role": "Co-founder & CTO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO",
+ "launchpad_url": "https://metadao.fi/companies/credible",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-07-13",
+ "sale_end": "2026-07-17",
+ "tge_date": "2026-07-17",
+ "raise_target_usd": 2000000,
+ "raise_amount_usd": 4000000,
+ "sale_price_usd": 0.4,
+ "fdv_at_sale_usd": 9066183.2,
+ "tokens_sold": 10000000,
+ "total_supply": 22665458,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 44.12,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 12.8,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 20,
+   "vesting": "Performance package (4.53M CRED): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2028-01-08"
+  },
+  {
+   "bucket": "Additional Allocation Vault",
+   "pct": 23.08,
+   "vesting": "Held in a DAO-controlled vault; release requires decision-market approval"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (4.53M CRED) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2028-01-08.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $32,775,016; contributors: 790.",
+ "dao_url": "https://www.01resolved.com/credible/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "credible-finance",
+ "contract_address": "CREDBHvVqREBCAxMihzr8D1nepHMr2gmQoZWpmgGmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-07-13",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://metadao.fi/companies/credible"
+  },
+  {
+   "date": "2026-07-17",
+   "event": "Sale closes: $32,775,016 committed by 790 wallets, $4,000,000 accepted at $0.4 per token",
+   "source_url": "https://www.01resolved.com/credible/overview"
+  },
+  {
+   "date": "2026-09-19",
+   "event": "Decision market approved: Convert up to $250,000 of Credible Treasury USDC to USDv",
+   "source_url": "https://www.01resolved.com/credible/proposals/2pBnSWosWrRXyVWUhskG6QoY9rurZrp961nANqXd3BEz"
+  },
+  {
+   "date": "2026-09-27",
+   "event": "Decision market approved: $500,000 USDC, drawn from Credible's own raised treasury, 3-month rolling facility",
+   "source_url": "https://www.01resolved.com/credible/proposals/2NT1e3H3Vae529cmhhaoPN22ofiaxfv2KzCRcSFbcPkU"
+  }
+ ],
+ "sources": [
+  "https://metadao.fi/companies/credible",
+  "https://www.01resolved.com/credible/overview",
+  "https://www.01resolved.com/ai/projects/credible.md",
+  "https://www.rootdata.com/projects/detail/Credible?k=MTMyMDE%3D",
+  "https://stacksmith.xyz/articles/colosseum-stamp-credible-metadao"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

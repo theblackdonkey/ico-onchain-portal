@@ -1,0 +1,138 @@
+{
+ "slug": "kima-network",
+ "name": "Kima Network",
+ "token_symbol": "KIMA",
+ "summary_pt": "Kima é uma infraestrutura de interoperabilidade para liquidação de ativos digitais entre blockchains e sistemas financeiros tradicionais. Fez IDO no ChainGPT Pad em novembro de 2024 (meta de US$ 650 mil a US$ 0,214) e também na Polkastarter. O token caiu cerca de 98% desde a venda.",
+ "summary_en": "Kima is interoperability infrastructure for settling digital assets across blockchains and traditional finance rails. It ran an IDO on ChainGPT Pad in November 2024 ($650K at $0.214) and also on Polkastarter. The token is down roughly 98% since the sale.",
+ "category": "infra",
+ "website": "https://kima.finance",
+ "x_handle": null,
+ "founders": [
+  {
+   "name": "Eitan Katz",
+   "role": "Co-founder and CEO",
+   "x_or_linkedin": "https://linkedin.com/in/eitankatz"
+  },
+  {
+   "name": "Guy Vider",
+   "role": "Co-founder and CTO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Tzahi Kanza",
+   "role": "Co-founder and COO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": null,
+ "token_chains": [],
+ "launchpad": "ChainGPT Pad",
+ "launchpad_url": "https://coinlaunch.space/events-rounds/kima-network-ido-round-on-chaingpt-pad/",
+ "sale_type": "fixed price",
+ "sale_start": "2024-11-15",
+ "sale_end": "2024-11-22",
+ "tge_date": null,
+ "raise_target_usd": 650000,
+ "raise_amount_usd": 650000,
+ "sale_price_usd": 0.214,
+ "fdv_at_sale_usd": 44940000,
+ "tokens_sold": 3040000,
+ "total_supply": 210000000,
+ "tokenomics": [
+  {
+   "bucket": "Foundation",
+   "pct": 26.92,
+   "vesting": "36 months linear"
+  },
+  {
+   "bucket": "Seed",
+   "pct": 12.62,
+   "vesting": "3-month cliff, 21 months linear"
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 10,
+   "vesting": "3-month cliff, 21 months linear"
+  },
+  {
+   "bucket": "Development Fund",
+   "pct": 10,
+   "vesting": "3-month cliff, 21 months linear"
+  },
+  {
+   "bucket": "Team",
+   "pct": 8,
+   "vesting": "9-month cliff, 27 months linear"
+  },
+  {
+   "bucket": "Early Backers",
+   "pct": 8,
+   "vesting": "3-month cliff, 21 months linear"
+  },
+  {
+   "bucket": "Marketing",
+   "pct": 6,
+   "vesting": "3-month cliff, 21 months linear"
+  },
+  {
+   "bucket": "Private Sale",
+   "pct": 5.03,
+   "vesting": "10% at TGE, 3-month cliff, 15 months linear"
+  },
+  {
+   "bucket": "Pre-Seed",
+   "pct": 4.52,
+   "vesting": "3-month cliff, 21 months linear"
+  },
+  {
+   "bucket": "Liquidity Pool",
+   "pct": 3.5,
+   "vesting": "15% at TGE, 6 months linear"
+  },
+  {
+   "bucket": "IDO Round (ChainGPT Pad + Polkastarter)",
+   "pct": 2.22,
+   "vesting": "15% at TGE, 1-month cliff, 9 months linear"
+  },
+  {
+   "bucket": "Pre-Sale",
+   "pct": 2.19,
+   "vesting": "3-month cliff, 18 months linear"
+  },
+  {
+   "bucket": "KOL",
+   "pct": 1,
+   "vesting": "10% at TGE, 2-month cliff, 10 months linear"
+  }
+ ],
+ "vesting_summary": "Fixed 210M KIMA. IDO tokens (ChainGPT Pad and Polkastarter): 15% at TGE, 1-month cliff, 9 months linear. Team 9-month cliff + 27 months linear; foundation 36 months linear; investors 3-month cliff + 21 months linear. Percentages from Tokenomics.com, cross-checked with DropsTab (small rounding differences).",
+ "governance_type": "foundation",
+ "governance_notes": "Company-led.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": null,
+ "contract_address": null,
+ "current_status": "unknown",
+ "timeline": [
+  {
+   "date": "2024-09-30",
+   "event": "ChainGPT Pad IDO announced",
+   "source_url": "https://coinlaunch.space/events-rounds/kima-network-ido-round-on-chaingpt-pad/"
+  },
+  {
+   "date": "2024-11-22",
+   "event": "ChainGPT Pad IDO ends",
+   "source_url": "https://coinlaunch.space/events-rounds/kima-network-ido-round-on-chaingpt-pad/"
+  }
+ ],
+ "sources": [
+  "https://coinlaunch.space/events-rounds/kima-network-ido-round-on-chaingpt-pad/",
+  "https://coinlaunch.space/launchpads/polkastarter/",
+  "https://www.crunchbase.com/organization/kima-0c84",
+  "https://app.tokenomics.com/tokenomics/kima-network",
+  "https://dropstab.com/coins/kima/vesting",
+  "https://cryptorank.io/price/kimafinance/vesting"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "low"
+}

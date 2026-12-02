@@ -1,0 +1,100 @@
+{
+ "slug": "theoriq",
+ "name": "Theoriq",
+ "token_symbol": "THQ",
+ "summary_pt": "Theoriq é um protocolo para agentes de IA aplicados a DeFi, com staking e mecanismos de segurança para coletivos de agentes. Foi o segundo projeto da Capital Launchpad da Kaito, em julho de 2025, buscando US$ 2 milhões a US$ 0,075 por token (FDV de US$ 75 milhões).",
+ "summary_en": "Theoriq is a protocol for AI agents in DeFi, with staking and security mechanisms for agent collectives. It was the second Kaito Capital Launchpad sale (July 2025), targeting $2M at $0.075 per token ($75M FDV).",
+ "category": "AI",
+ "website": "https://www.theoriq.ai/",
+ "x_handle": "TheoriqAI",
+ "founders": [
+  {
+   "name": "Ron Bodkin",
+   "role": "Co-founder & CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Arnaud Flament",
+   "role": "Co-founder and CTO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "David Mueller",
+   "role": "Co-founder and CPO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Ethan Jackson",
+   "role": "Co-founder and Head of Research",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Base",
+ "token_chains": [
+  "Ethereum",
+  "Base"
+ ],
+ "launchpad": "Kaito Capital Launchpad",
+ "launchpad_url": "https://capital.kaito.ai",
+ "sale_type": "fixed price, curated allocation",
+ "sale_start": "2025-07-25",
+ "sale_end": null,
+ "tge_date": null,
+ "raise_target_usd": 2000000,
+ "raise_amount_usd": null,
+ "sale_price_usd": 0.075,
+ "fdv_at_sale_usd": 75000000,
+ "tokens_sold": 26670000,
+ "total_supply": 1000000000,
+ "tokenomics": [
+  {
+   "bucket": "Investors",
+   "pct": 30,
+   "vesting": "33.33% at 12-month cliff, then 1/24 monthly over the following 24 months"
+  },
+  {
+   "bucket": "Treasury",
+   "pct": 28,
+   "vesting": null
+  },
+  {
+   "bucket": "Core contributors (team)",
+   "pct": 24,
+   "vesting": "33.33% at 12-month cliff (3-year vest), then 1/24 monthly over the following 24 months"
+  },
+  {
+   "bucket": "Community",
+   "pct": 18,
+   "vesting": "Ambassadors, partners, agent operators and contributor incentives"
+  }
+ ],
+ "vesting_summary": "Fixed supply of 1B THQ. Insider vesting (investors, team and advisors): 33.33% at a 1-year cliff, then monthly 1/24 for 2 years. Public-sale tokens: 25% at TGE, 37.5% after 12 months, 37.5% linear over months 13-24 (Kaito sale terms).",
+ "governance_type": "foundation",
+ "governance_notes": "O THQ e a tesouraria são geridos pela Theoriq Foundation, e as recompras são reportadas com rastro on-chain. Votação de detentores (supermaioria de αTHQ) é citada apenas para mudanças futuras, como a Fase 2 de lock e slashing. Nenhum multisig ou DAO em operação foi divulgado. Confiança baixa.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "theoriq",
+ "contract_address": "0xaffbe9a60f1f45e057fd9b6dc70004bb0ccc8b99",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-07-25",
+   "event": "Kaito Capital Launchpad sale launches",
+   "source_url": "https://coincodex.com/ido/theoriq/"
+  }
+ ],
+ "sources": [
+  "https://coincodex.com/ido/theoriq/",
+  "https://icodrops.com/theoriqai/",
+  "https://mediax.agency/newsroom/theoriq-launches-community-sale-via-kaito-capital-launchpad-releases-thq-tokenomics",
+  "https://coinlaunch.space/events-rounds/theoriqai-kaito-launchpad-ido/",
+  "https://api.coingecko.com/api/v3/coins/theoriq",
+  "https://www.theoriq.ai/tokenomics",
+  "https://faq.yaps.kaito.ai/launchpad-faqs",
+  "https://paragraph.com/@theoriq-ai/a-path-towards-beneficial-ai",
+  "https://www.theoriq.ai/blog/a-new-chapter-at-theoriq"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium",
+ "_collector": "curated"
+}

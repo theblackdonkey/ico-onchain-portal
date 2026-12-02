@@ -1,0 +1,104 @@
+{
+ "slug": "p2p-protocol",
+ "name": "P2P Protocol",
+ "token_symbol": "P2P",
+ "summary_pt": "O P2P Protocol é uma rampa não custodial de entrada e saída entre moeda fiduciária e stablecoins, que conecta usuários a comerciantes on-chain em mercados emergentes. Levantou US$ 6 milhões na MetaDAO em março de 2026, primeiro ICO da plataforma com alocação de investidores anteriores (20% do supply).",
+ "summary_en": "P2P Protocol is a non-custodial fiat-to-stablecoin on/off-ramp that matches users with merchants onchain, focused on emerging markets. It raised $6M on MetaDAO in March 2026, with 20% of supply allocated to prior investors.",
+ "category": "DeFi",
+ "website": "https://p2p.foundation",
+ "x_handle": "P2Pdotme",
+ "founders": [
+  {
+   "name": "Sheldon (pseudonym)",
+   "role": "CEO and Co-founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Bytes (pseudonym)",
+   "role": "CTO and Co-founder",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Gitchad (pseudonym)",
+   "role": "Co-CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Donkey (pseudonym)",
+   "role": "COO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO",
+ "launchpad_url": "https://metadao.com/companies/p2p-protocol",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2026-03-26",
+ "sale_end": "2026-04-01",
+ "tge_date": "2026-04-01",
+ "raise_target_usd": 6000000,
+ "raise_amount_usd": 6000000,
+ "sale_price_usd": 0.6,
+ "fdv_at_sale_usd": 15479876.4,
+ "tokens_sold": 10000000,
+ "total_supply": 25799794,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 38.76,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 11.24,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  },
+  {
+   "bucket": "Team",
+   "pct": 30,
+   "vesting": "Performance package (7.74M P2P): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2027-09-23"
+  },
+  {
+   "bucket": "Investor",
+   "pct": 20,
+   "vesting": "Pre-existing investors; terms per project disclosure (see sources)"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (7.74M P2P) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2027-09-23.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $7,155,515; contributors: 759.",
+ "dao_url": "https://www.01resolved.com/p2p-protocol/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "p2p-protocol",
+ "contract_address": "P2PXup1ZvMpCDkJn3PQxtBYgxeCSfH39SFeurGSmeta",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2026-03-26",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://metadao.com/companies/p2p-protocol"
+  },
+  {
+   "date": "2026-04-01",
+   "event": "Sale closes: $7,155,515 committed by 759 wallets, $6,000,000 accepted at $0.6 per token",
+   "source_url": "https://www.01resolved.com/p2p-protocol/overview"
+  },
+  {
+   "date": "2026-04-06",
+   "event": "Decision market approved: P2P Buyback Program",
+   "source_url": "https://www.01resolved.com/p2p-protocol/proposals/AerjTFvEUDDfgpCCeMfgR1v9FtH4UiEgHCehBhV8CExF"
+  }
+ ],
+ "sources": [
+  "https://metadao.com/companies/p2p-protocol",
+  "https://www.01resolved.com/p2p-protocol/overview",
+  "https://www.01resolved.com/ai/projects/p2p-protocol.md",
+  "https://blockworks.com/token-transparency/filing/p2p-protocol",
+  "https://www.01resolved.com/ownership-coins"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

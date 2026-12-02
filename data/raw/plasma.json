@@ -1,0 +1,101 @@
+{
+ "slug": "plasma",
+ "name": "Plasma",
+ "token_symbol": "XPL",
+ "summary_pt": "Plasma é uma blockchain de camada 1 compatível com EVM, criada especificamente para pagamentos e transferências de stablecoins. Foi a primeira venda pública realizada na infraestrutura Sonar, da Echo, vendendo 10% da oferta a um FDV de US$ 500 milhões. A venda recebeu US$ 373 milhões em compromissos para um teto de US$ 50 milhões.",
+ "summary_en": "Plasma is an EVM-compatible Layer 1 purpose-built for stablecoin payments. It was the first public sale run on Echo's Sonar infrastructure, selling 10% of supply at a $500M FDV; the sale drew $373M in commitments against a $50M cap.",
+ "category": "L1",
+ "website": "https://www.plasma.to/",
+ "x_handle": "Plasma",
+ "founders": [
+  {
+   "name": "Paul Faecks",
+   "role": "Co-founder & CEO",
+   "x_or_linkedin": null
+  },
+  {
+   "name": "Christian Angermayer",
+   "role": "Co-founder and investor",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Plasma"
+ ],
+ "launchpad": "Sonar (Echo)",
+ "launchpad_url": "https://echo.xyz/sonar",
+ "sale_type": "fixed price, allocation by time-weighted vault deposits (pro-rata on excess)",
+ "sale_start": null,
+ "sale_end": "2025-07-28",
+ "tge_date": "2025-09-25",
+ "raise_target_usd": 50000000,
+ "raise_amount_usd": 50000000,
+ "sale_price_usd": 0.05,
+ "fdv_at_sale_usd": 500000000,
+ "tokens_sold": 1000000000,
+ "total_supply": 10000000000,
+ "tokenomics": [
+  {
+   "bucket": "Public sale",
+   "pct": 10,
+   "vesting": "Non-US unlocked at mainnet beta (2025-09-25); US buyers 12-month lock until 2026-07-28"
+  },
+  {
+   "bucket": "Ecosystem and growth",
+   "pct": 40,
+   "vesting": "8% unlocked at mainnet beta; remaining 32% monthly over 3 years"
+  },
+  {
+   "bucket": "Team",
+   "pct": 25,
+   "vesting": "1/3 one-year cliff from 2025-09-25, rest monthly over 2 years"
+  },
+  {
+   "bucket": "Investors",
+   "pct": 25,
+   "vesting": "Same schedule as team"
+  }
+ ],
+ "vesting_summary": "Public sale tokens unlocked at mainnet beta for non-US buyers (US: 12-month lock). Team and investors: 1-year cliff then monthly to Sept 2028.",
+ "governance_type": "foundation",
+ "governance_notes": "No token-holder DAO announced; changes to validator rewards/inflation to be approved by validator vote once delegation is live (per tokenomics docs).",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "plasma",
+ "contract_address": null,
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-05-27",
+   "event": "XPL public sale on Sonar announced (10% at $500M FDV)",
+   "source_url": "https://www.plasma.org/company/blog/announcing-the-xpl-public-sale-using-sonar-by-echo"
+  },
+  {
+   "date": "2025-06-09",
+   "event": "Stablecoin vault pre-deposits open",
+   "source_url": "https://www.theblock.co/news/deals/2025-05-27-cobie-ico-platform-sonar-plasma-xpl-token-sale-valuation-355840"
+  },
+  {
+   "date": "2025-07-28",
+   "event": "Sale closes with $373M committed vs $50M cap",
+   "source_url": "https://www.theblock.co/news/ecosystems/2025-07-28-bitfinex-backed-layer-1-plasma-raises-373-million-in-10-day-token-sale-364476"
+  },
+  {
+   "date": "2025-09-25",
+   "event": "Mainnet beta and XPL launch",
+   "source_url": "https://www.plasma.org/docs/get-started/xpl/tokenomics"
+  }
+ ],
+ "sources": [
+  "https://www.plasma.org/company/blog/announcing-the-xpl-public-sale-using-sonar-by-echo",
+  "https://www.theblock.co/news/deals/2025-05-27-cobie-ico-platform-sonar-plasma-xpl-token-sale-valuation-355840",
+  "https://www.theblock.co/news/ecosystems/2025-07-28-bitfinex-backed-layer-1-plasma-raises-373-million-in-10-day-token-sale-364476",
+  "https://www.plasma.org/docs/get-started/xpl/tokenomics",
+  "https://api.coingecko.com/api/v3/coins/plasma",
+  "https://tracxn.com/d/companies/plasma/__lAugkRMXGjO7Dq0Xqon5X-McbK95pKEoshNcWrw58I4"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high",
+ "_collector": "curated"
+}

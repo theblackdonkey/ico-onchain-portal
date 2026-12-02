@@ -1,0 +1,114 @@
+{
+ "slug": "zklsol",
+ "name": "ZKLSOL",
+ "token_symbol": "ZKFG",
+ "summary_pt": "O ZKLSOL era um protocolo de privacidade na Solana que usava tokens de staking líquido para render durante o período de atraso do mixer. Levantou cerca de US$ 970 mil na MetaDAO em outubro de 2025; após reestruturação e disputa de governança, o tesouro foi liquidado e o projeto fechado em junho de 2026.",
+ "summary_en": "ZKLSOL was a Solana privacy protocol that used liquid staking tokens so deposits earned yield during the mixer delay. It raised about $970K on MetaDAO in October 2025; after a restructuring and governance dispute, the treasury was liquidated and the project taken private in June 2026.",
+ "category": "infra",
+ "website": "https://zklsol.org/",
+ "x_handle": "ZKLSOL",
+ "founders": [
+  {
+   "name": "Ohad Dahan",
+   "role": "Founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Solana",
+ "token_chains": [
+  "Solana"
+ ],
+ "launchpad": "MetaDAO",
+ "launchpad_url": "https://metadao.fi/companies/zklsol",
+ "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
+ "sale_start": "2025-10-20",
+ "sale_end": "2025-10-24",
+ "tge_date": "2025-10-24",
+ "raise_target_usd": 300000,
+ "raise_amount_usd": 969420,
+ "sale_price_usd": 0.096942,
+ "fdv_at_sale_usd": 1250541.81,
+ "tokens_sold": 10000000,
+ "total_supply": 12899897,
+ "tokenomics": [
+  {
+   "bucket": "Public Sale/ICO",
+   "pct": 77.52,
+   "vesting": "Unlocked at sale close (pro-rata allocation; excess USDC refunded)"
+  },
+  {
+   "bucket": "Liquidity",
+   "pct": 22.48,
+   "vesting": "Paired with USDC from the raise in Futarchy AMM / Meteora pools at launch"
+  }
+ ],
+ "vesting_summary": "Sale tokens fully unlocked at close. No team performance package recorded at launch on 01Resolved.",
+ "governance_type": "futarchy",
+ "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $14,886,359; contributors: 2,290.",
+ "dao_url": "https://www.01resolved.com/zklsol/proposals",
+ "treasury_controlled_by_dao": true,
+ "coingecko_id": "zklsol",
+ "contract_address": "ZKFHiLAfAFMTcDAuCtjNW54VzpERvoe7PBF9mYgmeta",
+ "current_status": "liquidated",
+ "timeline": [
+  {
+   "date": "2025-10-20",
+   "event": "Futarchy ICO opens for USDC commitments",
+   "source_url": "https://metadao.fi/companies/zklsol"
+  },
+  {
+   "date": "2025-10-24",
+   "event": "Sale closes: $14,886,359 committed by 2,290 wallets, $969,420 accepted at $0.096942 per token",
+   "source_url": "https://www.01resolved.com/zklsol/overview"
+  },
+  {
+   "date": "2025-11-25",
+   "event": "Decision market approved: Burn team performance package",
+   "source_url": "https://www.01resolved.com/zklsol/proposals/CYr2YPr7MEUHZrdRs6ZbHMKXVBHPAwR4aocvwnUzHoj2"
+  },
+  {
+   "date": "2026-01-23",
+   "event": "Decision market rejected: ZKFG $200k Buyback",
+   "source_url": "https://www.01resolved.com/zklsol/proposals/4P35jGwheMhNCk1UNfeTdMYUfrSWyV41sFwWeMLAV7zx"
+  },
+  {
+   "date": "2026-02-09",
+   "event": "Decision market rejected: Sets up a recurring DCA order to buy ZKFG tokens using 575,000 USDC from the treasury",
+   "source_url": "https://www.01resolved.com/zklsol/proposals/54eAuD8NKHvJy7WurCwZirFEJfVvmH6cz8yYPDWpwLTc"
+  },
+  {
+   "date": "2026-02-10",
+   "event": "Decision market approved: ZKFG Restructuring Proposal",
+   "source_url": "https://www.01resolved.com/zklsol/proposals/Gte4BCXKvQdzzN8sXMCXNwvKdrYSUHkTQWZVA8DECM2y"
+  },
+  {
+   "date": "2026-06-07",
+   "event": "Decision market approved: Authorize OTC Sale of up to 2,000,000 ZKFG at a 25% Market Discount",
+   "source_url": "https://www.01resolved.com/zklsol/proposals/71YB7b8WdVLkCwTuoBP7wxae49PMYmoAUnd3r1ZzNEQM"
+  },
+  {
+   "date": "2026-06-12",
+   "event": "Decision market approved: Authorize ZKFG Liquidation Offer Capped at $0.15 per Token",
+   "source_url": "https://www.01resolved.com/zklsol/proposals/BWachMwZJZS9y6pDuYFr7xusQZU3azNGSsm2jeRj7qXb"
+  },
+  {
+   "date": "2026-06-15",
+   "event": "Decision market rejected: Take ZKFG private",
+   "source_url": "https://www.01resolved.com/zklsol/proposals/Fi9CjytnPxRjyPjCcy7AoowoY9sDHfBSWo65iR6mGXfU"
+  },
+  {
+   "date": "2026-06-20",
+   "event": "Decision market approved: Take ZKFG private round 2",
+   "source_url": "https://www.01resolved.com/zklsol/proposals/APk1tpQq75LyrMmE4ryhuEjV37qggVaqrJgYpzKJ975z"
+  }
+ ],
+ "sources": [
+  "https://metadao.fi/companies/zklsol",
+  "https://www.01resolved.com/zklsol/overview",
+  "https://www.01resolved.com/ai/projects/zklsol.md",
+  "https://solanafloor.com/news/zinc-and-zkfg-at-war-over-ownership-and-governance-rights",
+  "https://www.blocmates.com/articles/metadao-projects-distilled"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium"
+}

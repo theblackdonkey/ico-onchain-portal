@@ -1,0 +1,135 @@
+{
+ "slug": "fjord-foundry",
+ "name": "Fjord Foundry",
+ "token_symbol": "FJO",
+ "summary_pt": "A Fjord Foundry (ex-Copper Launch) é a plataforma que popularizou os LBPs sobre a Balancer como formato de lançamento justo de tokens. Em abril de 2024 vendeu seu próprio token FJO em um LBP na própria plataforma, arrecadando US$ 15,35 milhões, o maior LBP daquele ano. Pelo menos 90% do lucro da plataforma é destinado à recompra de FJO.",
+ "summary_en": "Fjord Foundry (formerly Copper Launch) is the platform that popularized Balancer-based LBPs as a fair token launch format. In April 2024 it sold its own FJO token via an LBP on its own platform, raising $15.35M, the largest LBP of that year. At least 90% of platform profits are earmarked for FJO buybacks.",
+ "category": "DeFi",
+ "website": "https://www.fjordfoundry.com",
+ "x_handle": "FjordFoundry",
+ "founders": [
+  {
+   "name": "Andrew Hayes",
+   "role": "CEO",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum"
+ ],
+ "launchpad": "Fjord Foundry",
+ "launchpad_url": "https://app.fjordfoundry.com/token-sales",
+ "sale_type": "LBP",
+ "sale_start": "2024-04-16",
+ "sale_end": "2024-04-19",
+ "tge_date": "2024-04-20",
+ "raise_target_usd": null,
+ "raise_amount_usd": 15350000,
+ "sale_price_usd": 2.32,
+ "fdv_at_sale_usd": 232000000,
+ "tokens_sold": 7500000,
+ "total_supply": 100000000,
+ "tokenomics": [
+  {
+   "bucket": "Concave",
+   "pct": 20,
+   "vesting": "18 months linear"
+  },
+  {
+   "bucket": "Team equity",
+   "pct": 15,
+   "vesting": "6-month cliff, 24 months linear"
+  },
+  {
+   "bucket": "Treasury shelf",
+   "pct": 15.5,
+   "vesting": "32 months linear"
+  },
+  {
+   "bucket": "Seed round",
+   "pct": 14.5,
+   "vesting": "10% at TGE, 18 months linear"
+  },
+  {
+   "bucket": "Ecosystem development",
+   "pct": 9,
+   "vesting": "32 months linear"
+  },
+  {
+   "bucket": "Fjord LBP",
+   "pct": 7.5,
+   "vesting": "No vesting"
+  },
+  {
+   "bucket": "Seed extension",
+   "pct": 7,
+   "vesting": "10% at TGE, 18 months linear"
+  },
+  {
+   "bucket": "Former contributors",
+   "pct": 5,
+   "vesting": "6-month cliff, 24 months linear"
+  },
+  {
+   "bucket": "Public airdrop",
+   "pct": 4,
+   "vesting": "3 months linear"
+  },
+  {
+   "bucket": "Balancer DAO",
+   "pct": 1.5,
+   "vesting": "18 months linear"
+  },
+  {
+   "bucket": "Liquidity seeding",
+   "pct": 1,
+   "vesting": "Minted at TGE, reserved"
+  },
+  {
+   "bucket": "Advisors",
+   "pct": 0.25,
+   "vesting": "6-month cliff, 12 months linear"
+  }
+ ],
+ "vesting_summary": "LBP tokens fully unlocked; seed rounds at US$0.20 and US$0.24 (10% TGE + 18m linear); team 6m cliff + 24m (Fjord docs). sale_price_usd is the LBP closing price (start 5.36). Note: the official Fjord docs give several allocations as approximate (~14.5%, ~7%, ~4%, ~15.5%), so the listed buckets sum to 100.25%.",
+ "governance_type": "foundation",
+ "governance_notes": "Company-run platform (acquired by Concave in July 2023 per Dealroom); FJO has buyback/staking utility, no token-voting DAO controlling the treasury.",
+ "dao_url": null,
+ "treasury_controlled_by_dao": false,
+ "coingecko_id": "fjord-foundry",
+ "contract_address": "0x69457a1c9ec492419344da01daf0df0e0369d5d0",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2022-09-01",
+   "event": "Copper rebrands to Fjord Foundry",
+   "source_url": "https://medium.com/@fjordfoundry/discovery-starts-here-fjord-foundry-ce281d63ca1"
+  },
+  {
+   "date": "2024-03-13",
+   "event": "US$4.3M seed round (Mechanism, Lemniscap)",
+   "source_url": "https://www.coindesk.com/tech/2024/03/06/protocol-latest-tech-news-crypto-blockchain/"
+  },
+  {
+   "date": "2024-04-16",
+   "event": "FJO LBP starts at US$5.36",
+   "source_url": "https://cryptobriefing.com/fjord-foundry-over-15-million/"
+  },
+  {
+   "date": "2024-04-19",
+   "event": "LBP ends at US$2.32 with US$15.35M raised",
+   "source_url": "https://cryptobriefing.com/fjord-foundry-over-15-million/"
+  }
+ ],
+ "sources": [
+  "https://help.fjordfoundry.com/fjord-foundry-docs/tokenomics/fjo-token",
+  "https://cryptobriefing.com/fjord-foundry-over-15-million/",
+  "https://www.dlnews.com/articles/defi/fjord-foundry-raises-15-million-in-fjo-token-sale/",
+  "https://www.coinlive.com/news-flash/494824",
+  "https://www.cbinsights.com/company/fjord-foundry/people",
+  "https://www.coingecko.com/en/coins/fjord-foundry"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "high"
+}

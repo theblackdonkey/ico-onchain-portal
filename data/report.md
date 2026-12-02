@@ -1,0 +1,110 @@
+# Relatório de qualidade dos dados
+
+Gerado em 2026-12-02T14:06:48.731Z
+
+- Arquivos lidos: 84
+- Registros válidos: 84
+- Erros de validação: 0
+- Avisos: 0
+- Com série de preços: 76
+
+## Campos ausentes (por campo)
+- **sale_start**: 21/84 — chaingpt, earnm, galaxy-fight-club, gam3s-gg, iguverse, infinex, ink-finance, intuition, kingdomx, lombard, momentum, okletsplay…
+- **treasury_controlled_by_dao**: 17/84 — almanak, aztec, espresso, falcon-finance, flying-tulip, fogo, infinex, intuition, lombard, momentum, openmind, sahara-ai…
+- **tge_date**: 12/84 — assangedao, autonolas, camelot, kima-network, lightlink, minterest, moondao, shutter, sport-fun, squid, theoriq, usd-ai
+- **x_handle**: 9/84 — earnm, ink-finance, kima-network, laso-finance, mori-finance, okletsplay, patex, rip-cars, stable-jack
+- **website**: 8/84 — autolayer, earnm, futardio-cult, ink-finance, mori-finance, okletsplay, patex, stable-jack
+- **sale_price_usd**: 7/84 — assangedao, autonolas, aztec, espresso, infinex, moondao, world-liberty-financial
+- **governance_notes**: 7/84 — espresso, falcon-finance, flying-tulip, megaeth, monad, sahara-ai, zama
+- **raise_amount_usd**: 7/84 — ink-finance, jupiter, openmind, storm-trade, theoriq, uprock, welf
+- **chain**: 5/84 — earnm, kima-network, okletsplay, overlay-protocol, patex
+- **governance_type**: 4/84 — almanak, sharky, uprock, zeus-network
+- **total_supply**: 2/84 — assangedao, moondao
+- **founders**: 2/84 — futardio-cult, superclaw
+- **sale_type**: 1/84 — overlay-protocol
+
+## Completude por projeto
+- earnm: 85% (low)
+- ink-finance: 85% (low)
+- patex: 85% (low)
+- okletsplay: 85% (low)
+- infinex: 89% (medium)
+- theoriq: 89% (medium)
+- espresso: 89% (medium)
+- sahara-ai: 89% (medium)
+- overlay-protocol: 89% (medium)
+- stable-jack: 89% (low)
+- kima-network: 89% (low)
+- assangedao: 89% (medium)
+- moondao: 89% (medium)
+- mori-finance: 93% (high)
+- futardio-cult: 93% (medium)
+- usd-ai: 93% (medium)
+- flying-tulip: 93% (medium)
+- openmind: 93% (medium)
+- zama: 93% (medium)
+- aztec: 93% (medium)
+- intuition: 93% (low)
+- momentum: 93% (medium)
+- yieldbasis: 93% (medium)
+- falcon-finance: 93% (medium)
+- lombard: 93% (high)
+- almanak: 93% (low)
+- welf: 93% (medium)
+- storm-trade: 93% (medium)
+- uprock: 93% (medium)
+- autonolas: 93% (medium)
+- rip-cars: 96% (medium)
+- laso-finance: 96% (high)
+- squid: 96% (medium)
+- superclaw: 96% (medium)
+- fogo: 96% (medium)
+- sport-fun: 96% (medium)
+- monad: 96% (high)
+- megaeth: 96% (high)
+- plasma: 96% (high)
+- solayer: 96% (high)
+- world-liberty-financial: 96% (high)
+- autolayer: 96% (medium)
+- lightlink: 96% (medium)
+- sharky: 96% (low)
+- gam3s-gg: 96% (medium)
+- zeus-network: 96% (medium)
+- shutter: 96% (high)
+- jupiter: 96% (medium)
+- spartadex: 96% (medium)
+- chaingpt: 96% (high)
+- iguverse: 96% (low)
+- camelot: 96% (medium)
+- kingdomx: 96% (low)
+- minterest: 96% (medium)
+- galaxy-fight-club: 96% (medium)
+- final: 100% (medium)
+- 1609sat: 100% (high)
+- cope: 100% (medium)
+- the-inner-table: 100% (high)
+- the-syndicate: 100% (high)
+- hivebits: 100% (high)
+- ethos: 100% (medium)
+- umia: 100% (high)
+- kimia: 100% (high)
+- ordr-trade: 100% (high)
+- credible-finance: 100% (high)
+- jurassic-finance: 100% (high)
+- p2p-protocol: 100% (high)
+- ranger-finance: 100% (medium)
+- solomon: 100% (high)
+- paystream: 100% (high)
+- zklsol: 100% (medium)
+- loyal: 100% (high)
+- avici: 100% (high)
+- umbra: 100% (high)
+- boundless: 100% (medium)
+- omnipair: 100% (medium)
+- pump-fun: 100% (high)
+- mtncapital: 100% (high)
+- debridge: 100% (medium)
+- sanctum: 100% (high)
+- nostra: 100% (medium)
+- fjord-foundry: 100% (high)
+- rss3: 100% (high)
