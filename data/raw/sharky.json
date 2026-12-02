@@ -131,5 +131,10 @@
   "https://www.linkedin.com/in/restuta/"
  ],
  "last_verified": "2026-12-02",
- "confidence": "low"
+ "confidence": "low",
+ "sale_price_kind": "curve_floor",
+ "data_notes": [
+  "The $1.06 sale price comes only from CoinCarp; the token never traded near it on tracked venues (CoinGecko ATH $0.52). The 1% public bucket conflicts with the 5M (5%) LFG launch pool, which may sit in the liquidity bucket.",
+  "Governance type not determined from a primary source."
+ ]
 }

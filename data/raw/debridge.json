@@ -33,7 +33,7 @@
  "raise_amount_usd": 2870000,
  "sale_price_usd": 0.025,
  "fdv_at_sale_usd": 250000000,
- "tokens_sold": 200000000,
+ "tokens_sold": 114800000,
  "total_supply": 10000000000,
  "tokenomics": [
   {
@@ -101,5 +101,11 @@
   "https://debridge.com/learn/blog/debridge-introduces-dbr/"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "tokens_offered": 200000000,
+ "data_notes": [
+  "The Alpha Vault offered 200M DBR at $0.025; deposits of $2.87M (57% of the pool) mean about 114.8M DBR sold, with unused tokens returned to the Community & Launch bucket.",
+  "The launch post describes DBR as the governance token, with DBR staking for DAO votes to come later and the Ecosystem bucket held in a governance multisig."
+ ],
+ "sale_price_kind": "fixed"
 }

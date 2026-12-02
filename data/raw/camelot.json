@@ -99,7 +99,7 @@
  "treasury_controlled_by_dao": false,
  "coingecko_id": "camelot-token",
  "contract_address": "0x3d9907f9a368ad0a51be60f7da3b97cf940982d8",
- "current_status": "active",
+ "current_status": "merged",
  "timeline": [
   {
    "date": "2022-11-29",
@@ -110,6 +110,11 @@
    "date": "2022-12-05",
    "event": "Public sale ends, ~US$3.8M raised",
    "source_url": "https://vorpaxis.substack.com/p/a-look-into-camelot"
+  },
+  {
+   "date": "2026-09-22",
+   "event": "Camelot and Cypher merge under the Frontier brand, moving to Uniswap v4 infrastructure",
+   "source_url": "https://www.kucoin.com/news/flash/camelot-and-cypher-merge-as-frontier-shift-to-uniswap-v4-infrastructure"
   }
  ],
  "sources": [
@@ -119,8 +124,13 @@
   "https://vorpaxis.substack.com/p/a-look-into-camelot",
   "https://www.coingecko.com/en/coins/camelot-token",
   "https://naut.so/projects/camelot",
-  "https://forum.arbitrum.foundation/t/camelot-final-stip-round-1/17200"
+  "https://forum.arbitrum.foundation/t/camelot-final-stip-round-1/17200",
+  "https://www.kucoin.com/news/flash/camelot-and-cypher-merge-as-frontier-shift-to-uniswap-v4-infrastructure"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "data_notes": [
+  "Camelot merged with Cypher into Frontier in September 2026 (@camelotdex now points to @FrontierLaunch). The price series has a 21-day gap from 2026-09-21 around the migration."
+ ],
+ "sale_price_kind": "derived"
 }

@@ -9,12 +9,12 @@
  "x_handle": "OfficialMoonDAO",
  "founders": [
   {
-   "name": "Pablo (first name as cited)",
+   "name": "Pablo Moncada-Larrotiz",
    "role": "Co-founder",
    "x_or_linkedin": null
   },
   {
-   "name": "Kori (first name as cited)",
+   "name": "Kori Rogers",
    "role": "Co-founder",
    "x_or_linkedin": null
   }
@@ -26,11 +26,11 @@
  "launchpad": "Juicebox",
  "launchpad_url": "https://docs.juicebox.money/blog/moondao-config/",
  "sale_type": "Juicebox funding cycle (1 ETH = 1,000,000 MOONEY: 50% to contributor, 50% reserved)",
- "sale_start": "2021-12",
- "sale_end": null,
+ "sale_start": "2021-12-17",
+ "sale_end": "2022-01",
  "tge_date": null,
  "raise_target_usd": null,
- "raise_amount_usd": 8300000,
+ "raise_amount_usd": 8100000,
  "sale_price_usd": null,
  "fdv_at_sale_usd": null,
  "tokens_sold": null,
@@ -67,5 +67,8 @@
   "https://docs.juicebox.money/blog/moondao-highlight/"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "data_notes": [
+  "Juicebox: over 2,600 ETH (~$8.1M) raised by the end of January 2022; the project was created on December 17, 2021."
+ ]
 }

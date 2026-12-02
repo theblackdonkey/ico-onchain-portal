@@ -40,7 +40,7 @@
  "sale_price_usd": 0.1,
  "fdv_at_sale_usd": 10000000,
  "tokens_sold": 1000000,
- "total_supply": 100000000,
+ "total_supply": 39720896,
  "tokenomics": [
   {
    "bucket": "Ecosystem rewards",
@@ -124,8 +124,14 @@
   "https://dropstab.com/coins/spartadex/vesting",
   "https://web.archive.org/web/2025/https://spartadex.medium.com/the-troy-event-the-transition-to-sparta-3-0-bc04f9db49c8",
   "https://forum.arbitrum.foundation/t/spartadex-ltipp-application-final/21997",
-  "https://forum.arbitrum.foundation/t/spartadex-final-stip-round-1/16709"
+  "https://forum.arbitrum.foundation/t/spartadex-final-stip-round-1/16709",
+  "https://api.coingecko.com/api/v3/coins/spartadex"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "data_notes": [
+  "The SPARTA contract 0x11f98…ce9a8 trades on Arbitrum (GeckoTerminal SPARTA/USDC pool); CoinGecko labels the same address as Linea. In Aug 2024 the Troy Event burned 60.25M unvested tokens, leaving ~37.85M. The price series has long gaps (2025-02 to 2025-06, 2025-08 to 2026-07) from thin trading. The $0.10 IDO price comes from aggregators."
+ ],
+ "supply_at_sale": 100000000,
+ "sale_price_kind": "fixed"
 }

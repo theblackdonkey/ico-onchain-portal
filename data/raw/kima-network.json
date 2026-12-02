@@ -31,7 +31,7 @@
  "sale_type": "fixed price",
  "sale_start": "2024-11-15",
  "sale_end": "2024-11-22",
- "tge_date": null,
+ "tge_date": "2024-11-26",
  "raise_target_usd": 650000,
  "raise_amount_usd": 650000,
  "sale_price_usd": 0.214,
@@ -131,8 +131,10 @@
   "https://www.crunchbase.com/organization/kima-0c84",
   "https://app.tokenomics.com/tokenomics/kima-network",
   "https://dropstab.com/coins/kima/vesting",
-  "https://cryptorank.io/price/kimafinance/vesting"
+  "https://cryptorank.io/price/kimafinance/vesting",
+  "https://ourcryptotalk.com/news/kima-network-announces-tge-on-november-26th"
  ],
  "last_verified": "2026-12-02",
- "confidence": "low"
+ "confidence": "low",
+ "sale_price_kind": "fixed"
 }

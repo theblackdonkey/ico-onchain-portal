@@ -33,7 +33,7 @@
  "sale_type": "fixed price, merit-based allocation",
  "sale_start": "2026-06-30",
  "sale_end": "2026-07-03",
- "tge_date": null,
+ "tge_date": "2026-08-04",
  "raise_target_usd": 2250000,
  "raise_amount_usd": 2250000,
  "sale_price_usd": 0.045,
@@ -105,9 +105,11 @@
   "https://api.coingecko.com/api/v3/coins/squid-3",
   "https://docs.squidrouter.com/usdquid-token/quid-token/quid-utility",
   "https://www.squidrouter.com/about",
-  "https://www.squidrouter.com/blog/state-of-squid"
+  "https://www.squidrouter.com/blog/state-of-squid",
+  "https://www.squidrouter.com/blog/quid-officially-live-announcement"
  ],
  "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "sale_price_kind": "fixed"
 }

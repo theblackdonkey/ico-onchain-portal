@@ -7,7 +7,7 @@ const RAW = '/workspace/ico-portal/data/raw/';
 const SLUGS = (process.env.SLUGS || 'megaeth,assangedao,moondao,lightlink,kingdomx,galaxy-fight-club,zeus-network,lombard,debridge,world-liberty-financial,aztec,flying-tulip,1609sat,iguverse,mtncapital,monad,pump-fun,zama').split(',');
 const M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const expDate = (s) => (!s ? '—' : s.length === 7 ? `${M[+s.slice(5) - 1]} ${s.slice(0, 4)}` : `${M[+s.slice(5, 7) - 1]} ${+s.slice(8)}, ${s.slice(0, 4)}`);
-const parseNum = (t) => { if (t == null) return null; const m = t.replace(/[$,×%\s*]/g, '').match(/^(-?[\d.]+)([KMBT]?)$/); if (!m) return NaN; return parseFloat(m[1]) * { '': 1, K: 1e3, M: 1e6, B: 1e9, T: 1e12 }[m[2]]; };
+const parseNum = (t) => { if (t == null) return null; t = String(t).trim().split(/\s(?=[A-Za-z(÷])/)[0]; const m = t.replace(/[$,×%\s*]/g, '').match(/^(-?[\d.]+)([KMBT]?)$/); if (!m) return NaN; return parseFloat(m[1]) * { '': 1, K: 1e3, M: 1e6, B: 1e9, T: 1e12 }[m[2]]; };
 const close = (a, b, tol) => (a == null && b == null) || (a != null && b != null && Math.abs(a - b) <= tol * Math.max(Math.abs(b), 1e-12));
 const b = await chromium.launch(); const p = await (await b.newContext({ viewport: { width: 1360, height: 900 }, locale: 'en-US' })).newPage();
 let bad = 0, checks = 0; const rows = [];
@@ -19,7 +19,7 @@ for (const slug of SLUGS) {
   await p.goto(base + '#/p/' + slug); await p.waitForSelector('.proj-page'); await p.waitForTimeout(300);
   const kv = await p.evaluate(() => Object.fromEntries([...document.querySelectorAll('.kv > div')].map((e) => [e.querySelector('dt').textContent, e.querySelector('dd').textContent])));
   const kpis = await p.evaluate(() => [...document.querySelectorAll('.kpis .stat')].map((e) => [e.querySelector('span').textContent.trim(), e.querySelector('b').textContent.trim()]));
-  const K = Object.fromEntries(kpis);
+  const K = Object.fromEntries(kpis.map(([k, v]) => [k.startsWith('Sale price') ? 'Sale price' : k, v]));
   const tol = 0.006; // compact formats round to 2-3 significant digits
   const exp = r.raise_amount_usd ?? r.raise_target_usd;
   chk(slug, 'KPI raised/target', K['Raised'] ?? K['Raise target'], exp, close(parseNum(K['Raised'] ?? K['Raise target']), exp, exp == null ? 0 : 0.02) || (exp == null && (K['Raised'] ?? K['Raise target']) === '—'));

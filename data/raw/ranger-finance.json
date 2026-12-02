@@ -27,14 +27,14 @@
  "launchpad_url": "https://metadao.fi/companies/ranger",
  "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
  "sale_start": "2026-01-06",
- "sale_end": "2026-01-06",
- "tge_date": "2026-01-06",
+ "sale_end": "2026-01-10",
+ "tge_date": "2026-01-10",
  "raise_target_usd": 6000000,
  "raise_amount_usd": 8000000,
  "sale_price_usd": 0.8,
  "fdv_at_sale_usd": 20502306.4,
  "tokens_sold": 10000000,
- "total_supply": 25627883,
+ "total_supply": 4658907,
  "tokenomics": [
   {
    "bucket": "Public Sale/ICO",
@@ -52,9 +52,14 @@
    "vesting": "Performance package (7.6M RNGR): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2027-07-04"
   },
   {
-   "bucket": "Investor",
-   "pct": 20,
-   "vesting": "Pre-existing investors; terms per project disclosure (see sources)"
+   "bucket": "Investors",
+   "pct": 17.0,
+   "vesting": "4,356,250 RNGR, linear over 24 months"
+  },
+  {
+   "bucket": "Ambassadors & ecosystem partners",
+   "pct": 3.0,
+   "vesting": "768,750 RNGR: 25% at TGE, rest linear over 6 months"
   }
  ],
  "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (7.6M RNGR) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2027-07-04.",
@@ -62,7 +67,7 @@
  "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $86,398,012.123099; contributors: 8,761.",
  "dao_url": "https://www.01resolved.com/ranger/proposals",
  "treasury_controlled_by_dao": true,
- "coingecko_id": "ranger",
+ "coingecko_id": null,
  "contract_address": "RNGRtJMbCveqCp7AC6U95KmrdKecFckaJZiWbPGmeta",
  "current_status": "liquidated",
  "timeline": [
@@ -98,8 +103,22 @@
   "https://www.01resolved.com/ai/projects/ranger.md",
   "https://metadao.fi/decisions/rngr-003",
   "https://solanafloor.com/news/ranger-finance-winds-down",
-  "http://www.rootdata.com/projects/detail/Ranger?k=MTU0NjM%3D"
+  "http://www.rootdata.com/projects/detail/Ranger?k=MTU0NjM%3D",
+  "https://en.theblockbeats.news/news/60817",
+  "https://api.mainnet-beta.solana.com",
+  "https://api.coingecko.com/api/v3/coins/ranger",
+  "https://coins.llama.fi/prices/first/solana:RNGRtJMbCveqCp7AC6U95KmrdKecFckaJZiWbPGmeta"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "supply_at_sale": 25625000,
+ "price_source": {
+  "provider": "llama",
+  "key": "solana:RNGRtJMbCveqCp7AC6U95KmrdKecFckaJZiWbPGmeta",
+  "note": "CoinGecko id \"ranger\" returns 404; DefiLlama prices the mint directly"
+ },
+ "data_notes": [
+  "Announced supply 25,625,000 (10M ICO, 4,356,250 investors, 7.6M team, 768,750 ambassadors, ~2.9M liquidity); on-chain supply is 4,658,907 after the liquidation approved on 2026-03-05. Post-liquidation trading is residual, and the price series has a gap from 2026-03-04 to 2026-05-07."
+ ],
+ "sale_price_kind": "derived"
 }

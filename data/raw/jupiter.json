@@ -34,7 +34,7 @@
  "sale_price_usd": 0.4032,
  "fdv_at_sale_usd": null,
  "tokens_sold": 250000000,
- "total_supply": 10000000000,
+ "total_supply": 6861485487,
  "tokenomics": [
   {
    "bucket": "Community airdrops (\"Jupuary\", 4 rounds)",
@@ -88,8 +88,14 @@
   "https://discuss.jup.ag/t/retrospective-2-lfg/22111",
   "http://meow.bio/jup-1.html",
   "https://docs.jup.ag/user-docs/more/jup-token/tokenomics",
-  "https://www.coingecko.com/learn/what-is-jupiter-crypto-solana"
+  "https://www.coingecko.com/learn/what-is-jupiter-crypto-solana",
+  "https://api.coingecko.com/api/v3/coins/jupiter-exchange-solana"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "supply_at_sale": 10000000000,
+ "sale_price_kind": "curve_floor",
+ "data_notes": [
+  "JUP was sold through a single-sided DLMM launch pool with prices from $0.4032 to $0.6987; $0.4032 is the floor. Total supply was cut from 10B to ~6.86B by community vote. No primary source states the USDC total taken in by the pool."
+ ]
 }

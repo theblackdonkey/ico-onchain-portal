@@ -113,5 +113,9 @@
   "https://linkedin.com/in/alexander-ingwersen-5542b3175"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "data_notes": [
+  "The official tokenomics table sums to 50,833,333 WELF (101.66%) against a 50M max supply: Strategic/KOL is listed as 1,666,666.67. Secondary sources give 833,333 (1.67%), which would sum to exactly 50M. The record keeps the official figures. The public round totals 972,222 WELF across Polkastarter and Ape Terminal; tokens sold here count Polkastarter only."
+ ],
+ "sale_price_kind": "fixed"
 }

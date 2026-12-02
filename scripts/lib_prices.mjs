@@ -17,9 +17,12 @@ async function getJson(u, headers = {}, tries = 4) {
 }
 
 /** First timestamp (ms) DefiLlama has for a CoinGecko id, or null. */
+// A DefiLlama coin key: "coingecko:<id>" or "<chain>:<address>" (e.g. "solana:<mint>"). A bare id is a CoinGecko id.
+export const llamaKey = (id) => (String(id).includes(':') ? String(id) : `coingecko:${id}`);
 export async function llamaFirst(cgId) {
-  const j = await getJson(`https://coins.llama.fi/prices/first/coingecko:${encodeURIComponent(cgId)}`);
-  const c = j.coins?.[`coingecko:${cgId}`];
+  const k = llamaKey(cgId);
+  const j = await getJson(`https://coins.llama.fi/prices/first/${k}`);
+  const c = j.coins?.[k];
   return c?.timestamp ? c.timestamp * 1000 : null;
 }
 
@@ -28,9 +31,10 @@ export async function llamaRange(cgId, fromMs, toMs = Date.now()) {
   const out = new Map();
   const CH = 300; // days per request
   for (let s = dayStart(fromMs); s <= toMs; s += CH * DAY) {
-    const u = `https://coins.llama.fi/chart/coingecko:${encodeURIComponent(cgId)}?start=${Math.floor(s / 1000)}&span=${CH}&period=1d`;
+    const k = llamaKey(cgId);
+    const u = `https://coins.llama.fi/chart/${k}?start=${Math.floor(s / 1000)}&span=${CH}&period=1d`;
     const j = await getJson(u);
-    for (const p of j.coins?.[`coingecko:${cgId}`]?.prices || []) if (p.price > 0 && p.timestamp * 1000 <= toMs + DAY) out.set(dayStart(p.timestamp * 1000), p.price);
+    for (const p of j.coins?.[k]?.prices || []) if (p.price > 0 && p.timestamp * 1000 <= toMs + DAY) out.set(dayStart(p.timestamp * 1000), p.price);
     await sleep(300);
   }
   return [...out].sort((a, b) => a[0] - b[0]);
@@ -51,4 +55,31 @@ export function overlapDiff(a, b) {
   const mb = new Map(b.map(([t, p]) => [dayStart(t), p]));
   const d = []; for (const [t, p] of a) { const q = mb.get(dayStart(t)); if (q) d.push(Math.abs(p - q) / q); }
   d.sort((x, y) => x - y); return { n: d.length, median: d.length ? d[d.length >> 1] : null, max: d.length ? d[d.length - 1] : null };
+}
+
+/** Latest DefiLlama price for a key (see llamaKey), or null. */
+export async function llamaNow(id) {
+  const k = llamaKey(id);
+  const j = await getJson(`https://coins.llama.fi/prices/current/${k}`);
+  return j.coins?.[k]?.price ?? null;
+}
+
+// GeckoTerminal (free public API, no key; daily OHLCV limited to the last ~180 days).
+const GT = 'https://api.geckoterminal.com/api/v2';
+const gtGet = (u) => getJson(GT + u, { accept: 'application/json;version=20230302' });
+// record chain name -> GeckoTerminal network id
+export const GT_NETWORK = { Solana: 'solana', Ethereum: 'eth', Base: 'base', 'BNB Chain': 'bsc', Arbitrum: 'arbitrum', Polygon: 'polygon_pos', Optimism: 'optimism', Avalanche: 'avax', Linea: 'linea', Sui: 'sui-network', TON: 'ton', Starknet: 'starknet-alpha', Mantle: 'mantle', Sonic: 'sonic', MegaETH: 'megaeth', Monad: 'monad', Plasma: 'plasma' };
+
+/** Daily closes [[day_ms, close]] for one pool (base token priced in USD). */
+export async function geckoterminalPoolDaily(network, pool, fromMs = 0) {
+  const j = await gtGet(`/networks/${network}/pools/${pool}/ohlcv/day?aggregate=1&limit=1000&currency=usd&token=base`);
+  const rows = j.data?.attributes?.ohlcv_list || [];
+  return rows.map((r) => [dayStart(r[0] * 1000), r[4]]).filter(([t, p]) => p > 0 && t >= dayStart(fromMs)).sort((a, b) => a[0] - b[0]);
+}
+
+/** Current USD price of a token on GeckoTerminal (aggregated over its pools), or null. */
+export async function geckoterminalTokenPrice(network, address) {
+  const j = await gtGet(`/networks/${network}/tokens/${address}`);
+  const p = Number(j.data?.attributes?.price_usd);
+  return Number.isFinite(p) && p > 0 ? p : null;
 }

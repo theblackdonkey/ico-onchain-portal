@@ -14,7 +14,7 @@
    "x_or_linkedin": null
   }
  ],
- "chain": "Ethereum",
+ "chain": "Base",
  "token_chains": [
   "Base"
  ],
@@ -100,5 +100,9 @@
  ],
  "last_verified": "2026-12-02",
  "confidence": "low",
- "_collector": "curated"
+ "_collector": "curated",
+ "data_notes": [
+  "Price and FDV are CoinList terms ($0.075 vested, $0.085 unlocked) while the raise ($900,481) is the Legion round (13,333,333 TRUST, ~$0.0675). Vesting for the Foundation and Labs buckets differs in the project filing on Blockworks Token Transparency; that page could not be reopened, so the record is unchanged."
+ ],
+ "sale_price_kind": "fixed"
 }

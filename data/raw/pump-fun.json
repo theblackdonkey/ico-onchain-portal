@@ -35,10 +35,10 @@
  "sale_end": "2025-07-12",
  "tge_date": "2025-07-12",
  "raise_target_usd": 600000000,
- "raise_amount_usd": 600000000,
+ "raise_amount_usd": 500000000,
  "sale_price_usd": 0.004,
  "fdv_at_sale_usd": 4000000000,
- "tokens_sold": 150000000000,
+ "tokens_sold": 125000000000,
  "total_supply": 1000000000000,
  "tokenomics": [
   {
@@ -112,9 +112,15 @@
   "https://www.coindesk.com/markets/2025/07/12/pumpfun-swiftly-raises-500m-in-public-sale-at-4b-fully-diluted-valuation",
   "https://blockworks.com/token-transparency/filing/pump",
   "https://www.coindesk.com/markets/2025/07/09/pumpfun-to-launch-pump-token-via-ico-on-july-12",
-  "https://api.coingecko.com/api/v3/coins/pump-fun"
+  "https://api.coingecko.com/api/v3/coins/pump-fun",
+  "https://www.dlnews.com/articles/markets/pumpfun-ico-raise-500m-minutes-token-allocation-scale-back/"
  ],
  "last_verified": "2026-12-02",
  "confidence": "high",
- "_collector": "curated"
+ "_collector": "curated",
+ "tokens_offered": 150000000000,
+ "data_notes": [
+  "Pump.fun had announced 150B PUMP for the public sale at $0.004 ($600M); the live dashboard showed 125B sold for $500M (DL News). Some outlets report $600M, which likely includes exchange partner sales."
+ ],
+ "sale_price_kind": "fixed"
 }

@@ -88,7 +88,7 @@
  "treasury_controlled_by_dao": null,
  "coingecko_id": "almanak",
  "contract_address": "0xdefa1d21c5f1cbeac00eeb54b44c7d86467cc3a3",
- "current_status": "active",
+ "current_status": "sunset",
  "timeline": [
   {
    "date": "2025-08-21",
@@ -119,9 +119,14 @@
   "https://app.tokenomics.com/tokenomics/almanak/unlocks",
   "https://www.coindesk.com/price/almanak",
   "https://www.rootdata.com/projects/detail/Almanak?k=NTk4Nw%3D%3D",
-  "https://app.dealroom.co/companies/almanak_1"
+  "https://app.dealroom.co/companies/almanak_1",
+  "https://app.almanak.co/sunset"
  ],
  "last_verified": "2026-12-02",
  "confidence": "low",
- "_collector": "curated"
+ "_collector": "curated",
+ "data_notes": [
+  "The Almanak platform was sunset: Edge, Build and Strategy deployments are no longer active and users withdraw funds from their own Safe wallets; the token still trades. Founder name spellings (Michal Herzyk, Lukasz Napiorkowski per the Swiss commercial register) were not re-confirmed here."
+ ],
+ "sale_price_kind": "fixed"
 }

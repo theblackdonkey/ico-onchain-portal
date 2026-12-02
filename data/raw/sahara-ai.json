@@ -19,7 +19,7 @@
    "x_or_linkedin": null
   }
  ],
- "chain": "BNB Chain / Ethereum (Buidlpad)",
+ "chain": "Ethereum",
  "token_chains": [
   "Ethereum",
   "BNB Chain"
@@ -86,7 +86,12 @@
   "https://coinlaunch.space/launchpads/buidlpad/",
   "https://api.coingecko.com/api/v3/coins/sahara-ai"
  ],
- "last_verified": "2026-12-01",
+ "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "sale_chain": "BNB Chain / Ethereum (Buidlpad)",
+ "data_notes": [
+  "The 1.4167% Buidlpad sale sits inside the Community & ecosystem bucket; there is no separate public-sale bucket."
+ ],
+ "sale_price_kind": "fixed"
 }

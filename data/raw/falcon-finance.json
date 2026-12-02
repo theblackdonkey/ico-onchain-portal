@@ -6,7 +6,7 @@
  "summary_en": "Falcon Finance is universal collateral infrastructure minting the USDf synthetic dollar against many assets including RWAs. Its September 2025 Buidlpad community sale offered $4M of FF at $0.035 ($350M FDV) for Tier-1 users and $0.045 for others, receiving $112.8M in commitments (~28x).",
  "category": "DeFi",
  "website": "https://falcon.finance/",
- "x_handle": "FalconStable",
+ "x_handle": "falconfinance",
  "founders": [
   {
    "name": "Andrei Grachev",
@@ -14,7 +14,7 @@
    "x_or_linkedin": null
   }
  ],
- "chain": "Ethereum / BNB Chain (Buidlpad)",
+ "chain": "Ethereum",
  "token_chains": [
   "Ethereum"
  ],
@@ -44,7 +44,7 @@
   {
    "bucket": "Team & early contributors",
    "pct": 20,
-   "vesting": null
+   "vesting": "1-year cliff, then 3-year vesting"
   },
   {
    "bucket": "Community airdrops & launchpad sale",
@@ -59,12 +59,12 @@
   {
    "bucket": "Investors",
    "pct": 4.5,
-   "vesting": null
+   "vesting": "1-year cliff, then 3-year vesting"
   }
  ],
  "vesting_summary": "Sale tokens 100% unlocked at TGE; 2.34B FF circulating at TGE.",
  "governance_type": "foundation",
- "governance_notes": null,
+ "governance_notes": "FF is the governance token; sFF holder governance (proposals and voting) is marked \"Coming Soon\" in the docs, so no token voting is live.",
  "dao_url": null,
  "treasury_controlled_by_dao": null,
  "coingecko_id": "falcon-finance-ff",
@@ -97,9 +97,23 @@
   "https://chainwire.org/2025/09/24/falcon-finance-sets-community-sale-record-on-buidlpad-with-113m-ff-token-commitment/",
   "https://chainwire.org/2025/09/10/falcon-finance-announced-ff-and-community-sale-on-buidlpad/",
   "https://docs.falcon.finance/ff-token/ff-tokenomics/",
-  "https://api.coingecko.com/api/v3/coins/falcon-finance-ff"
+  "https://api.coingecko.com/api/v3/coins/falcon-finance-ff",
+  "https://falcon.finance/",
+  "https://docs.falcon.finance/sff-token/governance/"
  ],
- "last_verified": "2026-12-01",
+ "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "sale_price_alt": [
+  {
+   "kind": "fixed",
+   "usd": 0.045,
+   "note": "Tier 2 ($450M FDV, all KYC-verified users)"
+  }
+ ],
+ "data_notes": [
+  "Sale had two tiers: $0.035 (Tier 1, $350M FDV) and $0.045 (Tier 2, $450M FDV); price, FDV and ROI use Tier 1."
+ ],
+ "sale_chain": "BNB Chain / Ethereum (Buidlpad)",
+ "sale_price_kind": "fixed"
 }

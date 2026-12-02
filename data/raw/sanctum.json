@@ -49,7 +49,7 @@
  "sale_price_usd": 0.15,
  "fdv_at_sale_usd": 150000000,
  "tokens_sold": 50000000,
- "total_supply": 1000000000,
+ "total_supply": 729960752,
  "tokenomics": [
   {
    "bucket": "Community reserve",
@@ -123,8 +123,14 @@
   "https://meteoraag.medium.com/dlmm-case-study-the-cloud-launch-08eaa5ab3b9c",
   "https://naut.so/projects/sanctum",
   "https://blockworks.com/token-transparency/filing/cloud",
-  "https://sanctum.so/blog/introducing-cloud-sanctum-governance-token"
+  "https://sanctum.so/blog/introducing-cloud-sanctum-governance-token",
+  "https://api.coingecko.com/api/v3/coins/sanctum-2"
  ],
  "last_verified": "2026-12-02",
- "confidence": "high"
+ "confidence": "high",
+ "data_notes": [
+  "The token launched as CLOUD (still CLOUD on GeckoTerminal); CoinGecko now shows the symbol SANC. CoinGecko total supply is 729.96M versus 1B at launch after burns."
+ ],
+ "supply_at_sale": 1000000000,
+ "sale_price_kind": "fixed"
 }

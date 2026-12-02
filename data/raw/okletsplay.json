@@ -100,5 +100,9 @@
   "https://web.archive.org/web/2023/https://medium.com/@okletsplay/announcement-okletsplay-ido-is-happening-on-polkastarter-92d912587268"
  ],
  "last_verified": "2026-12-02",
- "confidence": "low"
+ "confidence": "low",
+ "data_notes": [
+  "Sale figures come only from ICO Drops; no official site, chain, contract or price feed was found."
+ ],
+ "sale_price_kind": "fixed"
 }

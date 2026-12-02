@@ -26,7 +26,7 @@
  "launchpad": "Buidlpad",
  "launchpad_url": "https://buidlpad.com",
  "sale_type": "fixed price, pro-rata",
- "sale_start": null,
+ "sale_start": "2025-10-27",
  "sale_end": "2025-10-28",
  "tge_date": "2025-11-04",
  "raise_target_usd": 4500000,
@@ -96,5 +96,21 @@
  ],
  "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "sale_price_kind": "derived",
+ "sale_price_alt": [
+  {
+   "kind": "fixed",
+   "usd": 0.25,
+   "note": "Tier 1 ($250M FDV, Buidlpad HODL stakers)"
+  },
+  {
+   "kind": "fixed",
+   "usd": 0.35,
+   "note": "Tier 2 ($350M FDV, all verified users)"
+  }
+ ],
+ "data_notes": [
+  "The $0.30 sale price is a blended figure used by trackers; the official offering had two tiers, $0.25 (Tier 1) and $0.35 (Tier 2). Governance is listed as token voting, but the ve(3,3) voting system was not live at the last check."
+ ]
 }

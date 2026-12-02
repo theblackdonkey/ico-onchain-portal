@@ -33,7 +33,7 @@
  "tge_date": null,
  "raise_target_usd": null,
  "raise_amount_usd": 5280000,
- "sale_price_usd": 0.209,
+ "sale_price_usd": 0.106,
  "fdv_at_sale_usd": 209040000,
  "tokens_sold": 49820000,
  "total_supply": 1000000000,
@@ -41,7 +41,7 @@
   {
    "bucket": "Ecosystem Growth Fund",
    "pct": 40,
-   "vesting": "2 months after TGE, then linear over 60 months"
+   "vesting": "2% initial unlock, no lock-up, 60 months vesting"
   },
   {
    "bucket": "Private Seed Raise (VC)",
@@ -64,7 +64,7 @@
    "vesting": "20% initial unlock, 3 months lock-up, variable vesting"
   },
   {
-   "bucket": "Token Generation Event (public LBP on Fjord Foundry)",
+   "bucket": "Token Generation Event (incl. the 5% Fjord LBP)",
    "pct": 6,
    "vesting": "Variable; LBP tokens fully unlocked at TGE, unsold LBP tokens returned to the Ecosystem Growth Fund"
   },
@@ -110,8 +110,20 @@
   "https://icodrops.com/lightlink/",
   "https://www.coingecko.com/en/coins/lightlink",
   "https://lightlink.io/token",
-  "https://lightlink.io/blog/lightlink-tokenomics"
+  "https://lightlink.io/blog/lightlink-tokenomics",
+  "https://blockapex.io/lightlink-case-study/"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "sale_price_kind": "lbp_average",
+ "sale_price_alt": [
+  {
+   "kind": "lbp_close",
+   "usd": 0.209,
+   "note": "final on-chain LBP price"
+  }
+ ],
+ "data_notes": [
+  "Sale price is the LBP average ($5.28M raised / 49.82M LL ≈ $0.106); the LBP closed at ~$0.209, and FDV at sale ($209M) uses the closing price. The price series has gaps of 89 and 29 days."
+ ]
 }

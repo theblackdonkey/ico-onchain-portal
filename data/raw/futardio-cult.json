@@ -23,7 +23,7 @@
  "sale_price_usd": 0.005,
  "fdv_at_sale_usd": 89500.0,
  "tokens_sold": 10000000,
- "total_supply": 17900000,
+ "total_supply": 26799829,
  "tokenomics": [
   {
    "bucket": "Public Sale/ICO",
@@ -66,6 +66,11 @@
    "source_url": "https://www.01resolved.com/futardio-cult/proposals/Hw4KF6uZxdu8demt2z1Z9ePSF9Bxuyqtt3nFgoLK9EHu"
   },
   {
+   "date": "2026-03-10",
+   "event": "Burn of 5M tokens and +0.5M mint (performance package 2)",
+   "source_url": "https://www.01resolved.com/ai/projects/futardio-cult.md"
+  },
+  {
    "date": "2026-03-26",
    "event": "Decision market approved: Allocate $10,000 to Create a FUTARDIO–USDC Meteora DLMM Liquidity Pool",
    "source_url": "https://www.01resolved.com/futardio-cult/proposals/HiihSh8H6D1JAPpDeD8oNwqQ8AkTmYA9QS82p5NPSRhN"
@@ -94,6 +99,11 @@
    "date": "2026-11-28",
    "event": "Decision market approved: Acquire META, OMFG and SOLO by selling FUTARDIO above market",
    "source_url": "https://www.01resolved.com/futardio-cult/proposals/5qQQqgJ6WcMQsvL8BCK9HDxnv36ggkMNx5UjuFb4BCKk"
+  },
+  {
+   "date": "2026-11-29",
+   "event": "+13.39M token mint; supply 26.8M",
+   "source_url": "https://www.01resolved.com/ai/projects/futardio-cult.md"
   }
  ],
  "sources": [
@@ -101,8 +111,14 @@
   "https://www.01resolved.com/futardio-cult/overview",
   "https://www.01resolved.com/ai/projects/futardio-cult.md",
   "https://backable.biz/raises/3EZBeQPQNHYkxnbrMRXG56DK1QRG8DR7VhYAUyvUFBzK/agents.md",
-  "https://01resolved.com/research/01resolved-decision-market-research-report-march-2026/"
+  "https://01resolved.com/research/01resolved-decision-market-research-report-march-2026/",
+  "https://api.mainnet-beta.solana.com"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "supply_at_sale": 17900000,
+ "data_notes": [
+  "Supply changed after the sale (mints on 2026-03-10 and 2026-11-29, 5M burned); tokenomics and FDV at sale are launch-time figures."
+ ],
+ "sale_price_kind": "derived"
 }

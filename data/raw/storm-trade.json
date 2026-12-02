@@ -25,10 +25,10 @@
  "sale_end": "2024-10-15",
  "tge_date": "2024-10-16",
  "raise_target_usd": 200000,
- "raise_amount_usd": null,
+ "raise_amount_usd": 200000,
  "sale_price_usd": 0.012,
  "fdv_at_sale_usd": 12000000,
- "tokens_sold": 16670000,
+ "tokens_sold": 16666667,
  "total_supply": 1000000000,
  "tokenomics": [
   {
@@ -103,8 +103,10 @@
   "https://www.coingecko.com/en/coins/storm-trade",
   "https://hackernoon.com/pioneering-telegram-integrated-defi-an-interview-with-storm-trade-co-founder-denis-vasin",
   "https://naut.so/projects/storm-trade",
-  "https://cryptototem.com/storm-trade/"
+  "https://cryptototem.com/storm-trade/",
+  "https://pad.chaingpt.org/pools/storm-trade"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "sale_price_kind": "fixed"
 }

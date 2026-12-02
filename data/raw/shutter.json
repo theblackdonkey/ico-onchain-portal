@@ -30,7 +30,7 @@
  "raise_target_usd": 2000000,
  "raise_amount_usd": 8310000,
  "sale_price_usd": 0.222,
- "fdv_at_sale_usd": null,
+ "fdv_at_sale_usd": 222000000,
  "tokens_sold": null,
  "total_supply": 1000000000,
  "tokenomics": [
@@ -87,5 +87,17 @@
   "https://naut.so/projects/shutter"
  ],
  "last_verified": "2026-12-02",
- "confidence": "high"
+ "confidence": "high",
+ "sale_price_kind": "lbp_average",
+ "sale_price_alt": [
+  {
+   "kind": "fixed",
+   "usd": 0.247,
+   "note": "LBP starting price"
+  }
+ ],
+ "tokens_offered": 40000000,
+ "data_notes": [
+  "Official: LBP started with 40M SHU, raised 8.31M USDC from 1,996 participants at an average 0.222 USDC; tokens actually sold are not stated. FDV = average price × 1B supply."
+ ]
 }

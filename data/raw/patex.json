@@ -24,7 +24,7 @@
  "launchpad": "DAO Maker",
  "launchpad_url": "https://daomaker.com/company/patex",
  "sale_type": "fixed price",
- "sale_start": null,
+ "sale_start": "2024-02-28",
  "sale_end": "2024-03-04",
  "tge_date": "2024-03-12",
  "raise_target_usd": null,
@@ -108,8 +108,13 @@
   "https://pad.chaingpt.org/blog/post/patex-ido-coming-to-chaingpt-pad-latin-americas-blockchain-powerhouse-gets-ready-to-launch",
   "https://blog.binstarter.io/patex-private-sales/",
   "https://www.kucoin.com/blog/kucoin-ama-with-patex-patex-a-unified-approach-to-regulation-in-the-latam-region",
-  "https://coinmarketcap.com/currencies/patex/"
+  "https://coinmarketcap.com/currencies/patex/",
+  "https://daomaker.com/company/patex"
  ],
  "last_verified": "2026-12-02",
- "confidence": "low"
+ "confidence": "low",
+ "data_notes": [
+  "Website, X handle, chain and contract were not found in a primary source; no price feed."
+ ],
+ "sale_price_kind": "fixed"
 }

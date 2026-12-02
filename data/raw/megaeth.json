@@ -9,6 +9,11 @@
  "x_handle": "megaeth",
  "founders": [
   {
+   "name": "Yilong Li",
+   "role": "Co-founder & CEO",
+   "x_or_linkedin": null
+  },
+  {
    "name": "Lei Yang",
    "role": "Co-founder & CTO",
    "x_or_linkedin": null
@@ -19,7 +24,7 @@
    "x_or_linkedin": null
   }
  ],
- "chain": "Ethereum",
+ "chain": "MegaETH",
  "token_chains": [
   "Ethereum",
   "MegaETH"
@@ -116,7 +121,9 @@
   "https://megaeth-co.gitbook.io/mega-docs/introduction/megalabs",
   "https://api.coingecko.com/api/v3/coins/megaeth"
  ],
- "last_verified": "2026-12-01",
+ "last_verified": "2026-12-02",
  "confidence": "high",
- "_collector": "curated"
+ "_collector": "curated",
+ "sale_chain": "Ethereum",
+ "sale_price_kind": "clearing"
 }

@@ -24,7 +24,7 @@
  "sale_type": "fixed price, merit-based + green shoe",
  "sale_start": "2025-12-16",
  "sale_end": "2025-12-18",
- "tge_date": null,
+ "tge_date": "2026-01-15",
  "raise_target_usd": 3000000,
  "raise_amount_usd": 2308906,
  "sale_price_usd": 0.06,
@@ -94,9 +94,15 @@
   "https://playtoearn.com/news/fun-ico-sportfun-begins-public-token-sale-on-dec-16",
   "https://legion.cc/llms.txt",
   "https://api.coingecko.com/api/v3/coins/football-fun",
-  "https://blockworks.com/token-transparency/filing/sport-dot-fun"
+  "https://blockworks.com/token-transparency/filing/sport-dot-fun",
+  "https://www.theblock.co/news/markets/2026-01-15-footballdotfun-debuts-fun-token-385736",
+  "https://legiondotcc.substack.com/p/when-reputation-is-the-filter-inside"
  ],
  "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "data_notes": [
+  "Raise of $2.31M covers the Legion tranche only (Kraken Launch tranche missing); tokens sold not confirmed by a primary page."
+ ],
+ "sale_price_kind": "fixed"
 }

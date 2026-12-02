@@ -123,5 +123,9 @@
   "https://pad.chaingpt.org/pools/autolayer-160"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "data_notes": [
+  "FDV at sale ($20.8M) does not equal sale price × total supply ($0.65 × 30M = $19.5M); the source of the gap is unconfirmed. Community bucket vesting (5 vs 6 years) is unconfirmed by an official page."
+ ],
+ "sale_price_kind": "fixed"
 }

@@ -34,7 +34,7 @@
  "sale_price_usd": 0.02,
  "fdv_at_sale_usd": 516000.0,
  "tokens_sold": 10000000,
- "total_supply": 25800000,
+ "total_supply": 37798399,
  "tokenomics": [
   {
    "bucket": "Public Sale/ICO",
@@ -80,6 +80,11 @@
    "date": "2026-11-14",
    "event": "Decision market approved: Sell up to 6M RAWR at Market Price or Premium",
    "source_url": "https://www.01resolved.com/jurassic-finance/proposals/BU165bXZphPHdFHV6q3ho4ggjcDN2Tb4mh7wkQt7AAh9"
+  },
+  {
+   "date": "2026-11-14",
+   "event": "+12M token mint; supply 37.8M",
+   "source_url": "https://www.01resolved.com/ai/projects/jurassic-finance.md"
   }
  ],
  "sources": [
@@ -87,8 +92,14 @@
   "https://www.01resolved.com/jurassic-finance/overview",
   "https://www.01resolved.com/ai/projects/jurassic-finance.md",
   "https://blockworks.com/token-transparency/filing/jurassic-finance",
-  "https://backable.biz/raises/F5A6BchpqGbbBABtgRycJZGkqy2i5AgVJP1VKW5AGotG/agents.md"
+  "https://backable.biz/raises/F5A6BchpqGbbBABtgRycJZGkqy2i5AgVJP1VKW5AGotG/agents.md",
+  "https://api.mainnet-beta.solana.com"
  ],
  "last_verified": "2026-12-02",
- "confidence": "high"
+ "confidence": "high",
+ "supply_at_sale": 25800000,
+ "data_notes": [
+  "Tokenomics and FDV at sale are launch-time figures; a 12M mint on 2026-11-14 raised supply to 37.8M."
+ ],
+ "sale_price_kind": "derived"
 }

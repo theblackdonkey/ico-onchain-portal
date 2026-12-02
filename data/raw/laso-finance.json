@@ -6,7 +6,7 @@
  "summary_en": "Laso Finance lets people (and AI agents) spend crypto privately, without ID uploads, through cards and payments. Its MetaDAO ICO ran June 30 to July 4, 2026, accepting $1M of $25.6M committed.",
  "category": "consumer",
  "website": "https://laso.finance",
- "x_handle": null,
+ "x_handle": "LasoFinance",
  "founders": [
   {
    "name": "Hunter Monk",
@@ -76,8 +76,10 @@
   "https://about.laso.finance/token/ico-launch",
   "https://www.01resolved.com/laso-finance/overview",
   "https://www.01resolved.com/ai/projects/laso-finance.md",
-  "http://huntermonk.com/2026/06/24/why-laso.html"
+  "http://huntermonk.com/2026/06/24/why-laso.html",
+  "https://api.coingecko.com/api/v3/coins/laso-finance"
  ],
  "last_verified": "2026-12-02",
- "confidence": "high"
+ "confidence": "high",
+ "sale_price_kind": "derived"
 }

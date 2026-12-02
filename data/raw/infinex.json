@@ -1,104 +1,109 @@
 {
-  "slug": "infinex",
-  "name": "Infinex",
-  "token_symbol": "INX",
-  "summary_pt": "Infinex é um 'superapp' cripto sem chaves (keyless) e multichain, fundado por Kain Warwick, criador da Synthetix. Depois da venda de NFTs Patron em 2024, fez uma venda na Sonar de 5% da oferta de INX a um FDV de US$ 99,99 milhões, com trava de um ano. A venda captou US$ 7,2 milhões em compromissos para um teto de US$ 5 milhões.",
-  "summary_en": "Infinex is a keyless multichain crypto super-app founded by Synthetix's Kain Warwick. After its 2024 Patron NFT sale, it sold 5% of INX on Sonar at a $99.99M FDV with a 1-year lock, receiving $7.2M in commitments for a $5M cap.",
-  "category": "consumer",
-  "website": "https://infinex.xyz/",
-  "x_handle": "infinex",
-  "founders": [
-    {
-      "name": "Kain Warwick",
-      "role": "Founder",
-      "x_or_linkedin": null
-    }
-  ],
-  "chain": "Ethereum",
-  "token_chains": [
-    "Ethereum",
-    "BNB Chain",
-    "Solana"
-  ],
-  "launchpad": "Sonar (Echo)",
-  "launchpad_url": "https://echo.xyz/sonar",
-  "sale_type": "fixed price, max-min fair (water-filling) allocation",
-  "sale_start": null,
-  "sale_end": "2026-01-10",
-  "tge_date": "2026-01-30",
-  "raise_target_usd": 5000000,
-  "raise_amount_usd": 5000000,
-  "sale_price_usd": null,
-  "fdv_at_sale_usd": 99990000,
-  "tokens_sold": 500000000,
-  "total_supply": 10000000000,
-  "tokenomics": [
-    {
-      "bucket": "Patron sale",
-      "pct": 44.04,
-      "vesting": null
-    },
-    {
-      "bucket": "Team",
-      "pct": 20,
-      "vesting": null
-    },
-    {
-      "bucket": "Treasury",
-      "pct": 16.2,
-      "vesting": null
-    },
-    {
-      "bucket": "Craterun vouchers (up to)",
-      "pct": 10,
-      "vesting": null
-    },
-    {
-      "bucket": "Sonar sale",
-      "pct": 5,
-      "vesting": "1-year lock; paid early-unlock option"
-    },
-    {
-      "bucket": "Previous incentives",
-      "pct": 4.76,
-      "vesting": null
-    }
-  ],
-  "vesting_summary": "All INX bought in the Sonar sale locked 1 year; early unlock available by paying the difference to a declining early-unlock price ($300M FDV at TGE falling to sale price over 1 year).",
-  "governance_type": "hybrid",
-  "governance_notes": "\"Broad input, narrow execution\" model: a project lead decides day to day; Patron (NFT) holders vote on meta-governance referendums (IR) and can replace the lead by majority. Referendum IR-7 \"Establish Patron NFT Governance\" is recorded as approved. Governance is by Patron NFT, not by direct voting with the INX token.",
-  "dao_url": "https://proposals.infinex.xyz/irs",
-  "treasury_controlled_by_dao": null,
-  "coingecko_id": "infinex-2",
-  "contract_address": "0xdef1b2d939edc0e4d35806c59b3166f790175afe",
-  "current_status": "active",
-  "timeline": [
-    {
-      "date": "2025-11-27",
-      "event": "Sonar sale details disclosed (5% of INX)",
-      "source_url": "https://www.theblock.co/news/defi/2025-11-27-kain-warwicks-infinex-builds-on-67-7m-patron-nft-round-with-sonar-sale-ahead-of-inxs-2026-tge-380545"
-    },
-    {
-      "date": "2026-01-10",
-      "event": "Sale closes: $7,214,204.80 committed by 868 participants, ~$5M allocated",
-      "source_url": "https://infinex.xyz/news/the-infinex-sale-wrapped"
-    },
-    {
-      "date": "2026-01-30",
-      "event": "Planned INX TGE",
-      "source_url": "https://infinex.xyz/news/the-infinex-sale-wrapped"
-    }
-  ],
-  "sources": [
-    "https://www.theblock.co/news/defi/2025-11-27-kain-warwicks-infinex-builds-on-67-7m-patron-nft-round-with-sonar-sale-ahead-of-inxs-2026-tge-380545",
-    "https://infinex.xyz/news/the-infinex-sale-wrapped",
-    "https://infinex.xyz/inx",
-    "https://infinex.xyz/news/road-to-inx-tge",
-    "https://api.coingecko.com/api/v3/coins/infinex-2",
-    "https://infinex.xyz/news/infinex-governance-retake",
-    "https://proposals.infinex.xyz/irs"
-  ],
-  "last_verified": "2026-12-02",
-  "confidence": "medium",
-  "_collector": "curated"
+ "slug": "infinex",
+ "name": "Infinex",
+ "token_symbol": "INX",
+ "summary_pt": "Infinex é um 'superapp' cripto sem chaves (keyless) e multichain, fundado por Kain Warwick, criador da Synthetix. Depois da venda de NFTs Patron em 2024, fez uma venda na Sonar de 5% da oferta de INX a um FDV de US$ 99,99 milhões, com trava de um ano. A venda captou US$ 7,2 milhões em compromissos para um teto de US$ 5 milhões.",
+ "summary_en": "Infinex is a keyless multichain crypto super-app founded by Synthetix's Kain Warwick. After its 2024 Patron NFT sale, it sold 5% of INX on Sonar at a $99.99M FDV with a 1-year lock, receiving $7.2M in commitments for a $5M cap.",
+ "category": "consumer",
+ "website": "https://infinex.xyz/",
+ "x_handle": "infinex",
+ "founders": [
+  {
+   "name": "Kain Warwick",
+   "role": "Founder",
+   "x_or_linkedin": null
+  }
+ ],
+ "chain": "Ethereum",
+ "token_chains": [
+  "Ethereum",
+  "BNB Chain",
+  "Solana"
+ ],
+ "launchpad": "Sonar (Echo)",
+ "launchpad_url": "https://echo.xyz/sonar",
+ "sale_type": "fixed price, max-min fair (water-filling) allocation",
+ "sale_start": null,
+ "sale_end": "2026-01-10",
+ "tge_date": "2026-01-30",
+ "raise_target_usd": 5000000,
+ "raise_amount_usd": 5000000,
+ "sale_price_usd": 0.009999,
+ "fdv_at_sale_usd": 99990000,
+ "tokens_sold": 500000000,
+ "total_supply": 10000000000,
+ "tokenomics": [
+  {
+   "bucket": "Patron sale",
+   "pct": 44.04,
+   "vesting": "Unlocked Patrons: 100,000 INX each at TGE; locked Patrons ($125M FDV tier): 12-month cliff ended 2025-10-24, then 24 months daily vesting to 2027-10-24"
+  },
+  {
+   "bucket": "Team",
+   "pct": 20,
+   "vesting": "Locked until Oct 2026"
+  },
+  {
+   "bucket": "Treasury",
+   "pct": 16.2,
+   "vesting": "Fully unlocked at TGE"
+  },
+  {
+   "bucket": "Craterun vouchers (up to)",
+   "pct": 10,
+   "vesting": "Claimable as vouchers are redeemed; vouchers expire 2027-01-30"
+  },
+  {
+   "bucket": "Sonar sale",
+   "pct": 5,
+   "vesting": "Locked 12 months from TGE (unlock 2027-01-30); paid early-unlock option"
+  },
+  {
+   "bucket": "Previous incentives",
+   "pct": 4.76,
+   "vesting": "Fully unlocked at TGE"
+  }
+ ],
+ "vesting_summary": "All INX bought in the Sonar sale locked 1 year; early unlock available by paying the difference to a declining early-unlock price ($300M FDV at TGE falling to sale price over 1 year).",
+ "governance_type": "hybrid",
+ "governance_notes": "\"Broad input, narrow execution\" model: a project lead decides day to day; Patron (NFT) holders vote on meta-governance referendums (IR) and can replace the lead by majority. Referendum IR-7 \"Establish Patron NFT Governance\" is recorded as approved. Governance is by Patron NFT, not by direct voting with the INX token.",
+ "dao_url": "https://proposals.infinex.xyz/irs",
+ "treasury_controlled_by_dao": null,
+ "coingecko_id": "infinex-2",
+ "contract_address": "0xdef1b2d939edc0e4d35806c59b3166f790175afe",
+ "current_status": "active",
+ "timeline": [
+  {
+   "date": "2025-11-27",
+   "event": "Sonar sale details disclosed (5% of INX)",
+   "source_url": "https://www.theblock.co/news/defi/2025-11-27-kain-warwicks-infinex-builds-on-67-7m-patron-nft-round-with-sonar-sale-ahead-of-inxs-2026-tge-380545"
+  },
+  {
+   "date": "2026-01-10",
+   "event": "Sale closes: $7,214,204.80 committed by 868 participants, ~$5M allocated",
+   "source_url": "https://infinex.xyz/news/the-infinex-sale-wrapped"
+  },
+  {
+   "date": "2026-01-30",
+   "event": "Planned INX TGE",
+   "source_url": "https://infinex.xyz/news/the-infinex-sale-wrapped"
+  }
+ ],
+ "sources": [
+  "https://www.theblock.co/news/defi/2025-11-27-kain-warwicks-infinex-builds-on-67-7m-patron-nft-round-with-sonar-sale-ahead-of-inxs-2026-tge-380545",
+  "https://infinex.xyz/news/the-infinex-sale-wrapped",
+  "https://infinex.xyz/inx",
+  "https://infinex.xyz/news/road-to-inx-tge",
+  "https://api.coingecko.com/api/v3/coins/infinex-2",
+  "https://infinex.xyz/news/infinex-governance-retake",
+  "https://proposals.infinex.xyz/irs",
+  "https://infinex.xyz/news/sonar-sale-is-here"
+ ],
+ "last_verified": "2026-12-02",
+ "confidence": "medium",
+ "_collector": "curated",
+ "sale_price_kind": "fixed",
+ "data_notes": [
+  "At TGE (2026-01-30) all Patron NFT benefits moved to INX, so governance notes based on Patron NFTs may be out of date."
+ ]
 }

@@ -52,9 +52,9 @@
    "vesting": "Performance package (4.53M CRED): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2028-01-08"
   },
   {
-   "bucket": "Additional Allocation Vault",
+   "bucket": "Prior investors",
    "pct": 23.08,
-   "vesting": "Held in a DAO-controlled vault; release requires decision-market approval"
+   "vesting": "5,230,709 CRED; 3-year linear vest with 1-year cliff"
   }
  ],
  "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (4.53M CRED) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2028-01-08.",
@@ -92,8 +92,10 @@
   "https://www.01resolved.com/credible/overview",
   "https://www.01resolved.com/ai/projects/credible.md",
   "https://www.rootdata.com/projects/detail/Credible?k=MTMyMDE%3D",
-  "https://stacksmith.xyz/articles/colosseum-stamp-credible-metadao"
+  "https://stacksmith.xyz/articles/colosseum-stamp-credible-metadao",
+  "https://metadao.com/companies/credible"
  ],
  "last_verified": "2026-12-02",
- "confidence": "high"
+ "confidence": "high",
+ "sale_price_kind": "derived"
 }

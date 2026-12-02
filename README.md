@@ -35,7 +35,7 @@ The database is live: once a month prices are re-collected, project status is re
 
 On GitHub Actions, the **Deploy portal** workflow (`.github/workflows/pages.yml`) runs on the 1st of every month at 09:00 UTC (06:00 in Brasília, America/Sao_Paulo) and can also be triggered manually (*Actions → Deploy portal → Run workflow*):
 
-1. Re-collects the price series (`scripts/refresh_prices.mjs`). With the optional `COINGECKO_API_KEY` secret it uses CoinGecko (last 365 days) and DefiLlama to fill gaps. Without the key it uses DefiLlama only, which is free and covers the full history by CoinGecko id.
+1. Re-collects the price series (`scripts/refresh_prices.mjs`). With the optional `COINGECKO_API_KEY` secret it uses CoinGecko (last 365 days) and DefiLlama to fill gaps. Without the key it uses DefiLlama only, which is free and covers the full history by CoinGecko id. Records with a `price_source` override use a GeckoTerminal pool or DefiLlama by contract instead. A sanity check (`scripts/price_sanity.mjs`) then compares every series with GeckoTerminal and flags deviations above 3x in `data/report.md`.
 2. Rebuilds the site (`npm run build`) with `VITE_BASE=/ico-onchain-portal/`.
 3. Commits the changes to `data/prices`, `data/icos.json` and the reports, and publishes to GitHub Pages.
 

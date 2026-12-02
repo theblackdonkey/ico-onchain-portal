@@ -5,8 +5,8 @@
  "summary_pt": "Earn'M é um app de recompensas mobile (mystery boxes) que paga usuários em tokens. Fez IDO na Polkastarter em novembro de 2024 (US$ 200 mil a US$ 0,01) e também no ChainGPT Pad e outros pads. O token caiu cerca de 99,5% desde a venda.",
  "summary_en": "Earn'M is a mobile rewards app (mystery boxes) that pays users in tokens. It held a Polkastarter IDO in November 2024 ($200K at $0.01), plus ChainGPT Pad and other pads. The token is down about 99.5% since the sale.",
  "category": "consumer",
- "website": null,
- "x_handle": null,
+ "website": "https://www.earnm.com/",
+ "x_handle": "earnmrewards",
  "founders": [
   {
    "name": "Dan Novaes",
@@ -19,8 +19,13 @@
    "x_or_linkedin": null
   }
  ],
- "chain": null,
- "token_chains": [],
+ "chain": "Polygon",
+ "token_chains": [
+  "Polygon",
+  "Ethereum",
+  "Base",
+  "Arbitrum"
+ ],
  "launchpad": "Polkastarter",
  "launchpad_url": "https://polkastarter.com/projects/earnm",
  "sale_type": "fixed price",
@@ -71,7 +76,7 @@
  "dao_url": null,
  "treasury_controlled_by_dao": false,
  "coingecko_id": null,
- "contract_address": null,
+ "contract_address": "0xaeb3DD897Ade187B9F9e4c491Bc7A81F69F7093E",
  "current_status": "unknown",
  "timeline": [
   {
@@ -96,8 +101,16 @@
   "https://app.tokenomics.com/tokenomics/earnm",
   "https://legacy.earnm.com/tokenomics",
   "https://www.sec.gov/Archives/edgar/data/1748441/000164117225024991/ex-99.pdf",
-  "https://cryptototem.com/earn%27m-earnm/"
+  "https://cryptototem.com/earn%27m-earnm/",
+  "https://blog.earnm.com/all-posts/staying-safe-with-official-earnm-links-addresses",
+  "https://coins.llama.fi/prices/first/polygon:0xaeb3DD897Ade187B9F9e4c491Bc7A81F69F7093E"
  ],
  "last_verified": "2026-12-02",
- "confidence": "low"
+ "confidence": "low",
+ "price_source": {
+  "provider": "llama",
+  "key": "polygon:0xaeb3DD897Ade187B9F9e4c491Bc7A81F69F7093E",
+  "note": "no CoinGecko listing; DefiLlama prices the Polygon contract"
+ },
+ "sale_price_kind": "fixed"
 }

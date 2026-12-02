@@ -21,14 +21,14 @@
  "launchpad": "DAO Maker",
  "launchpad_url": "https://daomaker.com/company/kingdomx",
  "sale_type": "fixed price",
- "sale_start": null,
- "sale_end": "2022-02",
+ "sale_start": "2022-02-02",
+ "sale_end": "2022-02-06",
  "tge_date": "2022-02-09",
  "raise_target_usd": null,
- "raise_amount_usd": 260400,
+ "raise_amount_usd": 150000,
  "sale_price_usd": 0.012,
  "fdv_at_sale_usd": 12000000,
- "tokens_sold": 21700000,
+ "tokens_sold": 12500000,
  "total_supply": 1000000000,
  "tokenomics": [
   {
@@ -98,8 +98,13 @@
   "https://www.coingecko.com/en/coins/kingdomx",
   "https://www.htx.com/support/104898392219274/",
   "https://www.coincarp.com/currencies/kingdomx/project-info/",
-  "https://synapsenetwork.medium.com/kingdomx-ama-summary-761339e140a1"
+  "https://synapsenetwork.medium.com/kingdomx-ama-summary-761339e140a1",
+  "https://medium.com/@kingdomxgame/announcing-sho-on-dao-maker-and-igo-on-gamestarter-f7e4398cce3d"
  ],
  "last_verified": "2026-12-02",
- "confidence": "low"
+ "confidence": "low",
+ "data_notes": [
+  "Official allocation: 12.5M KT at $0.012 across DAO Maker ($115K + $5K community round, merit round Feb 2-4, 2022) and Gamestarter ($30K, IGO Feb 5-6, 2022). The price series has gaps of 384 and 323 days."
+ ],
+ "sale_price_kind": "fixed"
 }

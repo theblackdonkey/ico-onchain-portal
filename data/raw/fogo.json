@@ -3,7 +3,7 @@
  "name": "Fogo",
  "token_symbol": "FOGO",
  "summary_pt": "Fogo é uma blockchain de camada 1 de alta velocidade baseada na SVM (Solana Virtual Machine), voltada para trading. Cancelou uma pré-venda de US$ 20 milhões na Echo/Sonar e, em vez disso, vendeu 2% da oferta via Binance Wallet Prime Sale (on-chain) em janeiro de 2026, a US$ 0,035 (FDV de US$ 350 milhões), captando cerca de US$ 7 milhões.",
- "summary_en": "Fogo is a high-speed SVM Layer 1 aimed at trading. It cancelled a $20M presale and instead sold 2% of supply through an on-chain Binance Wallet Prime Sale in January 2026 at $0.035 ($350M FDV), raising ~$7M.",
+ "summary_en": "Fogo is a high-speed SVM Layer 1 aimed at trading. It cancelled a planned $20M presale on Echo/Sonar and instead sold 2% of supply through an on-chain Binance Wallet Prime Sale in January 2026 at $0.035 ($350M FDV), raising ~$7M.",
  "category": "L1",
  "website": "https://www.fogo.io/",
  "x_handle": "Fogo",
@@ -19,7 +19,7 @@
    "x_or_linkedin": null
   }
  ],
- "chain": "BNB Chain (Binance Wallet / PancakeSwap)",
+ "chain": "Fogo",
  "token_chains": [
   "Fogo"
  ],
@@ -120,5 +120,7 @@
  ],
  "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "sale_chain": "BNB Chain (Binance Wallet Prime Sale)",
+ "sale_price_kind": "fixed"
 }

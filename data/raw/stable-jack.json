@@ -9,18 +9,18 @@
  "x_handle": null,
  "founders": [
   {
-   "name": "Caesar Julius",
-   "role": "Co-founder and CEO",
+   "name": "Caesar Julius (pseudonym)",
+   "role": "Co-founder & CEO",
    "x_or_linkedin": "https://x.com/CaesarJulius0"
   },
   {
-   "name": "Ulvi Cihan Dağdeviren",
-   "role": "Co-founder",
-   "x_or_linkedin": "https://www.linkedin.com/posts/ulvicihanda%C4%9Fdeviren_thats-a-big-step-for-the-future-of-stable-activity-7201964634193481729-KZdn"
+   "name": "Sextus (pseudonym)",
+   "role": "Co-founder (twin brother of Caesar)",
+   "x_or_linkedin": null
   },
   {
-   "name": "Solomon (Suleyman H.)",
-   "role": "Co-founder and CTO",
+   "name": "Solomon (pseudonym)",
+   "role": "Co-founder",
    "x_or_linkedin": null
   }
  ],
@@ -119,5 +119,9 @@
   "https://naut.so/people/caesar"
  ],
  "last_verified": "2026-12-02",
- "confidence": "low"
+ "confidence": "low",
+ "data_notes": [
+  "JACK also sold at $0.20 on Finceptor (1.25M) and Fjord Foundry (6.25M) per ICO Drops; the record covers the Seedify round only. Real names of the founders are not confirmed by a primary source."
+ ],
+ "sale_price_kind": "fixed"
 }

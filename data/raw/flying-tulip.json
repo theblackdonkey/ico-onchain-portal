@@ -3,7 +3,7 @@
  "name": "Flying Tulip",
  "token_symbol": "FT",
  "summary_pt": "Flying Tulip é uma exchange on-chain full-stack criada por Andre Cronje (spot, derivativos, empréstimos e stablecoin ftUSD). O token FT foi vendido a US$ 0,10 (FDV de US$ 1 bilhão) com um 'put perpétuo' on-chain, que permite ao comprador resgatar o capital aportado a qualquer momento. Até 20/02/2026 a captação somava US$ 183,9 milhões em todas as rodadas, incluindo US$ 9 milhões na venda pública e cerca de US$ 9 milhões via CoinList.",
- "summary_en": "Flying Tulip is Andre Cronje's full-stack on-chain exchange (spot, derivatives, lending, ftUSD stablecoin). FT was sold at $0.10 ($1B FDV) wrapped in an on-chain perpetual put letting buyers redeem their contribution at any time. As of Feb 20, 2026 total funded capital across all rounds was $183.9M, including $9M in the public sale and ~$9M via CoinList early access.",
+ "summary_en": "Flying Tulip is Andre Cronje's full-stack on-chain exchange (spot, derivatives, lending, ftUSD stablecoin). FT was sold at $0.10 ($1B FDV) wrapped in an on-chain perpetual put letting buyers redeem their contribution at any time. As of Feb 20, 2026 the community rounds had raised $100.4M ($60.4M early access on Impossible and CoinList, $31M whitelist, $9M public sale), on top of $83.5M from private and institutional tranches.",
  "category": "DeFi",
  "website": "https://flyingtulip.com/",
  "x_handle": "flyingtulip_",
@@ -29,7 +29,7 @@
  "sale_end": "2026-02-22",
  "tge_date": "2026-02-23",
  "raise_target_usd": null,
- "raise_amount_usd": 183897578.66,
+ "raise_amount_usd": 100385809,
  "sale_price_usd": 0.1,
  "fdv_at_sale_usd": 1000000000,
  "tokens_sold": null,
@@ -78,7 +78,11 @@
   "https://docs.flyingtulip.com/guides/sale-process/",
   "https://api.coingecko.com/api/v3/coins/flying-tulip"
  ],
- "last_verified": "2026-12-01",
+ "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "data_notes": [
+  "Raise counts the community and public rounds only (as of 2026-02-20, public sale still open); total funded capital including $83.5M private tranches was $183.9M. CoinGecko total supply (514.5M) is below the tokens implied by the raise, possibly because of put redemptions; unconfirmed."
+ ],
+ "sale_price_kind": "fixed"
 }

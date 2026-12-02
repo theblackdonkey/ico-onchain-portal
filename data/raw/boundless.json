@@ -24,7 +24,7 @@
    "x_or_linkedin": "https://x.com/BrianRetford"
   }
  ],
- "chain": "Base",
+ "chain": "Ethereum",
  "token_chains": [
   "Ethereum",
   "Base"
@@ -111,9 +111,16 @@
   "https://bingx.com/en/learn/article/what-is-boundless-network-zkc-and-how-does-it-work",
   "https://www.panews.io/articles/f0fb4c27-1739-402e-add5-62f5c89a3c99",
   "https://app.tokenomics.com/tokenomics/boundless",
-  "https://fundraisingfox.com/companies/risc-zero"
+  "https://fundraisingfox.com/companies/risc-zero",
+  "https://www.blockmedia.co.kr/archives/971679"
  ],
  "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "tokens_offered": 13790000,
+ "sale_chain": "Base",
+ "data_notes": [
+  "The $4M / 13.79M ZKC figures are the original offer. Blockmedia reported $71.5M committed and the sale expanded about 3.4x to over $13.7M (~47.2M ZKC at $0.29); the final figure is not confirmed by the project, so raise and tokens sold keep the original offer."
+ ],
+ "sale_price_kind": "fixed"
 }

@@ -87,5 +87,6 @@
  ],
  "last_verified": "2026-12-01",
  "confidence": "high",
- "_collector": "curated"
+ "_collector": "curated",
+ "sale_price_kind": "fixed"
 }

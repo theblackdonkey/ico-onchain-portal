@@ -29,7 +29,7 @@
  "sale_price_usd": 0.1118102,
  "fdv_at_sale_usd": 1341776.07,
  "tokens_sold": 10000000,
- "total_supply": 12000480,
+ "total_supply": 13799973,
  "tokenomics": [
   {
    "bucket": "Public Sale/ICO",
@@ -97,8 +97,14 @@
   "https://www.01resolved.com/omnipair/overview",
   "https://www.01resolved.com/ai/projects/omnipair.md",
   "https://www.rootdata.com/projects/detail/omnipair?k=MTg5MzI%3D",
-  "https://cryptopress.site/articles/unruggable-icos-metadao-and-the-5-million-exemption/"
+  "https://cryptopress.site/articles/unruggable-icos-metadao-and-the-5-million-exemption/",
+  "https://api.mainnet-beta.solana.com"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "supply_at_sale": 12000480,
+ "data_notes": [
+  "Supply grew from 12,000,480 at launch to 13,799,973 (Solana getTokenSupply, 2026-12-02) after a later strategic mint; tokenomics percentages are launch-time. Price history before 2025-08-20 (first 3 weeks of trading) is not available from a free source."
+ ],
+ "sale_price_kind": "derived"
 }

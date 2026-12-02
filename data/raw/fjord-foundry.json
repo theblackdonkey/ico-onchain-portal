@@ -131,5 +131,9 @@
   "https://www.coingecko.com/en/coins/fjord-foundry"
  ],
  "last_verified": "2026-12-02",
- "confidence": "high"
+ "confidence": "high",
+ "sale_price_kind": "lbp_close",
+ "data_notes": [
+  "$2.32 is the LBP closing price; raise / tokens gives about $2.05, and DL News reports buyers paid $2.36 to $5.99 on average, so 7.5M may be the offered amount. The price series has gaps (2025-06 to 2026-07)."
+ ]
 }

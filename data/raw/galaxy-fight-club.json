@@ -10,7 +10,7 @@
  "founders": [
   {
    "name": "Ado (single name)",
-   "role": "Founder (pseudonymous; leads business and marketing)",
+   "role": "Marketing & Partnership (core team; no founder title on the team page)",
    "x_or_linkedin": null
   },
   {
@@ -54,7 +54,7 @@
   {
    "bucket": "Team",
    "pct": 20,
-   "vesting": null
+   "vesting": "6-month lock-up, then 36 months vesting"
   },
   {
    "bucket": "Seed round",
@@ -89,7 +89,7 @@
   {
    "bucket": "Advisory",
    "pct": 1.5,
-   "vesting": null
+   "vesting": "6-month lock-up, then 36 months vesting"
   }
  ],
  "vesting_summary": "IDO: 25% at TGE, 3 months vesting.",
@@ -117,8 +117,14 @@
   "https://polkastarter.com/projects/galaxy-fight-club",
   "https://www.coingecko.com/en/coins/galaxy-fight-club",
   "https://whitepaper.galaxyfightclub.com/team",
-  "https://galaxyfightclub.medium.com/galaxy-fight-club-raises-7m-to-build-the-first-cross-ip-pvp-game-for-the-nft-metaverse-4f10bad2a341"
+  "https://galaxyfightclub.medium.com/galaxy-fight-club-raises-7m-to-build-the-first-cross-ip-pvp-game-for-the-nft-metaverse-4f10bad2a341",
+  "https://whitepaper.galaxyfightclub.com/economy/usdgcoin/tokenomics",
+  "https://whitepaper.galaxyfightclub.com/team"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "data_notes": [
+  "The whitepaper lists 6,000,000 GCOIN offered in the public sale at $0.50; the record (4M, $2M) may cover the Polkastarter round only. The price series has gaps of 40, 344 and 323 days."
+ ],
+ "sale_price_kind": "fixed"
 }

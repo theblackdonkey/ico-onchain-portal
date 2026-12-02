@@ -108,5 +108,9 @@
   "https://www.coindesk.com/price/igu"
  ],
  "last_verified": "2026-12-02",
- "confidence": "low"
+ "confidence": "low",
+ "data_notes": [
+  "Price data stops on 2025-02-20 and the token is no longer listed on CoinGecko; status left as unknown."
+ ],
+ "sale_price_kind": "fixed"
 }

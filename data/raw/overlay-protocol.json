@@ -24,16 +24,16 @@
    "x_or_linkedin": null
   }
  ],
- "chain": null,
+ "chain": "BNB Chain",
  "token_chains": [
   "BNB Chain"
  ],
  "launchpad": "Fjord Foundry",
  "launchpad_url": "https://app.fjordfoundry.com/token-sales/0xBF11E95DF120eb0D613d8A4Ac61721467EC49b67",
- "sale_type": null,
- "sale_start": null,
+ "sale_type": "LBP",
+ "sale_start": "2025-01-13",
  "sale_end": "2025-01-16",
- "tge_date": "2025-04-30",
+ "tge_date": "2025-08-14",
  "raise_target_usd": null,
  "raise_amount_usd": 690420,
  "sale_price_usd": 0.281,
@@ -100,8 +100,16 @@
   "https://www.coingecko.com/en/coins/overlay-protocol",
   "https://docs.overlay.market/Concepts%20Explained/OVL",
   "https://web.archive.org/web/2025/https://overlayprotocol.medium.com/overlay-tokenomics-5b7a3d591694",
-  "https://app.tokenomics.com/tokenomics/overlay-protocol"
+  "https://app.tokenomics.com/tokenomics/overlay-protocol",
+  "https://app.fjordfoundry.com/token-sales/0x8c5718a7ea0B91385e674fae8Be9161A6d8d27bF",
+  "https://api.geckoterminal.com/api/v2/networks/bsc/tokens/0x1f34c87ded863fe3a3cd76fac8ada9608137c8c3"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "sale_chain": "Arbitrum",
+ "data_notes": [
+  "TGE 2025-08-14 per Tokenomics.com, consistent with the CoinGecko ATH date and the start of the price series. Tokenomics buckets follow the whitepaper and differ from the post-TGE breakdown on Tokenomics.com; not changed until the project publishes final figures.",
+  "$0.281 is the LBP closing price on Fjord (Arbitrum pool 0x8c57…, $704,228 raised); the record raise ($690,420) and launchpad link point to another Fjord pool, not reconciled."
+ ],
+ "sale_price_kind": "lbp_close"
 }

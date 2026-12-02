@@ -19,7 +19,7 @@
   "Solana"
  ],
  "launchpad": "MetaDAO",
- "launchpad_url": "https://icodrops.com/paystream/",
+ "launchpad_url": "https://metadao.fi/companies/paystream",
  "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
  "sale_start": "2025-10-23",
  "sale_end": "2025-10-27",
@@ -87,8 +87,13 @@
   "https://www.01resolved.com/paystream/overview",
   "https://www.01resolved.com/ai/projects/paystream.md",
   "https://docs.paystream.finance/paystream-dao",
-  "https://cryptopress.site/articles/unruggable-icos-metadao-and-the-5-million-exemption/"
+  "https://cryptopress.site/articles/unruggable-icos-metadao-and-the-5-million-exemption/",
+  "https://metadao.fi/companies/paystream"
  ],
  "last_verified": "2026-12-02",
- "confidence": "high"
+ "confidence": "high",
+ "data_notes": [
+  "After the 2026-09-08 liquidation the price series is noisy (7x day-to-day swings) and ends 2026-10-15; treat post-liquidation prices as indicative only."
+ ],
+ "sale_price_kind": "derived"
 }

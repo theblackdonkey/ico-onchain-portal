@@ -29,7 +29,7 @@
    "x_or_linkedin": null
   }
  ],
- "chain": "Base",
+ "chain": "Ethereum",
  "token_chains": [
   "Ethereum",
   "Base"
@@ -39,7 +39,7 @@
  "sale_type": "fixed price, curated allocation",
  "sale_start": "2025-07-25",
  "sale_end": null,
- "tge_date": null,
+ "tge_date": "2025-12-16",
  "raise_target_usd": 2000000,
  "raise_amount_usd": null,
  "sale_price_usd": 0.075,
@@ -96,5 +96,10 @@
  ],
  "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "sale_chain": "Base",
+ "data_notes": [
+  "Recorded contract 0xaffbe…8b99 is the Ethereum deployment; the Base contract is 0x0b2558bdbc7ffec0f327fb3579c23dabd1699706. A secondary source says the sale was expanded from $2M to $3M after >$78M pledges (that would mean 40M THQ sold); not confirmed by Kaito or Theoriq."
+ ],
+ "sale_price_kind": "fixed"
 }

@@ -14,7 +14,7 @@
    "x_or_linkedin": null
   }
  ],
- "chain": "Ethereum / BNB Chain (Buidlpad; paid in USD, LBTC, BNB)",
+ "chain": "Ethereum",
  "token_chains": [
   "Ethereum"
  ],
@@ -26,7 +26,7 @@
  "tge_date": "2025-09-18",
  "raise_target_usd": 6750000,
  "raise_amount_usd": 6750000,
- "sale_price_usd": 0.675,
+ "sale_price_usd": 0.45,
  "fdv_at_sale_usd": 450000000,
  "tokens_sold": 15000000,
  "total_supply": 1000000000,
@@ -83,9 +83,15 @@
   "https://www.theblock.co/news/deals/2025-08-19-bitcoin-lombard-bard-token-sale-450-million-valuation-buidlpad-367548",
   "https://docs.lombard.finance/learn/tokenomics",
   "https://daysevent.com/speakers/jacob",
-  "https://api.coingecko.com/api/v3/coins/lombard-protocol"
+  "https://api.coingecko.com/api/v3/coins/lombard-protocol",
+  "https://www.lombard.finance/blog/lombard-announces-bard-and-pre-launch-community-sale/"
  ],
- "last_verified": "2026-12-01",
+ "last_verified": "2026-12-02",
  "confidence": "high",
- "_collector": "curated"
+ "_collector": "curated",
+ "sale_price_kind": "fixed",
+ "sale_chain": "BNB Chain / Ethereum (Buidlpad; paid in USD1, BNB, LBTC)",
+ "data_notes": [
+  "Official terms: $6.75M round, 1.5% of supply (15M BARD), $450M FDV, which gives $0.45 per BARD; the earlier $0.675 came from an aggregator."
+ ]
 }

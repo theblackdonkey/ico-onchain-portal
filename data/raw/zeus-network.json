@@ -112,5 +112,17 @@
   "https://app.tokenomics.com/tokenomics/zeus-network"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "sale_price_kind": "curve_floor",
+ "sale_price_alt": [
+  {
+   "kind": "curve_floor",
+   "usd": 0.85,
+   "note": "price-curve ceiling of the LFG launch pool"
+  }
+ ],
+ "data_notes": [
+  "Sold through a Jupiter LFG launch pool on a price curve from $0.30 to $0.85 with 50M ZEUS available; $0.30 is the floor, so ROI is measured against the floor price. The $27.5M raise is not confirmed by a primary source.",
+  "Governance type not determined from a primary source."
+ ]
 }

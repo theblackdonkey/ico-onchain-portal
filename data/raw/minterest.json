@@ -28,9 +28,9 @@
  "tge_date": null,
  "raise_target_usd": null,
  "raise_amount_usd": 5520000,
- "sale_price_usd": 2.208,
- "fdv_at_sale_usd": null,
- "tokens_sold": 2500000,
+ "sale_price_usd": 5.29,
+ "fdv_at_sale_usd": 514000000,
+ "tokens_sold": null,
  "total_supply": 65902270,
  "tokenomics": [
   {
@@ -120,8 +120,24 @@
   "https://icodrops.com/minterest/",
   "https://minterest.com/blog/minterest-is-moving-forward/",
   "https://www.coingecko.com/en/coins/minterest",
-  "https://docs.minterest.com/minterest-faq/updated-tokenomics-april-2024.md"
+  "https://docs.minterest.com/minterest-faq/updated-tokenomics-april-2024.md",
+  "https://minterest.com/blog/minterest-allocation-event-concluded/",
+  "https://api.coingecko.com/api/v3/coins/minterest"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "sale_price_kind": "lbp_average",
+ "sale_price_alt": [
+  {
+   "kind": "fixed",
+   "usd": 3.21,
+   "note": "Community allocation event (CAE) participants received MNT at the lowest average price of $3.21"
+  }
+ ],
+ "tokens_offered": 2500000,
+ "supply_at_sale": 100000000,
+ "data_notes": [
+  "Sold as MNT in the Feb 2022 LBP (2.5M MNT pool = 2.5% of a 100M supply); CoinGecko now lists the token as MINTY with a 65.9M max supply. The earlier $2.208 sale price (raise divided by pool size) was not a project figure and was replaced by the official LBP average of $5.29.",
+  "No free price history: CoinGecko and DefiLlama return no prices for this token, so there is no chart or ROI."
+ ]
 }

@@ -59,7 +59,7 @@
  "sale_price_usd": null,
  "fdv_at_sale_usd": null,
  "tokens_sold": null,
- "total_supply": null,
+ "total_supply": 16899186900,
  "tokenomics": [
   {
    "bucket": "Contributors to the Juicebox raise (pro rata to ETH contributed)",
@@ -69,7 +69,7 @@
  ],
  "vesting_summary": "JUSTICE was issued during the Feb 2022 Juicebox raise pro rata to ETH contributed; none was reserved for founders and no more can be minted (official site). No vesting schedule documented.",
  "governance_type": "hybrid",
- "governance_notes": "Funds held by the DAO and used to bid on the Pak x Assange NFT; JUSTICE described as governance token. Exact governance stack (Snapshot/multisig) not verified in sources reviewed. Raise counted in ETH (17,422 ETH); USD is the press-reported value at close.",
+ "governance_notes": "JUSTICE holders vote on Snapshot after forum discussion; the treasury is a Safe (assangedao.eth, 0x7BE99ca4E6893ef57cf349ab56307628100feA00). Funds raised were used for the winning bid on the Pak x Assange \"Clock\" NFT and went to the Wau Holland Foundation for Julian Assange's defence.",
  "dao_url": "https://old.juicebox.money/p/assangedao",
  "treasury_controlled_by_dao": true,
  "coingecko_id": "assangedao",
@@ -85,6 +85,11 @@
    "date": "2022-02-09",
    "event": "Fundraise concludes with 17,422 ETH from ~10,000 contributors",
    "source_url": "https://cryptopotato.com/assangedao-concludes-fundraise-after-securing-17422-eth-54-million/"
+  },
+  {
+   "date": "2022-02-09",
+   "event": "Wins the Pak x Assange \"Clock\" NFT auction with a 16,593 ETH bid (~$52.85M)",
+   "source_url": "https://assangedao.org/"
   }
  ],
  "sources": [
@@ -93,8 +98,12 @@
   "https://blockworks.com/news/assangedao-raises-55m-in-six-days-to-help-liberate-wikileaks-founder",
   "https://assangedao.org/",
   "https://news.artnet.com/market/pak-julian-assange-nft-54-million-2070993",
-  "https://assangedao.substack.com/p/assangedao-and-pak-nft-auction"
+  "https://assangedao.substack.com/p/assangedao-and-pak-nft-auction",
+  "https://etherscan.io/token/0x59d1e836f7b7210a978b25a855085cc46fd090b5"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "data_notes": [
+  "Raise of ~$54M is the 17,422 ETH collected (press); the official site gives 16,593 ETH (~$52.85M) as the winning Clock bid. Issuance was 1,000,000 JUSTICE per ETH, so there is no USD sale price. Current supply 16,899,186,900 JUSTICE (on-chain totalSupply, 2026-12-02). The thin market produces isolated price spikes."
+ ]
 }

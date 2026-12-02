@@ -9,8 +9,8 @@
  "x_handle": "ZKLSOL",
  "founders": [
   {
-   "name": "Ohad Dahan",
-   "role": "Founder",
+   "name": "Shift Boss (pseudonym)",
+   "role": "Founder (project later rebranded Turbine Cash, then Zinc)",
    "x_or_linkedin": null
   }
  ],
@@ -47,7 +47,7 @@
  "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $14,886,359; contributors: 2,290.",
  "dao_url": "https://www.01resolved.com/zklsol/proposals",
  "treasury_controlled_by_dao": true,
- "coingecko_id": "zklsol",
+ "coingecko_id": null,
  "contract_address": "ZKFHiLAfAFMTcDAuCtjNW54VzpERvoe7PBF9mYgmeta",
  "current_status": "liquidated",
  "timeline": [
@@ -107,8 +107,19 @@
   "https://www.01resolved.com/zklsol/overview",
   "https://www.01resolved.com/ai/projects/zklsol.md",
   "https://solanafloor.com/news/zinc-and-zkfg-at-war-over-ownership-and-governance-rights",
-  "https://www.blocmates.com/articles/metadao-projects-distilled"
+  "https://www.blocmates.com/articles/metadao-projects-distilled",
+  "https://api.coingecko.com/api/v3/coins/zklsol",
+  "https://coins.llama.fi/prices/first/solana:ZKFHiLAfAFMTcDAuCtjNW54VzpERvoe7PBF9mYgmeta"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "price_source": {
+  "provider": "llama",
+  "key": "solana:ZKFHiLAfAFMTcDAuCtjNW54VzpERvoe7PBF9mYgmeta",
+  "note": "CoinGecko id \"zklsol\" returns 404; DefiLlama prices the ZKFG mint directly"
+ },
+ "data_notes": [
+  "ZKLSOL raised $969K in a MetaDAO ICO in October 2025 (ticker ZKFG), later rebranded to Turbine Cash and then Zinc (April 2026). The founder is known only by the pseudonym Shift Boss."
+ ],
+ "sale_price_kind": "derived"
 }

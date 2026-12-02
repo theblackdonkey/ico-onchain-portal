@@ -111,5 +111,6 @@
   "https://dropstab.com/coins/ink-finance/fundraising"
  ],
  "last_verified": "2026-12-02",
- "confidence": "low"
+ "confidence": "low",
+ "sale_price_kind": "fixed"
 }

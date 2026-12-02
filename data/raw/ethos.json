@@ -125,5 +125,6 @@
  ],
  "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "sale_price_kind": "clearing"
 }

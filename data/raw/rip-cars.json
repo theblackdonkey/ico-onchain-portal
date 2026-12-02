@@ -34,7 +34,7 @@
  "sale_price_usd": 0.025,
  "fdv_at_sale_usd": 644994.85,
  "tokens_sold": 10000000,
- "total_supply": 25799794,
+ "total_supply": 38699547,
  "tokenomics": [
   {
    "bucket": "Public Sale/ICO",
@@ -97,8 +97,14 @@
   "https://www.01resolved.com/rip-cars/overview",
   "https://www.01resolved.com/ai/projects/rip-cars.md",
   "https://app.dealroom.co/companies/rip_cars",
-  "https://01resolved.com/research/ownership-coin-monthly-research-report-august-2026/"
+  "https://01resolved.com/research/ownership-coin-monthly-research-report-august-2026/",
+  "https://api.mainnet-beta.solana.com"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "supply_at_sale": 25799794,
+ "data_notes": [
+  "On-chain supply is 38,699,547 (2026-12-02) after the proposal to sell up to 12.9M CARS (2026-09-28); FDV at sale and tokenomics are launch-time. CoinGecko lists @ripcarsio, not confirmed on an official page."
+ ],
+ "sale_price_kind": "derived"
 }

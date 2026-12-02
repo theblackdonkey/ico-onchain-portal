@@ -125,9 +125,14 @@
   "https://docs.yieldbasis.com/user/governance/veyb",
   "https://docs.yieldbasis.com/pdf/mica-whitepaper.pdf",
   "https://alearesearch.substack.com/p/yieldbasis-eliminating-amm-impermanent",
-  "https://api.coingecko.com/api/v3/coins/yield-basis"
+  "https://api.coingecko.com/api/v3/coins/yield-basis",
+  "https://support.kraken.com/articles/yield-basis-token-sale-details"
  ],
  "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "data_notes": [
+  "Kraken Launch tranche opened 2025-10-01 14:00 UTC (Kraken support page); the Legion merit presale start (reported as 2025-09-29) is not confirmed by a primary page."
+ ],
+ "sale_price_kind": "fixed"
 }

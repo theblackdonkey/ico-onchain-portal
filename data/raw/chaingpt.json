@@ -123,5 +123,9 @@
   "https://docs.chaingpt.org/our-ecosystem/cgpt-utility-token/tokenomics"
  ],
  "last_verified": "2026-12-02",
- "confidence": "high"
+ "confidence": "high",
+ "data_notes": [
+  "The docs describe a DAO Governance section with CGPTvp voting power from staking and a 9% DAO bucket (54-month vesting); whether token voting controls the treasury is unconfirmed."
+ ],
+ "sale_price_kind": "fixed"
 }

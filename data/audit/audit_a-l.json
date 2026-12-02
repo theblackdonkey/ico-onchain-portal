@@ -1,0 +1,1169 @@
+[
+ {
+  "slug": "1609sat",
+  "field": "_record",
+  "verdict": "ok",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "almanak",
+  "field": "current_status",
+  "current_value": "active",
+  "verified_value": "sunset (platform discontinued; token still trades)",
+  "verdict": "inconsistent",
+  "severity": "high",
+  "source_url": "https://app.almanak.co/sunset",
+  "note": "Official sunset page: Edge, Build and Strategy deployments no longer active; vaults withdraw-only. Record governance_notes itself says sunset but current_status=\"active\". Token is -98.7% vs sale price."
+ },
+ {
+  "slug": "almanak",
+  "field": "founders",
+  "current_value": "Michael Herzyk / Lukas Napiorkowski",
+  "verified_value": "Michal Herzyk; Lukasz Napiorkowski (Swiss commercial register spelling)",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://www.zefix.ch/",
+  "note": "Record spells \"Michael Herzyk\" and \"Lukas Napiorkowski\". CEO/CTO/COO roles come only from secondary sources (CoinDesk/RootData)."
+ },
+ {
+  "slug": "almanak",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "assangedao",
+  "field": "total_supply",
+  "current_value": null,
+  "verified_value": 17346149507,
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://assangedao.org/dao/JUSTICE.html",
+  "note": "Null; official JUSTICE page: fixed supply 17,346,149,507 (1,000,000 JUSTICE per ETH). CoinGecko 17,351,539,507."
+ },
+ {
+  "slug": "assangedao",
+  "field": "sale_price_usd",
+  "current_value": null,
+  "verified_value": "1,000,000 JUSTICE per ETH (~$0.0031 at Feb-2022 ETH)",
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://assangedao.org/dao/JUSTICE.html",
+  "note": "Null; issuance rate is official, USD price depends on ETH rate, so left as note."
+ },
+ {
+  "slug": "assangedao",
+  "field": "price_series",
+  "current_value": "data/prices/assangedao.json",
+  "verified_value": "isolated spike/dip 2026-03-21 (8.2e-5 -> 1.6e-5 -> 8.2e-5) and 5x jumps 2026-03-28, 2026-09-18",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "",
+  "note": "Illiquid token; bad prints. Consider filtering or log-scale chart."
+ },
+ {
+  "slug": "assangedao",
+  "field": "governance_notes",
+  "current_value": "Funds held by the DAO and used to bid on the Pak x Assange NFT; JUSTICE described as governance token. Exact governance stack (Snapshot/multisig) not verified in sources reviewed. Raise counted in ETH (17,422 ETH); USD is the press-reported value at close.",
+  "verified_value": "Snapshot voting with JUSTICE plus a Safe treasury (assangedao.eth)",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://assangedao.org/",
+  "note": "Notes say \"governance stack not verified\"; the official site and Snapshot space show it."
+ },
+ {
+  "slug": "assangedao",
+  "field": "raise_amount_usd",
+  "current_value": 54000000,
+  "verified_value": "winning Clock bid 16,593 ETH (~$52.85M); 17,422 ETH (~$54M) total collected",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://assangedao.org/",
+  "note": "Official site: community \"raised 16,593 ETH (~$52.85M)\" for the Clock bid (Reuters: 16,593 ETH winning bid). Record uses the 17,422 ETH collected total (press). The figure needs a label."
+ },
+ {
+  "slug": "assangedao",
+  "field": "timeline",
+  "current_value": "2 events (fundraise open/close)",
+  "verified_value": "2021-12-10 DAO forms via Telegram; 2022-02-09 wins the Clock auction (16,593 ETH)",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://assangedao.org/",
+  "note": "Timeline has only the Juicebox open/close; misses formation and the auction win, the DAO's purpose."
+ },
+ {
+  "slug": "assangedao",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "autolayer",
+  "field": "fdv_at_sale_usd",
+  "current_value": 20800000,
+  "verified_value": 19500000,
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://pad.chaingpt.org/pools/autolayer-160",
+  "note": "0.65 x 30M supply = $19.5M; record $20.8M."
+ },
+ {
+  "slug": "autolayer",
+  "field": "tokenomics",
+  "current_value": "Community 20% - released over 5 years",
+  "verified_value": "Community 20%: 6-year vesting (dewhales, secondary)",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://dewhales.com/autolayer",
+  "note": "Record says 5 years. No official AutoLayer tokenomics page found; both are secondary, so this stays open."
+ },
+ {
+  "slug": "autolayer",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "autonolas",
+  "field": "_record",
+  "verdict": "ok",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "avici",
+  "field": "x_handle",
+  "current_value": "AviciMoney",
+  "verified_value": "avici",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://api.coingecko.com/api/v3/coins/avici",
+  "note": "@AviciMoney does not exist on X; @avici (46K followers, \"go fully onchain for your banking needs\") is the project account, also listed by CoinGecko."
+ },
+ {
+  "slug": "avici",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "aztec",
+  "field": "sale_price_usd",
+  "current_value": null,
+  "verified_value": "0.0473 (0.00001551 ETH clearing price, at the sale-final ETH price of $3,050)",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://sale.aztec.network/auction?view=auction",
+  "note": "Null. Official sale page: clearing price 0.00001551 ETH = $0.0473, 63% above floor; 1.5B AZTEC sold; 19,388.46 ETH ($59,134,790); 16,741 unique bidders. Without a price the portal cannot show ROI."
+ },
+ {
+  "slug": "aztec",
+  "field": "raise_amount_usd",
+  "current_value": 61300000,
+  "verified_value": 59134790,
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://sale.aztec.network/auction?view=auction",
+  "note": "Official sale page: 19,388.46 ETH = $59,134,790 at $3,050/ETH; Uniswap case study says $59M; Aztec blog (2025-12-06) said 19,476 ETH. Record $61.3M (press figure) is not supported by a primary source."
+ },
+ {
+  "slug": "aztec",
+  "field": "fdv_at_sale_usd",
+  "current_value": null,
+  "verified_value": 489660000,
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://sale.aztec.network/auction?view=auction",
+  "note": "Null. Sale page shows FDV $489.66M at the clearing price."
+ },
+ {
+  "slug": "aztec",
+  "field": "sale_start",
+  "current_value": "2025-12-02",
+  "verified_value": "auction contract live from Ethereum block 23,790,741 = 2025-11-13 13:59 UTC",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://sale.aztec.network/auction?view=auction",
+  "note": "Official page: sale ran from block 23,790,741 (2025-11-13) to 23,955,276 (2025-12-06 17:21 UTC), timestamps from Ethereum RPC. Uniswap blog says the sale was \"in November 2025\". 2025-12-02 is probably when the public phase opened (The Block); record and timeline should name the earlier start or label the phase."
+ },
+ {
+  "slug": "aztec",
+  "field": "timeline",
+  "current_value": "2025-12-06 Auction closes ~59% above floor, 19,476 ETH",
+  "verified_value": "\"Auction closes 63% above floor, 19,388.46 ETH\" (sale page) / 19,476 ETH (Aztec blog)",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://sale.aztec.network/auction?view=auction",
+  "note": "Timeline event 2025-12-06 says \"~59% above floor, 19,476 ETH\" (The Block). Official sale page: 63% above floor, 19,388.46 ETH."
+ },
+ {
+  "slug": "aztec",
+  "field": "founders",
+  "current_value": "Zac Williamson - Co-founder & CEO",
+  "verified_value": "Zac Williamson co-founder (now Chief Scientist/ex-CEO); Joe Andrews co-founder and current CEO of Aztec Labs",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://aztec-labs.com/team",
+  "note": "Record has Zac as \"Co-founder & CEO\"; the Aztec Labs team page lists Joe Andrews as CEO. Roles may be out of date."
+ },
+ {
+  "slug": "aztec",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "boundless",
+  "field": "raise_amount_usd",
+  "current_value": 4000000,
+  "verified_value": ">$13.7M (expanded from $4M target; $71.5M committed)",
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://www.blockmedia.co.kr/archives/971679",
+  "note": "Pass 2: Boundless Foundation results announcement of 2025-09-03 (reported by Blockmedia 2025-09-05): $71.5M committed vs $4M target; sale expanded ~3.4x to \"over $13.7M\"; refunds for bidders who opted out of partial fills. The official X post itself could not be opened from here, so the exact final figure is still not confirmed. Record keeps the $4M target as the raise."
+ },
+ {
+  "slug": "boundless",
+  "field": "tokens_sold",
+  "current_value": 13790000,
+  "verified_value": "~47.2M ZKC (derived: $13.7M / $0.29)",
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://www.blockmedia.co.kr/archives/971679",
+  "note": "Pass 2: derived from the expanded sale size at the fixed $0.29 price; secondary trackers also report ~47.2M ZKC. Record 13.79M is the pre-expansion offer ($4M/$0.29)."
+ },
+ {
+  "slug": "boundless",
+  "field": "chain",
+  "current_value": "Base",
+  "verified_value": "Ethereum (ZKC contract 0x0000...5555 on Ethereum; BNB Chain bridged); sale was run on Kaito (Base, USDC)",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://api.coingecko.com/api/v3/coins/boundless",
+  "note": "Token is not on Base per CoinGecko platforms; record contract is the Ethereum one."
+ },
+ {
+  "slug": "boundless",
+  "field": "x_handle",
+  "current_value": "boundless_xyz",
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://api.x.com (users lookup)",
+  "note": "@boundless_xyz does not resolve on X today (not found). CoinGecko still lists boundless_xyz; account may have been renamed."
+ },
+ {
+  "slug": "boundless",
+  "field": "founders",
+  "current_value": [
+   {
+    "name": "Shiv Shankar",
+    "role": "CEO",
+    "x_or_linkedin": null
+   },
+   {
+    "name": "Jeremy Bruestle",
+    "role": "Co-founder of RISC Zero (Boundless originator) and RISC Zero CEO",
+    "x_or_linkedin": "https://x.com/BruestleJeremy"
+   },
+   {
+    "name": "Brian Retford",
+    "role": "Co-founder of RISC Zero (Boundless originator); left in 2024",
+    "x_or_linkedin": "https://x.com/BrianRetford"
+   }
+  ],
+  "verified_value": "Brian Retford \"left in 2024\" not confirmed by any primary source",
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://risczero.com/",
+  "note": "RISC Zero co-founders are Bruestle, Retford and Frank Laub; Laub is missing and the departure claim has no source."
+ },
+ {
+  "slug": "boundless",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "camelot",
+  "field": "current_status",
+  "current_value": "active",
+  "verified_value": "migrated (Camelot merged with Cypher into Frontier; GRAIL/xGRAIL migration window closed 2026-10-21)",
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://www.kucoin.com/news/flash/camelot-and-cypher-merge-as-frontier-shift-to-uniswap-v4-infrastructure",
+  "note": "Camelot and Cypher merged into Frontier in Sep 2026; GRAIL holders chose FRONT allocation or USDC buyback; @camelotdex bio now says \"find us on @frontierlaunch\". Status should not be \"active\"; summary/timeline need the merger. Price series has a 21-day hole from 2026-09-21, consistent with this."
+ },
+ {
+  "slug": "camelot",
+  "field": "x_handle",
+  "current_value": "camelotdex",
+  "verified_value": "FrontierLaunch (post-merger)",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://x.com/FrontierLaunch",
+  "note": "@camelotdex still exists but redirects users to @FrontierLaunch."
+ },
+ {
+  "slug": "camelot",
+  "field": "price_series",
+  "current_value": "data/prices/camelot.json",
+  "verified_value": "gap of 21 days from 2026-09-21 (merger/migration)",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "",
+  "note": "See status finding."
+ },
+ {
+  "slug": "camelot",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "chaingpt",
+  "field": "governance_notes",
+  "current_value": "Company-led; tokenomics include a DAO bucket but no on-chain DAO controlling the treasury was verified.",
+  "verified_value": "Docs have a \"DAO Governance\" section and CGPTvp (voting power) from staking; DAO bucket 9% (54-month vesting)",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://docs.chaingpt.org/our-ecosystem/cgpt-utility-token/tokenomics",
+  "note": "Record says no on-chain DAO was verified. The docs do describe staking-based voting power; whether it controls the treasury is still unconfirmed. Type \"foundation\" is OK, but notes are incomplete."
+ },
+ {
+  "slug": "chaingpt",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "cope",
+  "field": "_record",
+  "verdict": "ok",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "credible-finance",
+  "field": "tokenomics",
+  "current_value": "Additional Allocation Vault 23.08% - Held in a DAO-controlled vault; release requires decision-market approval",
+  "verified_value": "Prior investors 5,230,709 (3-year linear vest, 1-year cliff); Team performance package 4,532,678; ICO 10,000,000; AMM liquidity 2,900,000",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://metadao.com/companies/credible",
+  "note": "Bucket \"Additional Allocation Vault 23.08% (DAO vault, release needs decision-market approval)\" does not exist on the official MetaDAO page. 23.08% of 22.66M = 5.23M, the prior-investor allocation, which vests on a fixed 3-year schedule with a 1-year cliff, not by market approval."
+ },
+ {
+  "slug": "credible-finance",
+  "field": "timeline",
+  "current_value": "resolved proposals only",
+  "verified_value": "second $500K proposal (status Initiated, unresolved) not listed",
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://www.01resolved.com/ai/projects/credible.md",
+  "note": "All resolved proposals match. Unresolved proposals are left out, which is fine if that is the policy."
+ },
+ {
+  "slug": "credible-finance",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "debridge",
+  "field": "tokens_sold",
+  "current_value": 200000000,
+  "verified_value": 114800000,
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://solanafloor.com/news/debridge-alpha-vault-dbr-airdrop-claim-token-listing-here-what-you-need-know",
+  "note": "200M DBR was the vault size; deposits were $2.87M (57% of the $5M cap) at a fixed $0.025 -> ~114.8M DBR sold; unused tokens returned to Community & Launch (deBridge statement to SolanaFloor). Record raise $2.87M is right, so raise != price*tokens_sold."
+ },
+ {
+  "slug": "debridge",
+  "field": "governance_notes",
+  "current_value": "Selected by a Jupiter DAO (JUP token) vote for the LFG Launchpad; the Jupiter DAO received 0.75% of the token supply. Token ecosystem stewarded by the deBridge Foundation.",
+  "verified_value": "DBR is the governance token; holders stake DBR to vote in deBridge DAO governance (staking \"available at a later point\"); the Ecosystem bucket (26%) is in a governance multisig and spent only with governance approval",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://debridge.foundation/blog/debridge-launches-dbr-and-airdrops-to-491-000-wallets/",
+  "note": "Notes cover only the Jupiter DAO vote and the \"foundation\" label. Official launch post and tokenomics docs describe progressive DAO governance by DBR stakers. Type \"foundation\" can stay while staking is not live, but notes should say so."
+ },
+ {
+  "slug": "debridge",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "earnm",
+  "field": "chain",
+  "current_value": null,
+  "verified_value": "Polygon",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://blog.earnm.com/all-posts/staying-safe-with-official-earnm-links-addresses",
+  "note": "Null. Official Earn'M blog \"Staying safe with official EARNM links & addresses\" lists the EARNM token on Polygon, contract 0xaeb3DD897Ade187B9F9e4c491Bc7A81F69F7093E."
+ },
+ {
+  "slug": "earnm",
+  "field": "contract_address",
+  "current_value": null,
+  "verified_value": "0xaeb3DD897Ade187B9F9e4c491Bc7A81F69F7093E",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://blog.earnm.com/all-posts/staying-safe-with-official-earnm-links-addresses",
+  "note": "Null; official address list."
+ },
+ {
+  "slug": "earnm",
+  "field": "website",
+  "current_value": null,
+  "verified_value": "https://www.earnm.com/",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://blog.earnm.com/all-posts/staying-safe-with-official-earnm-links-addresses",
+  "note": "Null; official link list."
+ },
+ {
+  "slug": "earnm",
+  "field": "x_handle",
+  "current_value": null,
+  "verified_value": "earnmrewards",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://blog.earnm.com/all-posts/staying-safe-with-official-earnm-links-addresses",
+  "note": "Null; official link list gives @earnmrewards."
+ },
+ {
+  "slug": "earnm",
+  "field": "coingecko_id",
+  "current_value": null,
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "",
+  "note": "Still null; no CoinGecko listing found for the Polygon contract, so there is no price series. With the contract known, a DEX price (GeckoTerminal, Polygon) could be pulled."
+ },
+ {
+  "slug": "earnm",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "espresso",
+  "field": "sale_price_usd",
+  "current_value": null,
+  "verified_value": 0.1114,
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://paragraph.com/@espressofndn/espresso-s-community-token-sale-oversubscribed-and-building-for-the-long-term",
+  "note": "Missing (null). Official example: $7,000 allocation = 62,825 ESP -> $0.1114/ESP, i.e. $400M FDV on 3.59B supply. Without it the portal cannot show ROI."
+ },
+ {
+  "slug": "espresso",
+  "field": "fdv_at_sale_usd",
+  "current_value": null,
+  "verified_value": 400000000,
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://paragraph.com/@espressofndn/espresso-s-community-token-sale-oversubscribed-and-building-for-the-long-term",
+  "note": "Missing; derived from official price example (0.1114 x 3.59B ~ $400M). Secondary: tokenomics.com."
+ },
+ {
+  "slug": "espresso",
+  "field": "tokens_sold",
+  "current_value": null,
+  "verified_value": 35900000,
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://paragraph.com/@espressofndn/espresso-s-community-token-sale-oversubscribed-and-building-for-the-long-term",
+  "note": "Missing; $4M / $0.1114 ~ 35.9M ESP (1% of supply, matches the record's own 1% tokenomics bucket)."
+ },
+ {
+  "slug": "espresso",
+  "field": "governance_notes",
+  "current_value": null,
+  "verified_value": "Espresso Foundation decides the 24.81% future-incentives allocation and runs 15% foundation operations; no token voting described",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://paragraph.com/@espressofndn/esp-introducing-the-espresso-token",
+  "note": "Notes are null; tokenomics post assigns allocation decisions to the Espresso Foundation. Type \"foundation\" is OK."
+ },
+ {
+  "slug": "espresso",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "ethos",
+  "field": "_record",
+  "verdict": "ok",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "falcon-finance",
+  "field": "x_handle",
+  "current_value": "FalconStable",
+  "verified_value": "falconfinance",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://falcon.finance/",
+  "note": "@FalconStable does not exist on X; @falconfinance (106K followers) is the official account."
+ },
+ {
+  "slug": "falcon-finance",
+  "field": "sale_price_usd",
+  "current_value": 0.035,
+  "verified_value": "two tiers: $0.035 (Tier 1, $350M FDV) and $0.045 (Tier 2, $450M FDV)",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://falcon.finance/news/falcon-finance-ff-community-sale-on-buidlpad",
+  "note": "Record keeps only Tier-1 price/FDV; tokens_sold null (cannot be derived without tier split). ROI shown is against the cheaper tier."
+ },
+ {
+  "slug": "falcon-finance",
+  "field": "tokenomics",
+  "current_value": "vesting None for all buckets",
+  "verified_value": "Core Team & Early Contributors 20%: 1-year cliff + 3-year vesting; Investors 4.5%: 1-year cliff + 3-year vesting",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://docs.falcon.finance/ff-token/ff-tokenomics/",
+  "note": "Bucket percentages match the docs, but vesting is null for every bucket; the docs give the team and investor schedules."
+ },
+ {
+  "slug": "falcon-finance",
+  "field": "governance_notes",
+  "current_value": null,
+  "verified_value": "FF is the governance token; sFF holder governance \"Coming Soon\" (in development)",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://docs.falcon.finance/sff-token/governance/",
+  "note": "Notes are null; official docs say governance rights are not live yet. Type \"foundation\" is confirmed."
+ },
+ {
+  "slug": "falcon-finance",
+  "field": "founders",
+  "current_value": [
+   {
+    "name": "Andrei Grachev",
+    "role": "Managing Partner",
+    "x_or_linkedin": null
+   }
+  ],
+  "verified_value": "Andrei Grachev (founding partner); Heng Lee also a founding partner (secondary)",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://falcon.finance/",
+  "note": "Record lists only Grachev as \"Managing Partner\" and may be incomplete; no official team page found."
+ },
+ {
+  "slug": "falcon-finance",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "final",
+  "field": "x_handle",
+  "current_value": "final_wallet",
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://api.x.com (users lookup)",
+  "note": "@final_wallet not found on X."
+ },
+ {
+  "slug": "final",
+  "field": "_record",
+  "verdict": "unverifiable",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "fjord-foundry",
+  "field": "sale_price_usd",
+  "current_value": 2.32,
+  "verified_value": "2.32 = LBP closing price; average = 15.35M/7.5M = ~$2.05",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://www.dlnews.com/articles/defi/fjord-foundry-raises-15-million-in-fjo-token-sale/",
+  "note": "DL News: buyers paid $2.36-$5.99 on average depending on timing, which is above $2.05, so tokens_sold 7.5M may be the offered amount, not sold. Label sale_price as closing price."
+ },
+ {
+  "slug": "fjord-foundry",
+  "field": "price_series",
+  "current_value": "data/prices/fjord-foundry.json",
+  "verified_value": "gaps of 18, 78, 185, 47 days (2025-06 .. 2026-07)",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "",
+  "note": "Holes; CoinGecko also shows a bad ATL print (1.6e-7 on 2026-03-29) not present in our series, good."
+ },
+ {
+  "slug": "fjord-foundry",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "flying-tulip",
+  "field": "raise_amount_usd",
+  "current_value": 183897578.66,
+  "verified_value": "public on-chain sale ~$9M (+~$9M CoinList early access); $183.9M is total funded capital incl. private seed/follow-on tranches",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://blog.flyingtulip.com/flying-tulip-sale-update/",
+  "note": "Record's own summary says public sale was $9M; raise_amount uses all-rounds total (includes private rounds, which the methodology excludes). CoinGecko total supply today 514.5M vs record's derived 1.839B sold: redemptions via the perpetual put may have burned supply; unverified."
+ },
+ {
+  "slug": "flying-tulip",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "fogo",
+  "field": "chain",
+  "current_value": "BNB Chain (Binance Wallet / PancakeSwap)",
+  "verified_value": "Fogo (own SVM L1); the Prime Sale was paid in BNB on BNB Chain",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://api.coingecko.com/api/v3/coins/fogo",
+  "note": "FOGO is the native asset of the Fogo L1 (CoinGecko has no contract platforms). \"BNB Chain\" describes the sale venue, not the token chain."
+ },
+ {
+  "slug": "fogo",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "futardio-cult",
+  "field": "total_supply",
+  "current_value": 17900000,
+  "verified_value": 26799828,
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://www.01resolved.com/ai/projects/futardio-cult.md",
+  "note": "On-chain supply (Solana RPC getTokenSupply) = 26,799,828; mints: 17.9M (2026-03-03), +0.5M PP2 (2026-03-10), +13.39M (2026-11-29), with ~5M burned. Record 17.9M is stale; tokenomics pct are computed on a ~13.4M base (10M/13.4M=74.6%), so supply, tokenomics and FDV ($89.5K = 0.005*17.9M) are mutually inconsistent."
+ },
+ {
+  "slug": "futardio-cult",
+  "field": "x_handle",
+  "current_value": "thefutardiocult",
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://api.coingecko.com/api/v3/coins/futardio-cult",
+  "note": "@thefutardiocult exists (\"first futarchy-governed memecoin\", 561 followers); CoinGecko lists @futardiocult3 (a personal account, 7 followers). Record handle looks right; CoinGecko is stale."
+ },
+ {
+  "slug": "futardio-cult",
+  "field": "timeline",
+  "current_value": "no mint/burn events",
+  "verified_value": "2026-03-10 +0.5M PP2 mint; 2026-11-29 +13.39M mint; ~5M burned",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://www.01resolved.com/ai/projects/futardio-cult.md",
+  "note": "Post-sale mints/burn missing from the timeline."
+ },
+ {
+  "slug": "futardio-cult",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "galaxy-fight-club",
+  "field": "sale_end",
+  "current_value": "2022-01-07",
+  "verified_value": "2022-01-06",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://galaxyfightclub.medium.com/galaxyfightclub-ido-x-polkastarter-ido-whitelist-winners-1a96f5fff1a2",
+  "note": "IDO held 2022-01-06; record 2022-01-07 (that is TGE/listing)."
+ },
+ {
+  "slug": "galaxy-fight-club",
+  "field": "price_series",
+  "current_value": "data/prices/galaxy-fight-club.json",
+  "verified_value": "gaps of 40, 344 and 323 days (2024-08-06 -> 2025-08-25 -> 2026-09-19)",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://api.llama.fi/",
+  "note": "Daily series has ~2 years of holes; chart interpolates straight lines across them."
+ },
+ {
+  "slug": "galaxy-fight-club",
+  "field": "tokenomics",
+  "current_value": "vesting None for 6 of 9 buckets",
+  "verified_value": "Team and Advisory: 6-month lock-up then 36 months vesting; Marketing: 1.5-month cliff then 18 months; Treasury 100% at TGE; Liquidity 100% at TGE",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://whitepaper.galaxyfightclub.com/economy/usdgcoin/tokenomics",
+  "note": "Record vesting is null for Team, Treasury, Liquidity, Marketing, Advisory and Gaming issuance; official whitepaper text and vesting chart give the schedules."
+ },
+ {
+  "slug": "galaxy-fight-club",
+  "field": "tokens_sold",
+  "current_value": 4000000,
+  "verified_value": "6,000,000 GCOIN offered in the public sale at $0.50 (whitepaper); 4M may be the Polkastarter share",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://whitepaper.galaxyfightclub.com/economy/usdgcoin/tokenomics",
+  "note": "Official whitepaper graphic: \"Tokens offered in public sale 6,000,000\", price $0.50, initial supply 3,375,000, total 150M. Record tokens_sold 4M, raise $2M and IDO bucket 3.12% (4.68M) all differ. Either the record covers Polkastarter only (then label it) or the numbers are off."
+ },
+ {
+  "slug": "galaxy-fight-club",
+  "field": "founders",
+  "current_value": "Ado (single name) - Founder",
+  "verified_value": "Ado = \"Marketing & Partnership\" (whitepaper team page); no founder named",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://whitepaper.galaxyfightclub.com/team",
+  "note": "Record calls Ado \"Founder (pseudonymous; leads business and marketing)\". The official team page gives a role but no founder title."
+ },
+ {
+  "slug": "galaxy-fight-club",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "gam3s-gg",
+  "field": "x_handle",
+  "current_value": "GAM3Sgg_",
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://api.x.com (users lookup)",
+  "note": "@GAM3Sgg_ not found on X (also not @GAM3SGG); CoinGecko still lists GAM3Sgg_. Account may be renamed/deleted."
+ },
+ {
+  "slug": "gam3s-gg",
+  "field": "fdv_at_sale_usd",
+  "current_value": null,
+  "verified_value": 40000000,
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://icodrops.com/gam3s-gg/",
+  "note": "Null; $0.04 x 1B supply = $40M (derived)."
+ },
+ {
+  "slug": "gam3s-gg",
+  "field": "price_series",
+  "current_value": "data/prices/gam3s-gg.json",
+  "verified_value": "gaps of 18, 239 and 29 days; 6x one-day drop 2026-07-14 (0.00178 -> 0.00029) right after a gap",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "",
+  "note": "Likely splice between two sources at different levels; verify against CoinGecko daily."
+ },
+ {
+  "slug": "gam3s-gg",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "hivebits",
+  "field": "timeline",
+  "current_value": "resolved proposals only",
+  "verified_value": "\"Reduce monthly spending limit\" proposal (Initiated, unresolved) not listed",
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://www.01resolved.com/ai/projects/hivebits.md",
+  "note": "Same as credible: resolved proposals match; open one missing."
+ },
+ {
+  "slug": "hivebits",
+  "field": "_record",
+  "verdict": "unverifiable",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "iguverse",
+  "field": "current_status",
+  "current_value": "unknown",
+  "verified_value": "likely dead (no price data after 2025-02-20; removed from CoinGecko)",
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "",
+  "note": "Price series ends 2025-02-20; status \"unknown\"."
+ },
+ {
+  "slug": "iguverse",
+  "field": "founders",
+  "current_value": [
+   {
+    "name": "Andriy Tkachiv",
+    "role": "Co-founder & CEO",
+    "x_or_linkedin": null
+   },
+   {
+    "name": "Alex Kalinkov",
+    "role": "Co-founder",
+    "x_or_linkedin": null
+   }
+  ],
+  "verified_value": "Co-founders: Andriy Tkachiv (CEO), Alex Kalinkov (CMO), Filip Gajda",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://iguverse.com/",
+  "note": "Kalinkov's role is CMO (co-founder) and Filip Gajda is missing (project team page / LinkedIn, secondary). Whitepaper returns HTTP 500, so the primary source is unavailable."
+ },
+ {
+  "slug": "iguverse",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "infinex",
+  "field": "sale_price_usd",
+  "current_value": null,
+  "verified_value": 0.009999,
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://infinex.xyz/news/sonar-sale-is-here",
+  "note": "Missing. Official: 5% of 10B INX (500M) at $99.99M FDV -> $0.009999. Record already has fdv and tokens_sold, so the null price breaks ROI."
+ },
+ {
+  "slug": "infinex",
+  "field": "tokenomics",
+  "current_value": "vesting None for 5 of 6 buckets",
+  "verified_value": "Team 20%: locked until Oct 2026; Treasury 16.2%: fully unlocked; Patron sale 44.04%: locked tier 12-month cliff (ended 2025-10-24) + 24 months daily vesting; Previous incentives 4.76%: unlocked",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://infinex.xyz/news/road-to-inx-tge",
+  "note": "Bucket percentages match the official \"Road to TGE\" guide (2026-01-19); vesting is null for five of six buckets."
+ },
+ {
+  "slug": "infinex",
+  "field": "governance_notes",
+  "current_value": "\"Broad input, narrow execution\" model: a project lead decides day to day; Patron (NFT) holders vote on meta-governance referendums (IR) and can replace the lead by majority. Referendum IR-7 \"Establish Patron NFT Governance\" is recorded as approved. Governance is by Patron NFT, not by direct voting with the INX token.",
+  "verified_value": "At TGE \"all Patron NFT benefits transfer to INX\"; IR-8 \"Edit Patron NFT Governance\" is in draft",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://infinex.xyz/news/road-to-inx-tge",
+  "note": "Notes say governance is by Patron NFT, not INX. The official TGE guide moves Patron benefits to INX and a draft IR edits Patron governance, so the description may be out of date after 2026-01-30."
+ },
+ {
+  "slug": "infinex",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "ink-finance",
+  "field": "raise_amount_usd",
+  "current_value": null,
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://app.daomaker.com/project/inkfinance",
+  "note": "Null. Official DAO Maker terms: Total Raise $1,200,000 (2M QUILL at $0.60, refundable IDO with 4-day refund window). Secondary trackers report it filled, but refunds could reduce the final amount; no primary post-sale figure found."
+ },
+ {
+  "slug": "ink-finance",
+  "field": "tokenomics",
+  "current_value": "Advisors & Team 20% - Linear vesting every 6 months (x60 per Tokenomics.com)",
+  "verified_value": "Advisors & Team 20%: \"5 year total lockup, 10% unlocked semiannually\"",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://ink-finance.gitbook.io/ink-finance-white-paper-v2.0/business-model-and-tokenomics/allocation-and-vesting",
+  "note": "The other eight buckets match the whitepaper chart. Team text \"Linear vesting every 6 months (x60 per Tokenomics.com)\" is garbled; the official wording is 10% every 6 months over 5 years."
+ },
+ {
+  "slug": "ink-finance",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "intuition",
+  "field": "chain",
+  "current_value": "Ethereum",
+  "verified_value": "Base (token contract on Base; Intuition mainnet is an Arbitrum Orbit L3 settling to Base)",
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://api.coingecko.com/api/v3/coins/intuition",
+  "note": "Contract 0x6cd9...d6a3 is listed by CoinGecko only on Base; record says Ethereum."
+ },
+ {
+  "slug": "intuition",
+  "field": "sale_price_usd",
+  "current_value": 0.075,
+  "verified_value": "CoinList 0.075 (vested) / 0.085 (unlocked); Legion = $900,481 / 13,333,333 TRUST = $0.0675",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://legion.cc/llms.txt",
+  "note": "Record mixes venues: raise_amount is Legion only ($900,481) while price/FDV are CoinList terms. tokens_sold null (Legion 13.33M; CoinList offered 25M). sale_start/sale_end null (Legion June 2025)."
+ },
+ {
+  "slug": "intuition",
+  "field": "tokens_sold",
+  "current_value": null,
+  "verified_value": 13333333,
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://legion.cc/llms.txt",
+  "note": "Null; Legion round sold 13,333,333 TRUST (secondary confirmation via search synthesis of legion.cc/llms.txt)."
+ },
+ {
+  "slug": "intuition",
+  "field": "tokenomics",
+  "current_value": "Foundation Treasury 20.56% - 12-month cliff then 36 months linear",
+  "verified_value": "Foundation/Treasury 20.56%: 24.3% (50M TRUST) unlocked at TGE, no cliff, 48 months linear",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://app.blockworks.com/token-transparency/intuition",
+  "note": "Project-filed Blockworks Token Transparency filing (v1.4, filed 2026-12-01), Initial Allocation table. Record says \"12-month cliff then 36 months linear (per Tokenomics.com)\"."
+ },
+ {
+  "slug": "intuition",
+  "field": "tokenomics",
+  "current_value": "Labs & Strategic Reserves 14.51% - 12-month cliff then 36 months linear",
+  "verified_value": "Labs & Strategic Reserves 14.51% = Protocol Development 12.51% (12-month cliff + 48 months linear) + Advisors 2% (12-month cliff + 36 months)",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://app.blockworks.com/token-transparency/intuition",
+  "note": "Record gives a single \"12-month cliff then 36 months linear\" for the 14.51% bucket; filing shows 48 months for the 12.51% protocol-development part. Other buckets match the filing: investors 20.49% (pre-seed 7.13% + seed 11.43% + KOL 1.94%, 12m cliff + 24m), team 14% (12m + 36m), liquidity 2.5% unlocked, marketing 7.94% unlocked."
+ },
+ {
+  "slug": "intuition",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "jupiter",
+  "field": "raise_amount_usd",
+  "current_value": null,
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://meteoraag.medium.com/dlmm-case-study-the-jup-launch-cf1d34d366a9",
+  "note": "Null. Meteora case study (official, Apr 2025): 250M JUP single-sided DLMM pool, 0.4032 to 0.6987 USDC, 5% fee, >10M USDC fees to Jupiter DAO. No primary source states total USDC taken in by the pool; this was a liquidity pool, not a fixed sale, so a raise figure may not exist."
+ },
+ {
+  "slug": "jupiter",
+  "field": "total_supply",
+  "current_value": 10000000000,
+  "verified_value": "10B original; current total ~6.86B after the community-approved supply reduction",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://dev.jup.ag/docs/jup-token/tokenomics",
+  "note": "Official tokenomics page confirms a community-approved supply reduction and ~134M JUP burned by the Litterbox Trust. Record total_supply 10B is the original figure; FDV and supply-based metrics on the portal will be overstated. The vesting summary already notes this."
+ },
+ {
+  "slug": "jupiter",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "jurassic-finance",
+  "field": "total_supply",
+  "current_value": 25800000,
+  "verified_value": 37798398,
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://www.01resolved.com/ai/projects/jurassic-finance.md",
+  "note": "On-chain supply 37,798,398 after a +12M mint on 2026-11-14 (01Resolved mint log; Solana RPC). Record 25.8M and tokenomics reflect launch state only; add mint to timeline."
+ },
+ {
+  "slug": "jurassic-finance",
+  "field": "timeline",
+  "current_value": "no mint event",
+  "verified_value": "2026-11-14 +12M token mint (01Resolved mint log)",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://www.01resolved.com/ai/projects/jurassic-finance.md",
+  "note": "The post-sale mint behind the supply change is missing from the timeline."
+ },
+ {
+  "slug": "jurassic-finance",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "kima-network",
+  "field": "tge_date",
+  "current_value": null,
+  "verified_value": "2024-11-26",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://ourcryptotalk.com/news/kima-network-announces-tge-on-november-26th",
+  "note": "Null; TGE 2024-11-26 13:00 UTC per announcements (secondary; ICO Drops agrees)."
+ },
+ {
+  "slug": "kima-network",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "kimia",
+  "field": "_record",
+  "verdict": "ok",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "kingdomx",
+  "field": "raise_amount_usd",
+  "current_value": 260400,
+  "verified_value": 150000,
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://medium.com/@kingdomxgame/announcing-sho-on-dao-maker-and-igo-on-gamestarter-f7e4398cce3d",
+  "note": "Official announcement: 12.5M KT at $0.012 across 2 platforms = $150K (DAO Maker $115K + $5K community; Gamestarter $30K). Record $260,400 / 21.7M tokens not supported by the project; DAO Maker only = $120K."
+ },
+ {
+  "slug": "kingdomx",
+  "field": "tokens_sold",
+  "current_value": 21700000,
+  "verified_value": 12500000,
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://medium.com/@kingdomxgame/announcing-sho-on-dao-maker-and-igo-on-gamestarter-f7e4398cce3d",
+  "note": "Official allocation across DAO Maker + Gamestarter is 12.5M KT."
+ },
+ {
+  "slug": "kingdomx",
+  "field": "sale_end",
+  "current_value": "2022-02",
+  "verified_value": "2022-02-04 (DAO Maker merit round end); Gamestarter IGO ended 2022-02-06",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://medium.com/@kingdomxgame/announcing-sho-on-dao-maker-and-igo-on-gamestarter-f7e4398cce3d",
+  "note": "Record \"2022-02\" only; sale_start null -> 2022-02-02."
+ },
+ {
+  "slug": "kingdomx",
+  "field": "price_series",
+  "current_value": "data/prices/kingdomx.json",
+  "verified_value": "gaps of 384 and 323 days (2024-08-06 -> 2025-08-24 -> 2026-09-14)",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://api.llama.fi/",
+  "note": "Same backfill-hole pattern."
+ },
+ {
+  "slug": "kingdomx",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "laso-finance",
+  "field": "x_handle",
+  "current_value": null,
+  "verified_value": "LasoFinance",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://api.coingecko.com/api/v3/coins/laso-finance",
+  "note": "Null; @LasoFinance exists (6.3K followers, \"agent-native financial stack\") and is listed by CoinGecko."
+ },
+ {
+  "slug": "laso-finance",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "lightlink",
+  "field": "sale_price_usd",
+  "current_value": 0.209,
+  "verified_value": "0.209 is the LBP closing price; average realised price = 5.28M/49.82M = ~$0.106",
+  "verdict": "inconsistent",
+  "severity": "high",
+  "source_url": "https://blockapex.io/lightlink-case-study/",
+  "note": "BlockApex: final on-chain price ~$0.209 but raised $5.28M for 49.82M LL; it also says actual price \"settled at ~$0.12\". Record px*sold = $10.4M vs raised $5.28M (2x). FDV $209M is derived from the closing price. Label as closing price or use average."
+ },
+ {
+  "slug": "lightlink",
+  "field": "tokenomics",
+  "current_value": "Token Generation Event (public LBP on Fjord Foundry) 6%",
+  "verified_value": "Official token page: \"Token Generation Event 6% (60m)\"; the Fjord LBP itself used 5% (50M LL)",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://lightlink.io/token",
+  "note": "Corrected in pass 2: 6% bucket matches the official token page. Only the label \"(public LBP on Fjord Foundry)\" is off: LBP was 5% of supply, the rest of the TGE bucket was other TGE circulation."
+ },
+ {
+  "slug": "lightlink",
+  "field": "price_series",
+  "current_value": "data/prices/lightlink.json",
+  "verified_value": "gap of 89 days from 2026-04-15, 29 days from 2026-09-14",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "",
+  "note": "Holes."
+ },
+ {
+  "slug": "lightlink",
+  "field": "tokenomics",
+  "current_value": "Ecosystem Growth Fund 40% - 2 months after TGE, then linear over 60 months",
+  "verified_value": "Ecosystem Growth Fund 40%: initial unlock 2%, lock-up 0 months, vesting 60 months",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://lightlink.io/token",
+  "note": "Record vesting \"2 months after TGE, then linear over 60 months\" does not match the official token page (2% at TGE, no lock-up, 60 months)."
+ },
+ {
+  "slug": "lightlink",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "lombard",
+  "field": "sale_price_usd",
+  "current_value": 0.675,
+  "verified_value": 0.45,
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://www.lombard.finance/blog/lombard-announces-bard-and-pre-launch-community-sale/",
+  "note": "Official terms: $6.75M round, 1.5% of 1B supply (15M BARD), $450M FDV -> $0.45/BARD. Record $0.675 (from CoinRank) gives $10.1M raise and $675M FDV, contradicting both official figures. ROI on the portal is overstated/understated by 1.5x."
+ },
+ {
+  "slug": "lombard",
+  "field": "fdv_at_sale_usd",
+  "current_value": 450000000,
+  "verified_value": 450000000,
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://www.lombard.finance/blog/lombard-announces-bard-and-pre-launch-community-sale/",
+  "note": "FDV is correct, but inconsistent with the record's sale_price (0.675*1B=675M). Fix price, not FDV."
+ },
+ {
+  "slug": "lombard",
+  "field": "founders",
+  "current_value": [
+   {
+    "name": "Jacob Phillips",
+    "role": "Co-founder",
+    "x_or_linkedin": null
+   }
+  ],
+  "verified_value": "Jacob Phillips co-founder; other co-founders not listed",
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://www.lombard.finance/",
+  "note": "Only one co-founder is in the record; the official site gives no full founder list."
+ },
+ {
+  "slug": "lombard",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 33
+ },
+ {
+  "slug": "loyal",
+  "field": "_record",
+  "verdict": "ok",
+  "checked_fields_count": 33
+ }
+]

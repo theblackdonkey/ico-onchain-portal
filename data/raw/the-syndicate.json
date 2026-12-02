@@ -87,8 +87,20 @@
   "https://www.01resolved.com/the-syndicate/overview",
   "https://www.01resolved.com/ai/projects/the-syndicate.md",
   "https://blockworks.com/token-transparency/filing/the-syndicate",
-  "https://backable.biz/raises/EFUKEM6oaUMdCtVvgaqeV2E9baZ1ikkLng1kTakvjU7k/agents.md"
+  "https://backable.biz/raises/EFUKEM6oaUMdCtVvgaqeV2E9baZ1ikkLng1kTakvjU7k/agents.md",
+  "https://api.geckoterminal.com/api/v2/networks/solana/tokens/syQqkspvb2PRr1meJ5pJDmhgxwc4hUou2TMjjrTmeta"
  ],
  "last_verified": "2026-12-02",
- "confidence": "high"
+ "confidence": "high",
+ "price_source": {
+  "provider": "geckoterminal",
+  "network": "solana",
+  "pool": "7YktVLcciZ12HnsM2VektRZuxaPE9VRSyYhGBid47b2A",
+  "from": "2026-10-11",
+  "note": "CoinGecko and DefiLlama price GANG ~40x below the on-chain pools since 2026-10-27; GANG/USDC pool used instead"
+ },
+ "data_notes": [
+  "Prices come from the main GANG/USDC pool on GeckoTerminal; CoinGecko reports ~40x lower prices for the same mint since 2026-10-27. Only Timothy Williams is confirmed among the founders."
+ ],
+ "sale_price_kind": "derived"
 }

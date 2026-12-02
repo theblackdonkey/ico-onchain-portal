@@ -24,7 +24,7 @@
    "x_or_linkedin": "https://x.com/benediktbuenz"
   }
  ],
- "chain": "Base",
+ "chain": "Ethereum",
  "token_chains": [
   "Ethereum"
  ],
@@ -36,9 +36,9 @@
  "tge_date": "2026-02-12",
  "raise_target_usd": 4000000,
  "raise_amount_usd": 4000000,
- "sale_price_usd": null,
- "fdv_at_sale_usd": null,
- "tokens_sold": null,
+ "sale_price_usd": 0.1114,
+ "fdv_at_sale_usd": 400000000,
+ "tokens_sold": 35900000,
  "total_supply": 3590000000,
  "tokenomics": [
   {
@@ -84,7 +84,7 @@
  ],
  "vesting_summary": "Contributors and investors: 4-year linear vesting with 1-year cliff (25% after one year, then 1/48 per month). Kaito community-sale tokens: 50% one year after TGE then monthly over the following year. Airdrop and liquidity unlocked at TGE; Foundation and future-incentive pools unlock linearly over 6 years. Initial supply 3.59B with no fixed maximum (staking rewards mint ESP).",
  "governance_type": "foundation",
- "governance_notes": null,
+ "governance_notes": "The Espresso Foundation decides on the 24.81% future-incentives allocation and runs the 15% foundation-operations bucket; no token voting is described.",
  "dao_url": null,
  "treasury_controlled_by_dao": null,
  "coingecko_id": "espresso",
@@ -120,5 +120,10 @@
  ],
  "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "sale_price_kind": "derived",
+ "sale_chain": "Base",
+ "data_notes": [
+  "Sale price derived from the official example ($7,000 allocation = 62,825 ESP, i.e. $0.1114, about $400M FDV on 3.59B supply); tokens sold = $4M / $0.1114."
+ ]
 }

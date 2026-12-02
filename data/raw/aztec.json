@@ -9,12 +9,12 @@
  "x_handle": "aztecnetwork",
  "founders": [
   {
-   "name": "Zac Williamson",
-   "role": "Co-founder & CEO",
+   "name": "Joe Andrews",
+   "role": "Co-founder & CEO (Aztec Labs)",
    "x_or_linkedin": null
   },
   {
-   "name": "Joe Andrews",
+   "name": "Zac Williamson",
    "role": "Co-founder",
    "x_or_linkedin": null
   }
@@ -26,13 +26,13 @@
  "launchpad": "direct (Uniswap CCA) + CoinList",
  "launchpad_url": "https://sale.aztec.network",
  "sale_type": "continuous clearing auction (Uniswap CCA)",
- "sale_start": "2025-12-02",
+ "sale_start": "2025-11-13",
  "sale_end": "2025-12-06",
  "tge_date": "2026-02-12",
  "raise_target_usd": null,
- "raise_amount_usd": 61300000,
- "sale_price_usd": null,
- "fdv_at_sale_usd": null,
+ "raise_amount_usd": 59134790,
+ "sale_price_usd": 0.0473,
+ "fdv_at_sale_usd": 489660000,
  "tokens_sold": 1547000000,
  "total_supply": 10350000000,
  "tokenomics": [
@@ -97,14 +97,19 @@
  "current_status": "active",
  "timeline": [
   {
+   "date": "2025-11-13",
+   "event": "CCA auction contract live (Ethereum block 23,790,741)",
+   "source_url": "https://sale.aztec.network/auction?view=auction"
+  },
+  {
    "date": "2025-12-02",
    "event": "CCA auction opens; floor at $350M FDV",
    "source_url": "https://www.theblock.co/news/ecosystems/2025-12-07-aztec-network-raises-over-60-million-in-eth-with-community-first-token-sale-testing-new-auction-model-381618"
   },
   {
    "date": "2025-12-06",
-   "event": "Auction closes ~59% above floor, 19,476 ETH",
-   "source_url": "https://www.theblock.co/news/ecosystems/2025-12-07-aztec-network-raises-over-60-million-in-eth-with-community-first-token-sale-testing-new-auction-model-381618"
+   "event": "Auction closes 63% above floor: 19,388.46 ETH ($59.1M at $3,050/ETH) from 16,741 bidders; clearing price 0.00001551 ETH ($0.0473)",
+   "source_url": "https://sale.aztec.network/auction?view=auction"
   },
   {
    "date": "2026-02-12",
@@ -122,9 +127,15 @@
   "https://api.coingecko.com/api/v3/coins/aztec",
   "https://github.com/AztecProtocol/circulating-supply-api",
   "https://app.tokenomics.com/tokenomics/aztec",
-  "https://iq.wiki/wiki/aztec"
+  "https://iq.wiki/wiki/aztec",
+  "https://aztec-labs.com/team"
  ],
- "last_verified": "2026-12-01",
+ "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "sale_price_kind": "clearing",
+ "data_notes": [
+  "Sale ran from block 23,790,741 (2025-11-13) to 23,955,276 (2025-12-06); the public bidding phase opened 2025-12-02. USD values use the final ETH price of the sale ($3,050).",
+  "In a continuous clearing auction bids are filled block by block, so many bidders paid less than the final clearing price; raise / clearing price (≈1.25B) is lower than the ~1.5B AZTEC sold."
+ ]
 }

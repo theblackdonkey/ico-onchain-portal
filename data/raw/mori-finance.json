@@ -5,7 +5,7 @@
  "summary_pt": "A Mori Finance é uma camada de opções para tokens da Solana, com front-end DeFi e execução via formador de mercado institucional, oferecendo calls cobertas inclusive para tokens de cauda longa como PENGU. Levantou US$ 250 mil na MetaDAO em novembro de 2026, com US$ 7,7 milhões comprometidos.",
  "summary_en": "Mori Finance is an options layer for Solana tokens: a DeFi frontend with a CeFi backend that executes through an institutional market maker, offering covered calls even on long-tail tokens like PENGU. It raised $250K on MetaDAO in November 2026 against $7.7M committed.",
  "category": "DeFi",
- "website": null,
+ "website": "https://mori.finance/",
  "x_handle": null,
  "founders": [
   {
@@ -52,7 +52,7 @@
  "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $7,700,010.170956; contributors: 248.",
  "dao_url": "https://www.01resolved.com/mori-finance/proposals",
  "treasury_controlled_by_dao": true,
- "coingecko_id": null,
+ "coingecko_id": "mori-finance-2",
  "contract_address": "MoR1whCWjcLiUqAan4GHLRcn8wK4Jktk2DyDryNmeta",
  "current_status": "active",
  "timeline": [
@@ -70,8 +70,10 @@
  "sources": [
   "https://metadao.com/companies/mori-finance",
   "https://www.01resolved.com/mori-finance/overview",
-  "https://www.01resolved.com/ai/projects/mori-finance.md"
+  "https://www.01resolved.com/ai/projects/mori-finance.md",
+  "https://api.coingecko.com/api/v3/coins/mori-finance-2"
  ],
  "last_verified": "2026-12-02",
- "confidence": "high"
+ "confidence": "high",
+ "sale_price_kind": "derived"
 }

@@ -116,8 +116,14 @@
   "http://www.rootdata.com/projects/detail/mtnCapital?k=MTczNjE%3D",
   "https://solanafloor.com/news/mtn-capital-raises-5-7-m-to-bootstrap-futarchy-investment-dao",
   "https://app.blockworks.com/report/meta-dao-self-enforced-tokenholder-rights",
-  "https://linkedin.com/in/edgarpavlovsky"
+  "https://linkedin.com/in/edgarpavlovsky",
+  "https://www.panews.io/articles/57tggm69"
  ],
  "last_verified": "2026-12-02",
- "confidence": "high"
+ "confidence": "medium",
+ "data_notes": [
+  "Open conflict on supply: the mtnDAO announcement relayed by PANews (2025-03-20) says 10M MTN sold plus 1M minted to the treasury for liquidity (11M), while the record and 01Resolved use the later MetaDAO template (12,899,897; 77.52%/22.48%). Not changed until the on-chain mint history is checked. On-chain supply today is 5,490,484 after redemptions. The announcement gave a Mar 31 to Apr 6, 2025 window; the recorded dates follow 01Resolved.",
+  "Price chart covers only May 7 to Jun 8, 2025 (GeckoTerminal pools); earlier and later trading is not available from a free source."
+ ],
+ "sale_price_kind": "derived"
 }

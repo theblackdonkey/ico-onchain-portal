@@ -6,7 +6,7 @@
  "summary_en": "P2P Protocol is a non-custodial fiat-to-stablecoin on/off-ramp that matches users with merchants onchain, focused on emerging markets. It raised $6M on MetaDAO in March 2026, with 20% of supply allocated to prior investors.",
  "category": "DeFi",
  "website": "https://p2p.foundation",
- "x_handle": "P2Pdotme",
+ "x_handle": "p2pdotfound",
  "founders": [
   {
    "name": "Sheldon (pseudonym)",
@@ -97,8 +97,13 @@
   "https://www.01resolved.com/p2p-protocol/overview",
   "https://www.01resolved.com/ai/projects/p2p-protocol.md",
   "https://blockworks.com/token-transparency/filing/p2p-protocol",
-  "https://www.01resolved.com/ownership-coins"
+  "https://www.01resolved.com/ownership-coins",
+  "https://api.coingecko.com/api/v3/coins/p2p-protocol"
  ],
  "last_verified": "2026-12-02",
- "confidence": "high"
+ "confidence": "high",
+ "data_notes": [
+  "Only Sheldon is confirmed as founder/CEO in a primary source (Solana Ownership podcast); the other pseudonyms are unconfirmed. @P2Pdotme is the product account."
+ ],
+ "sale_price_kind": "derived"
 }

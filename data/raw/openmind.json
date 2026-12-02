@@ -14,7 +14,7 @@
    "x_or_linkedin": null
   }
  ],
- "chain": "Base",
+ "chain": "Ethereum",
  "token_chains": [
   "Ethereum",
   "Base",
@@ -106,5 +106,10 @@
  ],
  "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "sale_chain": "Base",
+ "data_notes": [
+  "Recorded contract 0x32b4…f36e is the Ethereum deployment; the Base contract is 0x407a5fb66cb1b3d50004f7091c08a27b42ba6d6f. Raise not stated by the project: the $2M cap was oversubscribed (secondary sources give $2.0M)."
+ ],
+ "sale_price_kind": "fixed"
 }

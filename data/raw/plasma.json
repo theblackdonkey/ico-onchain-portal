@@ -97,5 +97,9 @@
  ],
  "last_verified": "2026-12-02",
  "confidence": "high",
- "_collector": "curated"
+ "_collector": "curated",
+ "data_notes": [
+  "XPL is the native gas token of the Plasma chain, so there is no contract address. The sale ended 2025-07-28 after deposits opened in June 2025; the exact start date is not confirmed."
+ ],
+ "sale_price_kind": "fixed"
 }

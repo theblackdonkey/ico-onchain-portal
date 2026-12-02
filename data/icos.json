@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T15:16:36.601Z",
+ "generated_at": "2026-12-02T15:50:36.093Z",
  "is_sample": false,
  "count": 84,
- "total_raised_usd": 2040541920.58,
+ "total_raised_usd": 1854754540.9199998,
  "records": [
   {
    "slug": "mori-finance",
@@ -11,7 +11,7 @@
    "summary_pt": "A Mori Finance é uma camada de opções para tokens da Solana, com front-end DeFi e execução via formador de mercado institucional, oferecendo calls cobertas inclusive para tokens de cauda longa como PENGU. Levantou US$ 250 mil na MetaDAO em novembro de 2026, com US$ 7,7 milhões comprometidos.",
    "summary_en": "Mori Finance is an options layer for Solana tokens: a DeFi frontend with a CeFi backend that executes through an institutional market maker, offering covered calls even on long-tail tokens like PENGU. It raised $250K on MetaDAO in November 2026 against $7.7M committed.",
    "category": "DeFi",
-   "website": null,
+   "website": "https://mori.finance/",
    "x_handle": null,
    "founders": [
     {
@@ -58,7 +58,7 @@
    "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $7,700,010.170956; contributors: 248.",
    "dao_url": "https://www.01resolved.com/mori-finance/proposals",
    "treasury_controlled_by_dao": true,
-   "coingecko_id": null,
+   "coingecko_id": "mori-finance-2",
    "contract_address": "MoR1whCWjcLiUqAan4GHLRcn8wK4Jktk2DyDryNmeta",
    "current_status": "active",
    "timeline": [
@@ -76,10 +76,12 @@
    "sources": [
     "https://metadao.com/companies/mori-finance",
     "https://www.01resolved.com/mori-finance/overview",
-    "https://www.01resolved.com/ai/projects/mori-finance.md"
+    "https://www.01resolved.com/ai/projects/mori-finance.md",
+    "https://api.coingecko.com/api/v3/coins/mori-finance-2"
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 19,
@@ -92,9 +94,10 @@
     "ath_usd": 0.11043472886586199,
     "ath_roi_x": 4.41739,
     "price_points": 20,
-    "completeness": 0.93,
+    "fdv_at_sale_usd": 644994.85,
+    "supply_changed": false,
+    "completeness": 0.96,
     "missing": [
-     "website",
      "x_handle"
     ]
    }
@@ -181,6 +184,7 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 22,
@@ -193,6 +197,8 @@
     "ath_usd": 0.010789798007670298,
     "ath_roi_x": 2.12157,
     "price_points": 23,
+    "fdv_at_sale_usd": 100911.87,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -284,6 +290,7 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 23,
@@ -296,6 +303,8 @@
     "ath_usd": 0.00847374928342175,
     "ath_roi_x": 0.847375,
     "price_points": 23,
+    "fdv_at_sale_usd": 1000000,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -382,6 +391,7 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 29,
@@ -394,6 +404,8 @@
     "ath_usd": 0.0075466825644330705,
     "ath_roi_x": 1.50934,
     "price_points": 18,
+    "fdv_at_sale_usd": 129000,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -475,6 +487,7 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 39,
@@ -487,6 +500,8 @@
     "ath_usd": 0.012622106071459499,
     "ath_roi_x": 0.791581,
     "price_points": 30,
+    "fdv_at_sale_usd": 411392.22,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -580,22 +595,36 @@
     "https://www.01resolved.com/the-syndicate/overview",
     "https://www.01resolved.com/ai/projects/the-syndicate.md",
     "https://blockworks.com/token-transparency/filing/the-syndicate",
-    "https://backable.biz/raises/EFUKEM6oaUMdCtVvgaqeV2E9baZ1ikkLng1kTakvjU7k/agents.md"
+    "https://backable.biz/raises/EFUKEM6oaUMdCtVvgaqeV2E9baZ1ikkLng1kTakvjU7k/agents.md",
+    "https://api.geckoterminal.com/api/v2/networks/solana/tokens/syQqkspvb2PRr1meJ5pJDmhgxwc4hUou2TMjjrTmeta"
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "price_source": {
+    "provider": "geckoterminal",
+    "network": "solana",
+    "pool": "7YktVLcciZ12HnsM2VektRZuxaPE9VRSyYhGBid47b2A",
+    "from": "2026-10-11",
+    "note": "CoinGecko and DefiLlama price GANG ~40x below the on-chain pools since 2026-10-27; GANG/USDC pool used instead"
+   },
+   "data_notes": [
+    "Prices come from the main GANG/USDC pool on GeckoTerminal; CoinGecko reports ~40x lower prices for the same mint since 2026-10-27. Only Timothy Williams is confirmed among the founders."
+   ],
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 52,
     "chain_main": "Solana",
     "launchpad_main": "Futardio / Backable",
     "has_prices": true,
-    "current_price_usd": 0.0008791654023903226,
+    "current_price_usd": 0.031973920809397496,
     "price_as_of": "2026-12-02",
-    "roi_x": 0.0146528,
+    "roi_x": 0.532899,
     "ath_usd": 0.054058309320588596,
     "ath_roi_x": 0.900972,
-    "price_points": 52,
+    "price_points": 53,
+    "fdv_at_sale_usd": 1629473.64,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -692,6 +721,7 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 79,
@@ -704,6 +734,8 @@
     "ath_usd": 0.0173093116940047,
     "ath_roi_x": 1.23638,
     "price_points": 74,
+    "fdv_at_sale_usd": 180600.01,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -836,6 +868,7 @@
    "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "sale_price_kind": "clearing",
    "_derived": {
     "year": 2026,
     "days_since_sale": 89,
@@ -848,6 +881,8 @@
     "ath_usd": 4.028983962919017,
     "ath_roi_x": 0.959282,
     "price_points": 56,
+    "fdv_at_sale_usd": 42000000,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -934,6 +969,7 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "clearing",
    "_derived": {
     "year": 2026,
     "days_since_sale": 91,
@@ -946,6 +982,8 @@
     "ath_usd": 0.8658468029762129,
     "ath_roi_x": 2.40513,
     "price_points": 92,
+    "fdv_at_sale_usd": 18000000,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -1042,6 +1080,7 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 119,
@@ -1054,6 +1093,8 @@
     "ath_usd": 0.00628617320565743,
     "ath_roi_x": 1.0477,
     "price_points": 96,
+    "fdv_at_sale_usd": 154800,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -1150,6 +1191,7 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 124,
@@ -1162,6 +1204,8 @@
     "ath_usd": 0.010101840885324198,
     "ath_roi_x": 0.673456,
     "price_points": 112,
+    "fdv_at_sale_usd": 387000,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -1202,7 +1246,7 @@
    "sale_price_usd": 0.025,
    "fdv_at_sale_usd": 644994.85,
    "tokens_sold": 10000000,
-   "total_supply": 25799794,
+   "total_supply": 38699547,
    "tokenomics": [
     {
      "bucket": "Public Sale/ICO",
@@ -1265,10 +1309,16 @@
     "https://www.01resolved.com/rip-cars/overview",
     "https://www.01resolved.com/ai/projects/rip-cars.md",
     "https://app.dealroom.co/companies/rip_cars",
-    "https://01resolved.com/research/ownership-coin-monthly-research-report-august-2026/"
+    "https://01resolved.com/research/ownership-coin-monthly-research-report-august-2026/",
+    "https://api.mainnet-beta.solana.com"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "supply_at_sale": 25799794,
+   "data_notes": [
+    "On-chain supply is 38,699,547 (2026-12-02) after the proposal to sell up to 12.9M CARS (2026-09-28); FDV at sale and tokenomics are launch-time. CoinGecko lists @ripcarsio, not confirmed on an official page."
+   ],
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 130,
@@ -1281,6 +1331,8 @@
     "ath_usd": 0.25268697190682454,
     "ath_roi_x": 10.1075,
     "price_points": 131,
+    "fdv_at_sale_usd": 644994.85,
+    "supply_changed": true,
     "completeness": 0.96,
     "missing": [
      "x_handle"
@@ -1341,9 +1393,9 @@
      "vesting": "Performance package (4.53M CRED): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2028-01-08"
     },
     {
-     "bucket": "Additional Allocation Vault",
+     "bucket": "Prior investors",
      "pct": 23.08,
-     "vesting": "Held in a DAO-controlled vault; release requires decision-market approval"
+     "vesting": "5,230,709 CRED; 3-year linear vest with 1-year cliff"
     }
    ],
    "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (4.53M CRED) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2028-01-08.",
@@ -1381,10 +1433,12 @@
     "https://www.01resolved.com/credible/overview",
     "https://www.01resolved.com/ai/projects/credible.md",
     "https://www.rootdata.com/projects/detail/Credible?k=MTMyMDE%3D",
-    "https://stacksmith.xyz/articles/colosseum-stamp-credible-metadao"
+    "https://stacksmith.xyz/articles/colosseum-stamp-credible-metadao",
+    "https://metadao.com/companies/credible"
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 138,
@@ -1397,6 +1451,8 @@
     "ath_usd": 0.9499393972692233,
     "ath_roi_x": 2.37485,
     "price_points": 139,
+    "fdv_at_sale_usd": 9066183.2,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -1409,7 +1465,7 @@
    "summary_en": "Laso Finance lets people (and AI agents) spend crypto privately, without ID uploads, through cards and payments. Its MetaDAO ICO ran June 30 to July 4, 2026, accepting $1M of $25.6M committed.",
    "category": "consumer",
    "website": "https://laso.finance",
-   "x_handle": null,
+   "x_handle": "LasoFinance",
    "founders": [
     {
      "name": "Hunter Monk",
@@ -1479,10 +1535,12 @@
     "https://about.laso.finance/token/ico-launch",
     "https://www.01resolved.com/laso-finance/overview",
     "https://www.01resolved.com/ai/projects/laso-finance.md",
-    "http://huntermonk.com/2026/06/24/why-laso.html"
+    "http://huntermonk.com/2026/06/24/why-laso.html",
+    "https://api.coingecko.com/api/v3/coins/laso-finance"
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 151,
@@ -1495,10 +1553,10 @@
     "ath_usd": 0.18235635342757398,
     "ath_roi_x": 1.82356,
     "price_points": 152,
-    "completeness": 0.96,
-    "missing": [
-     "x_handle"
-    ]
+    "fdv_at_sale_usd": 3000300,
+    "supply_changed": false,
+    "completeness": 1,
+    "missing": []
    }
   },
   {
@@ -1536,7 +1594,7 @@
    "sale_type": "fixed price, merit-based allocation",
    "sale_start": "2026-06-30",
    "sale_end": "2026-07-03",
-   "tge_date": null,
+   "tge_date": "2026-08-04",
    "raise_target_usd": 2250000,
    "raise_amount_usd": 2250000,
    "sale_price_usd": 0.045,
@@ -1608,11 +1666,13 @@
     "https://api.coingecko.com/api/v3/coins/squid-3",
     "https://docs.squidrouter.com/usdquid-token/quid-token/quid-utility",
     "https://www.squidrouter.com/about",
-    "https://www.squidrouter.com/blog/state-of-squid"
+    "https://www.squidrouter.com/blog/state-of-squid",
+    "https://www.squidrouter.com/blog/quid-officially-live-announcement"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2026,
     "days_since_sale": 152,
@@ -1625,10 +1685,10 @@
     "ath_usd": 0.12238872330704738,
     "ath_roi_x": 2.71975,
     "price_points": 121,
-    "completeness": 0.96,
-    "missing": [
-     "tge_date"
-    ]
+    "fdv_at_sale_usd": 45000000,
+    "supply_changed": false,
+    "completeness": 1,
+    "missing": []
    }
   },
   {
@@ -1667,7 +1727,7 @@
    "sale_price_usd": 0.02,
    "fdv_at_sale_usd": 516000,
    "tokens_sold": 10000000,
-   "total_supply": 25800000,
+   "total_supply": 37798399,
    "tokenomics": [
     {
      "bucket": "Public Sale/ICO",
@@ -1713,6 +1773,11 @@
      "date": "2026-11-14",
      "event": "Decision market approved: Sell up to 6M RAWR at Market Price or Premium",
      "source_url": "https://www.01resolved.com/jurassic-finance/proposals/BU165bXZphPHdFHV6q3ho4ggjcDN2Tb4mh7wkQt7AAh9"
+    },
+    {
+     "date": "2026-11-14",
+     "event": "+12M token mint; supply 37.8M",
+     "source_url": "https://www.01resolved.com/ai/projects/jurassic-finance.md"
     }
    ],
    "sources": [
@@ -1720,10 +1785,16 @@
     "https://www.01resolved.com/jurassic-finance/overview",
     "https://www.01resolved.com/ai/projects/jurassic-finance.md",
     "https://blockworks.com/token-transparency/filing/jurassic-finance",
-    "https://backable.biz/raises/F5A6BchpqGbbBABtgRycJZGkqy2i5AgVJP1VKW5AGotG/agents.md"
+    "https://backable.biz/raises/F5A6BchpqGbbBABtgRycJZGkqy2i5AgVJP1VKW5AGotG/agents.md",
+    "https://api.mainnet-beta.solana.com"
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "supply_at_sale": 25800000,
+   "data_notes": [
+    "Tokenomics and FDV at sale are launch-time figures; a 12M mint on 2026-11-14 raised supply to 37.8M."
+   ],
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 201,
@@ -1736,6 +1807,8 @@
     "ath_usd": 0.10486593467238897,
     "ath_roi_x": 5.2433,
     "price_points": 199,
+    "fdv_at_sale_usd": 516000,
+    "supply_changed": true,
     "completeness": 1,
     "missing": []
    }
@@ -1748,7 +1821,7 @@
    "summary_en": "P2P Protocol is a non-custodial fiat-to-stablecoin on/off-ramp that matches users with merchants onchain, focused on emerging markets. It raised $6M on MetaDAO in March 2026, with 20% of supply allocated to prior investors.",
    "category": "DeFi",
    "website": "https://p2p.foundation",
-   "x_handle": "P2Pdotme",
+   "x_handle": "p2pdotfound",
    "founders": [
     {
      "name": "Sheldon (pseudonym)",
@@ -1839,10 +1912,15 @@
     "https://www.01resolved.com/p2p-protocol/overview",
     "https://www.01resolved.com/ai/projects/p2p-protocol.md",
     "https://blockworks.com/token-transparency/filing/p2p-protocol",
-    "https://www.01resolved.com/ownership-coins"
+    "https://www.01resolved.com/ownership-coins",
+    "https://api.coingecko.com/api/v3/coins/p2p-protocol"
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "data_notes": [
+    "Only Sheldon is confirmed as founder/CEO in a primary source (Solana Ownership podcast); the other pseudonyms are unconfirmed. @P2Pdotme is the product account."
+   ],
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 245,
@@ -1855,6 +1933,8 @@
     "ath_usd": 0.5466574036873333,
     "ath_roi_x": 0.911096,
     "price_points": 241,
+    "fdv_at_sale_usd": 15479876.4,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -1941,6 +2021,7 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 272,
@@ -1953,6 +2034,8 @@
     "ath_usd": 0.009169817753748257,
     "ath_roi_x": 1.83396,
     "price_points": 233,
+    "fdv_at_sale_usd": 74500,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "founders"
@@ -1984,7 +2067,7 @@
    "sale_price_usd": 0.005,
    "fdv_at_sale_usd": 89500,
    "tokens_sold": 10000000,
-   "total_supply": 17900000,
+   "total_supply": 26799829,
    "tokenomics": [
     {
      "bucket": "Public Sale/ICO",
@@ -2027,6 +2110,11 @@
      "source_url": "https://www.01resolved.com/futardio-cult/proposals/Hw4KF6uZxdu8demt2z1Z9ePSF9Bxuyqtt3nFgoLK9EHu"
     },
     {
+     "date": "2026-03-10",
+     "event": "Burn of 5M tokens and +0.5M mint (performance package 2)",
+     "source_url": "https://www.01resolved.com/ai/projects/futardio-cult.md"
+    },
+    {
      "date": "2026-03-26",
      "event": "Decision market approved: Allocate $10,000 to Create a FUTARDIO–USDC Meteora DLMM Liquidity Pool",
      "source_url": "https://www.01resolved.com/futardio-cult/proposals/HiihSh8H6D1JAPpDeD8oNwqQ8AkTmYA9QS82p5NPSRhN"
@@ -2055,6 +2143,11 @@
      "date": "2026-11-28",
      "event": "Decision market approved: Acquire META, OMFG and SOLO by selling FUTARDIO above market",
      "source_url": "https://www.01resolved.com/futardio-cult/proposals/5qQQqgJ6WcMQsvL8BCK9HDxnv36ggkMNx5UjuFb4BCKk"
+    },
+    {
+     "date": "2026-11-29",
+     "event": "+13.39M token mint; supply 26.8M",
+     "source_url": "https://www.01resolved.com/ai/projects/futardio-cult.md"
     }
    ],
    "sources": [
@@ -2062,10 +2155,16 @@
     "https://www.01resolved.com/futardio-cult/overview",
     "https://www.01resolved.com/ai/projects/futardio-cult.md",
     "https://backable.biz/raises/3EZBeQPQNHYkxnbrMRXG56DK1QRG8DR7VhYAUyvUFBzK/agents.md",
-    "https://01resolved.com/research/01resolved-decision-market-research-report-march-2026/"
+    "https://01resolved.com/research/01resolved-decision-market-research-report-march-2026/",
+    "https://api.mainnet-beta.solana.com"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "supply_at_sale": 17900000,
+   "data_notes": [
+    "Supply changed after the sale (mints on 2026-03-10 and 2026-11-29, 5M burned); tokenomics and FDV at sale are launch-time figures."
+   ],
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
     "days_since_sale": 273,
@@ -2078,6 +2177,8 @@
     "ath_usd": 0.0281660203807331,
     "ath_roi_x": 5.6332,
     "price_points": 267,
+    "fdv_at_sale_usd": 89500,
+    "supply_changed": true,
     "completeness": 0.93,
     "missing": [
      "website",
@@ -2123,12 +2224,12 @@
    "sale_type": "fixed price",
    "sale_start": "2026-02-22",
    "sale_end": "2026-02-27",
-   "tge_date": null,
+   "tge_date": "2026-04-21",
    "raise_target_usd": 21000000,
    "raise_amount_usd": 19400000,
    "sale_price_usd": 0.03,
    "fdv_at_sale_usd": 300000000,
-   "tokens_sold": 700000000,
+   "tokens_sold": null,
    "total_supply": 10000000000,
    "tokenomics": [
     {
@@ -2180,11 +2281,17 @@
     "https://www.datawallet.com/crypto/usd-ai-chip-explained",
     "https://api.coingecko.com/api/v3/coins/chip-2",
     "https://docs.usd.ai/governance/tokenomics.md",
-    "https://docs.usd.ai/governance/chip.md"
+    "https://docs.usd.ai/governance/chip.md",
+    "https://usd.ai/blog/chip-is-live"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "tokens_offered": 700000000,
+   "data_notes": [
+    "700M CHIP ($21M) was the allocation offered; the reported raise of $19.4M implies about 646.7M sold at $0.03, not confirmed by the project."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2026,
     "days_since_sale": 278,
@@ -2197,9 +2304,10 @@
     "ath_usd": 0.1131381078649249,
     "ath_roi_x": 3.77127,
     "price_points": 226,
-    "completeness": 0.93,
+    "fdv_at_sale_usd": 300000000,
+    "supply_changed": false,
+    "completeness": 0.96,
     "missing": [
-     "tge_date",
      "treasury_controlled_by_dao"
     ]
    }
@@ -2209,7 +2317,7 @@
    "name": "Flying Tulip",
    "token_symbol": "FT",
    "summary_pt": "Flying Tulip é uma exchange on-chain full-stack criada por Andre Cronje (spot, derivativos, empréstimos e stablecoin ftUSD). O token FT foi vendido a US$ 0,10 (FDV de US$ 1 bilhão) com um 'put perpétuo' on-chain, que permite ao comprador resgatar o capital aportado a qualquer momento. Até 20/02/2026 a captação somava US$ 183,9 milhões em todas as rodadas, incluindo US$ 9 milhões na venda pública e cerca de US$ 9 milhões via CoinList.",
-   "summary_en": "Flying Tulip is Andre Cronje's full-stack on-chain exchange (spot, derivatives, lending, ftUSD stablecoin). FT was sold at $0.10 ($1B FDV) wrapped in an on-chain perpetual put letting buyers redeem their contribution at any time. As of Feb 20, 2026 total funded capital across all rounds was $183.9M, including $9M in the public sale and ~$9M via CoinList early access.",
+   "summary_en": "Flying Tulip is Andre Cronje's full-stack on-chain exchange (spot, derivatives, lending, ftUSD stablecoin). FT was sold at $0.10 ($1B FDV) wrapped in an on-chain perpetual put letting buyers redeem their contribution at any time. As of Feb 20, 2026 the community rounds had raised $100.4M ($60.4M early access on Impossible and CoinList, $31M whitelist, $9M public sale), on top of $83.5M from private and institutional tranches.",
    "category": "DeFi",
    "website": "https://flyingtulip.com/",
    "x_handle": "flyingtulip_",
@@ -2235,7 +2343,7 @@
    "sale_end": "2026-02-22",
    "tge_date": "2026-02-23",
    "raise_target_usd": null,
-   "raise_amount_usd": 183897578.66,
+   "raise_amount_usd": 100385809,
    "sale_price_usd": 0.1,
    "fdv_at_sale_usd": 1000000000,
    "tokens_sold": null,
@@ -2284,9 +2392,13 @@
     "https://docs.flyingtulip.com/guides/sale-process/",
     "https://api.coingecko.com/api/v3/coins/flying-tulip"
    ],
-   "last_verified": "2026-12-01",
+   "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "data_notes": [
+    "Raise counts the community and public rounds only (as of 2026-02-20, public sale still open); total funded capital including $83.5M private tranches was $183.9M. CoinGecko total supply (514.5M) is below the tokens implied by the raise, possibly because of put redemptions; unconfirmed."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2026,
     "days_since_sale": 283,
@@ -2299,6 +2411,8 @@
     "ath_usd": 0.15932331997577526,
     "ath_roi_x": 1.59323,
     "price_points": 283,
+    "fdv_at_sale_usd": 1000000000,
+    "supply_changed": false,
     "completeness": 0.93,
     "missing": [
      "governance_notes",
@@ -2336,7 +2450,7 @@
    "tge_date": "2026-01-30",
    "raise_target_usd": 5000000,
    "raise_amount_usd": 5000000,
-   "sale_price_usd": null,
+   "sale_price_usd": 0.009999,
    "fdv_at_sale_usd": 99990000,
    "tokens_sold": 500000000,
    "total_supply": 10000000000,
@@ -2344,32 +2458,32 @@
     {
      "bucket": "Patron sale",
      "pct": 44.04,
-     "vesting": null
+     "vesting": "Unlocked Patrons: 100,000 INX each at TGE; locked Patrons ($125M FDV tier): 12-month cliff ended 2025-10-24, then 24 months daily vesting to 2027-10-24"
     },
     {
      "bucket": "Team",
      "pct": 20,
-     "vesting": null
+     "vesting": "Locked until Oct 2026"
     },
     {
      "bucket": "Treasury",
      "pct": 16.2,
-     "vesting": null
+     "vesting": "Fully unlocked at TGE"
     },
     {
      "bucket": "Craterun vouchers (up to)",
      "pct": 10,
-     "vesting": null
+     "vesting": "Claimable as vouchers are redeemed; vouchers expire 2027-01-30"
     },
     {
      "bucket": "Sonar sale",
      "pct": 5,
-     "vesting": "1-year lock; paid early-unlock option"
+     "vesting": "Locked 12 months from TGE (unlock 2027-01-30); paid early-unlock option"
     },
     {
      "bucket": "Previous incentives",
      "pct": 4.76,
-     "vesting": null
+     "vesting": "Fully unlocked at TGE"
     }
    ],
    "vesting_summary": "All INX bought in the Sonar sale locked 1 year; early unlock available by paying the difference to a declining early-unlock price ($300M FDV at TGE falling to sale price over 1 year).",
@@ -2404,11 +2518,16 @@
     "https://infinex.xyz/news/road-to-inx-tge",
     "https://api.coingecko.com/api/v3/coins/infinex-2",
     "https://infinex.xyz/news/infinex-governance-retake",
-    "https://proposals.infinex.xyz/irs"
+    "https://proposals.infinex.xyz/irs",
+    "https://infinex.xyz/news/sonar-sale-is-here"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "sale_price_kind": "fixed",
+   "data_notes": [
+    "At TGE (2026-01-30) all Patron NFT benefits moved to INX, so governance notes based on Patron NFTs may be out of date."
+   ],
    "_derived": {
     "year": 2026,
     "days_since_sale": 326,
@@ -2417,14 +2536,15 @@
     "has_prices": true,
     "current_price_usd": 0.00489142315600596,
     "price_as_of": "2026-12-02",
-    "roi_x": null,
+    "roi_x": 0.489191,
     "ath_usd": 0.0275108505481274,
-    "ath_roi_x": null,
+    "ath_roi_x": 2.75136,
     "price_points": 307,
-    "completeness": 0.89,
+    "fdv_at_sale_usd": 99990000,
+    "supply_changed": false,
+    "completeness": 0.93,
     "missing": [
      "sale_start",
-     "sale_price_usd",
      "treasury_controlled_by_dao"
     ]
    }
@@ -2445,7 +2565,7 @@
      "x_or_linkedin": null
     }
    ],
-   "chain": "Base",
+   "chain": "Ethereum",
    "token_chains": [
     "Ethereum",
     "Base",
@@ -2538,10 +2658,15 @@
    "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "sale_chain": "Base",
+   "data_notes": [
+    "Recorded contract 0x32b4…f36e is the Ethereum deployment; the Base contract is 0x407a5fb66cb1b3d50004f7091c08a27b42ba6d6f. Raise not stated by the project: the $2M cap was oversubscribed (secondary sources give $2.0M)."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2026,
     "days_since_sale": 303,
-    "chain_main": "Base",
+    "chain_main": "Ethereum",
     "launchpad_main": "Kaito Capital Launchpad",
     "has_prices": true,
     "current_price_usd": 0.0029256946500842702,
@@ -2550,6 +2675,8 @@
     "ath_usd": 0.056752446926703566,
     "ath_roi_x": 1.41881,
     "price_points": 279,
+    "fdv_at_sale_usd": 400000000,
+    "supply_changed": false,
     "completeness": 0.93,
     "missing": [
      "raise_amount_usd",
@@ -2670,9 +2797,13 @@
     "https://dune.com/zama_fhe/zama-public-auction",
     "https://api.coingecko.com/api/v3/coins/zama"
    ],
-   "last_verified": "2026-12-01",
+   "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "data_notes": [
+    "The auction sold 880M ZAMA (8% of supply) at $0.05; the 12% public-sale bucket also covers other sale tranches."
+   ],
+   "sale_price_kind": "clearing",
    "_derived": {
     "year": 2026,
     "days_since_sale": 312,
@@ -2685,6 +2816,8 @@
     "ath_usd": 0.10145092703066916,
     "ath_roi_x": 2.02902,
     "price_points": 304,
+    "fdv_at_sale_usd": 550000000,
+    "supply_changed": false,
     "completeness": 0.93,
     "missing": [
      "governance_notes",
@@ -2697,7 +2830,7 @@
    "name": "Fogo",
    "token_symbol": "FOGO",
    "summary_pt": "Fogo é uma blockchain de camada 1 de alta velocidade baseada na SVM (Solana Virtual Machine), voltada para trading. Cancelou uma pré-venda de US$ 20 milhões na Echo/Sonar e, em vez disso, vendeu 2% da oferta via Binance Wallet Prime Sale (on-chain) em janeiro de 2026, a US$ 0,035 (FDV de US$ 350 milhões), captando cerca de US$ 7 milhões.",
-   "summary_en": "Fogo is a high-speed SVM Layer 1 aimed at trading. It cancelled a $20M presale and instead sold 2% of supply through an on-chain Binance Wallet Prime Sale in January 2026 at $0.035 ($350M FDV), raising ~$7M.",
+   "summary_en": "Fogo is a high-speed SVM Layer 1 aimed at trading. It cancelled a planned $20M presale on Echo/Sonar and instead sold 2% of supply through an on-chain Binance Wallet Prime Sale in January 2026 at $0.035 ($350M FDV), raising ~$7M.",
    "category": "L1",
    "website": "https://www.fogo.io/",
    "x_handle": "Fogo",
@@ -2713,7 +2846,7 @@
      "x_or_linkedin": null
     }
    ],
-   "chain": "BNB Chain (Binance Wallet / PancakeSwap)",
+   "chain": "Fogo",
    "token_chains": [
     "Fogo"
    ],
@@ -2815,10 +2948,12 @@
    "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "sale_chain": "BNB Chain (Binance Wallet Prime Sale)",
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2026,
     "days_since_sale": 323,
-    "chain_main": "BNB Chain",
+    "chain_main": "Fogo",
     "launchpad_main": "Binance Wallet Prime Sale",
     "has_prices": true,
     "current_price_usd": 0.001437321725829246,
@@ -2827,6 +2962,8 @@
     "ath_usd": 0.05723188993205366,
     "ath_roi_x": 1.6352,
     "price_points": 322,
+    "fdv_at_sale_usd": 350000000,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "treasury_controlled_by_dao"
@@ -2862,14 +2999,14 @@
    "launchpad_url": "https://metadao.fi/companies/ranger",
    "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
    "sale_start": "2026-01-06",
-   "sale_end": "2026-01-06",
-   "tge_date": "2026-01-06",
+   "sale_end": "2026-01-10",
+   "tge_date": "2026-01-10",
    "raise_target_usd": 6000000,
    "raise_amount_usd": 8000000,
    "sale_price_usd": 0.8,
    "fdv_at_sale_usd": 20502306.4,
    "tokens_sold": 10000000,
-   "total_supply": 25627883,
+   "total_supply": 4658907,
    "tokenomics": [
     {
      "bucket": "Public Sale/ICO",
@@ -2887,9 +3024,14 @@
      "vesting": "Performance package (7.6M RNGR): unlocks only in tranches at 2x/4x/8x/16x/32x the ICO price measured by 3-month TWAP; cliff ends 2027-07-04"
     },
     {
-     "bucket": "Investor",
-     "pct": 20,
-     "vesting": "Pre-existing investors; terms per project disclosure (see sources)"
+     "bucket": "Investors",
+     "pct": 17,
+     "vesting": "4,356,250 RNGR, linear over 24 months"
+    },
+    {
+     "bucket": "Ambassadors & ecosystem partners",
+     "pct": 3,
+     "vesting": "768,750 RNGR: 25% at TGE, rest linear over 6 months"
     }
    ],
    "vesting_summary": "Sale tokens fully unlocked at close. Team tokens (7.6M RNGR) sit in a price-gated performance package (2x-32x ICO price, 3-month TWAP), cliff until 2027-07-04.",
@@ -2897,7 +3039,7 @@
    "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $86,398,012.123099; contributors: 8,761.",
    "dao_url": "https://www.01resolved.com/ranger/proposals",
    "treasury_controlled_by_dao": true,
-   "coingecko_id": "ranger",
+   "coingecko_id": null,
    "contract_address": "RNGRtJMbCveqCp7AC6U95KmrdKecFckaJZiWbPGmeta",
    "current_status": "liquidated",
    "timeline": [
@@ -2933,13 +3075,27 @@
     "https://www.01resolved.com/ai/projects/ranger.md",
     "https://metadao.fi/decisions/rngr-003",
     "https://solanafloor.com/news/ranger-finance-winds-down",
-    "http://www.rootdata.com/projects/detail/Ranger?k=MTU0NjM%3D"
+    "http://www.rootdata.com/projects/detail/Ranger?k=MTU0NjM%3D",
+    "https://en.theblockbeats.news/news/60817",
+    "https://api.mainnet-beta.solana.com",
+    "https://api.coingecko.com/api/v3/coins/ranger",
+    "https://coins.llama.fi/prices/first/solana:RNGRtJMbCveqCp7AC6U95KmrdKecFckaJZiWbPGmeta"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "supply_at_sale": 25625000,
+   "price_source": {
+    "provider": "llama",
+    "key": "solana:RNGRtJMbCveqCp7AC6U95KmrdKecFckaJZiWbPGmeta",
+    "note": "CoinGecko id \"ranger\" returns 404; DefiLlama prices the mint directly"
+   },
+   "data_notes": [
+    "Announced supply 25,625,000 (10M ICO, 4,356,250 investors, 7.6M team, 768,750 ambassadors, ~2.9M liquidity); on-chain supply is 4,658,907 after the liquidation approved on 2026-03-05. Post-liquidation trading is residual, and the price series has a gap from 2026-03-04 to 2026-05-07."
+   ],
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2026,
-    "days_since_sale": 330,
+    "days_since_sale": 326,
     "chain_main": "Solana",
     "launchpad_main": "MetaDAO",
     "has_prices": true,
@@ -2949,6 +3105,8 @@
     "ath_usd": 0.7596256214094423,
     "ath_roi_x": 0.949532,
     "price_points": 135,
+    "fdv_at_sale_usd": 20502306.4,
+    "supply_changed": true,
     "completeness": 1,
     "missing": []
    }
@@ -2979,7 +3137,7 @@
    "sale_type": "fixed price, merit-based + green shoe",
    "sale_start": "2025-12-16",
    "sale_end": "2025-12-18",
-   "tge_date": null,
+   "tge_date": "2026-01-15",
    "raise_target_usd": 3000000,
    "raise_amount_usd": 2308906,
    "sale_price_usd": 0.06,
@@ -3049,11 +3207,17 @@
     "https://playtoearn.com/news/fun-ico-sportfun-begins-public-token-sale-on-dec-16",
     "https://legion.cc/llms.txt",
     "https://api.coingecko.com/api/v3/coins/football-fun",
-    "https://blockworks.com/token-transparency/filing/sport-dot-fun"
+    "https://blockworks.com/token-transparency/filing/sport-dot-fun",
+    "https://www.theblock.co/news/markets/2026-01-15-footballdotfun-debuts-fun-token-385736",
+    "https://legiondotcc.substack.com/p/when-reputation-is-the-filter-inside"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "data_notes": [
+    "Raise of $2.31M covers the Legion tranche only (Kraken Launch tranche missing); tokens sold not confirmed by a primary page."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2025,
     "days_since_sale": 349,
@@ -3066,158 +3230,10 @@
     "ath_usd": 0.10195568350426645,
     "ath_roi_x": 1.69926,
     "price_points": 322,
-    "completeness": 0.96,
-    "missing": [
-     "tge_date"
-    ]
-   }
-  },
-  {
-   "slug": "aztec",
-   "name": "Aztec Network",
-   "token_symbol": "AZTEC",
-   "summary_pt": "Aztec é uma L2 do Ethereum focada em privacidade programável, com contratos privados baseados em provas de conhecimento zero. Em dezembro de 2025 vendeu AZTEC em um leilão de compensação contínua (CCA) da Uniswap, totalmente on-chain e acessível via CoinList e interface própria. A venda captou cerca de 19.476 ETH (~US$ 60 milhões) de 16.741 participantes.",
-   "summary_en": "Aztec is a privacy-focused Ethereum L2 with ZK-based private smart contracts. In December 2025 it sold AZTEC through Uniswap's fully on-chain Continuous Clearing Auction (CCA), accessible via CoinList and its own frontend, raising ~19,476 ETH (~$60M) from 16,741 participants.",
-   "category": "L2",
-   "website": "https://aztec.network/",
-   "x_handle": "aztecnetwork",
-   "founders": [
-    {
-     "name": "Zac Williamson",
-     "role": "Co-founder & CEO",
-     "x_or_linkedin": null
-    },
-    {
-     "name": "Joe Andrews",
-     "role": "Co-founder",
-     "x_or_linkedin": null
-    }
-   ],
-   "chain": "Ethereum",
-   "token_chains": [
-    "Ethereum"
-   ],
-   "launchpad": "direct (Uniswap CCA) + CoinList",
-   "launchpad_url": "https://sale.aztec.network",
-   "sale_type": "continuous clearing auction (Uniswap CCA)",
-   "sale_start": "2025-12-02",
-   "sale_end": "2025-12-06",
-   "tge_date": "2026-02-12",
-   "raise_target_usd": null,
-   "raise_amount_usd": 61300000,
-   "sale_price_usd": null,
-   "fdv_at_sale_usd": null,
-   "tokens_sold": 1547000000,
-   "total_supply": 10350000000,
-   "tokenomics": [
-    {
-     "bucket": "Investors & Early Backers",
-     "pct": 27.25,
-     "vesting": "12-month cliff, then 24-month linear vesting"
-    },
-    {
-     "bucket": "Core Team",
-     "pct": 21.06,
-     "vesting": "12-month cliff, then 24-month linear vesting"
-    },
-    {
-     "bucket": "Open Auction (public sale)",
-     "pct": 14.95,
-     "vesting": "Tokens non-transferable until TGE governance vote; unlocked at TGE (12 Feb 2026)"
-    },
-    {
-     "bucket": "Foundation",
-     "pct": 11.71,
-     "vesting": "Partly unlocked at TGE; remainder 12-month cliff then linear (per Tokenomics.com)"
-    },
-    {
-     "bucket": "Ecosystem Grants",
-     "pct": 10.73,
-     "vesting": "Unlocked at TGE per Tokenomics.com; held by Foundation / ATP vesting contracts"
-    },
-    {
-     "bucket": "Future Incentives",
-     "pct": 4.88,
-     "vesting": "Locked in Future Incentives contract; 12-month cliff then linear (per Tokenomics.com)"
-    },
-    {
-     "bucket": "Uniswap v4 Liquidity Pool",
-     "pct": 2.64,
-     "vesting": "Unlocked at TGE"
-    },
-    {
-     "bucket": "Bilateral Sales",
-     "pct": 2.44,
-     "vesting": "Held by Foundation; schedule undisclosed"
-    },
-    {
-     "bucket": "Year-1 Network Rewards",
-     "pct": 2.41,
-     "vesting": "Rewards contract; released as block rewards"
-    },
-    {
-     "bucket": "Genesis Sequencer Sale",
-     "pct": 1.93,
-     "vesting": "12-month cliff then linear (per Tokenomics.com)"
-    }
-   ],
-   "vesting_summary": "Sale tokens non-transferable until the TGE governance vote (TGE 2026-02-12). Team and investor tokens: 12-month cliff then 24-month linear vesting; they cannot stake or vote for 12 months. Whitepaper allocation percentages from the official Aztec circulating-supply repo.",
-   "governance_type": "token_voting",
-   "governance_notes": "On-chain governance by staked/locked AZTEC; TGE itself triggered by a holder vote (quorum 100M tokens, 2/3 yes).",
-   "dao_url": null,
-   "treasury_controlled_by_dao": null,
-   "coingecko_id": "aztec",
-   "contract_address": "0xA27EC0006e59f245217Ff08CD52A7E8b169E62D2",
-   "current_status": "active",
-   "timeline": [
-    {
-     "date": "2025-12-02",
-     "event": "CCA auction opens; floor at $350M FDV",
-     "source_url": "https://www.theblock.co/news/ecosystems/2025-12-07-aztec-network-raises-over-60-million-in-eth-with-community-first-token-sale-testing-new-auction-model-381618"
-    },
-    {
-     "date": "2025-12-06",
-     "event": "Auction closes ~59% above floor, 19,476 ETH",
-     "source_url": "https://www.theblock.co/news/ecosystems/2025-12-07-aztec-network-raises-over-60-million-in-eth-with-community-first-token-sale-testing-new-auction-model-381618"
-    },
-    {
-     "date": "2026-02-12",
-     "event": "TGE after governance vote; trading opens",
-     "source_url": "https://aztec.network/blog/aztec-tge-next-steps"
-    }
-   ],
-   "sources": [
-    "https://www.theblock.co/news/ecosystems/2025-12-07-aztec-network-raises-over-60-million-in-eth-with-community-first-token-sale-testing-new-auction-model-381618",
-    "https://blog.uniswap.org/aztec-cca",
-    "https://docs.aztec.network/participate/token",
-    "https://aztec.network/blog/the-aztec-tge-vote-what-you-need-to-know",
-    "https://aztec.network/blog/aztec-tge-next-steps",
-    "https://sale.aztec.network/auction?view=auction",
-    "https://api.coingecko.com/api/v3/coins/aztec",
-    "https://github.com/AztecProtocol/circulating-supply-api",
-    "https://app.tokenomics.com/tokenomics/aztec",
-    "https://iq.wiki/wiki/aztec"
-   ],
-   "last_verified": "2026-12-01",
-   "confidence": "medium",
-   "_collector": "curated",
-   "_derived": {
-    "year": 2025,
-    "days_since_sale": 361,
-    "chain_main": "Ethereum",
-    "launchpad_main": null,
-    "has_prices": true,
-    "current_price_usd": 0.008624325984045271,
-    "price_as_of": "2026-12-02",
-    "roi_x": null,
-    "ath_usd": 0.03487871497302517,
-    "ath_roi_x": null,
-    "price_points": 294,
-    "completeness": 0.93,
-    "missing": [
-     "sale_price_usd",
-     "treasury_controlled_by_dao"
-    ]
+    "fdv_at_sale_usd": 60000000,
+    "supply_changed": false,
+    "completeness": 1,
+    "missing": []
    }
   },
   {
@@ -3246,7 +3262,7 @@
      "x_or_linkedin": null
     }
    ],
-   "chain": "Coinbase (USDC, custodial platform; tokens distributed on Monad)",
+   "chain": "Monad",
    "token_chains": [
     "Monad"
    ],
@@ -3332,9 +3348,14 @@
     "https://www.coindesk.com/tech/2025/11/24/monad-blockchain-goes-live-with-100b-token-supply-and-airdrop",
     "https://api.coingecko.com/api/v3/coins/monad"
    ],
-   "last_verified": "2026-12-01",
+   "last_verified": "2026-12-02",
    "confidence": "high",
    "_collector": "curated",
+   "sale_chain": "Coinbase Token Sales (custodial USDC platform)",
+   "data_notes": [
+    "Tokenomics buckets sum to 99.95% because of rounding in the official breakdown."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2025,
     "days_since_sale": 374,
@@ -3347,6 +3368,8 @@
     "ath_usd": 0.04689,
     "ath_roi_x": 1.8756,
     "price_points": 374,
+    "fdv_at_sale_usd": 2500000000,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "governance_notes"
@@ -3467,6 +3490,7 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2025,
     "days_since_sale": 379,
@@ -3479,8 +3503,170 @@
     "ath_usd": 1.334688203880111,
     "ath_roi_x": 1.66836,
     "price_points": 379,
+    "fdv_at_sale_usd": 20639835.2,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
+   }
+  },
+  {
+   "slug": "aztec",
+   "name": "Aztec Network",
+   "token_symbol": "AZTEC",
+   "summary_pt": "Aztec é uma L2 do Ethereum focada em privacidade programável, com contratos privados baseados em provas de conhecimento zero. Em dezembro de 2025 vendeu AZTEC em um leilão de compensação contínua (CCA) da Uniswap, totalmente on-chain e acessível via CoinList e interface própria. A venda captou cerca de 19.476 ETH (~US$ 60 milhões) de 16.741 participantes.",
+   "summary_en": "Aztec is a privacy-focused Ethereum L2 with ZK-based private smart contracts. In December 2025 it sold AZTEC through Uniswap's fully on-chain Continuous Clearing Auction (CCA), accessible via CoinList and its own frontend, raising ~19,476 ETH (~$60M) from 16,741 participants.",
+   "category": "L2",
+   "website": "https://aztec.network/",
+   "x_handle": "aztecnetwork",
+   "founders": [
+    {
+     "name": "Joe Andrews",
+     "role": "Co-founder & CEO (Aztec Labs)",
+     "x_or_linkedin": null
+    },
+    {
+     "name": "Zac Williamson",
+     "role": "Co-founder",
+     "x_or_linkedin": null
+    }
+   ],
+   "chain": "Ethereum",
+   "token_chains": [
+    "Ethereum"
+   ],
+   "launchpad": "direct (Uniswap CCA) + CoinList",
+   "launchpad_url": "https://sale.aztec.network",
+   "sale_type": "continuous clearing auction (Uniswap CCA)",
+   "sale_start": "2025-11-13",
+   "sale_end": "2025-12-06",
+   "tge_date": "2026-02-12",
+   "raise_target_usd": null,
+   "raise_amount_usd": 59134790,
+   "sale_price_usd": 0.0473,
+   "fdv_at_sale_usd": 489660000,
+   "tokens_sold": 1547000000,
+   "total_supply": 10350000000,
+   "tokenomics": [
+    {
+     "bucket": "Investors & Early Backers",
+     "pct": 27.25,
+     "vesting": "12-month cliff, then 24-month linear vesting"
+    },
+    {
+     "bucket": "Core Team",
+     "pct": 21.06,
+     "vesting": "12-month cliff, then 24-month linear vesting"
+    },
+    {
+     "bucket": "Open Auction (public sale)",
+     "pct": 14.95,
+     "vesting": "Tokens non-transferable until TGE governance vote; unlocked at TGE (12 Feb 2026)"
+    },
+    {
+     "bucket": "Foundation",
+     "pct": 11.71,
+     "vesting": "Partly unlocked at TGE; remainder 12-month cliff then linear (per Tokenomics.com)"
+    },
+    {
+     "bucket": "Ecosystem Grants",
+     "pct": 10.73,
+     "vesting": "Unlocked at TGE per Tokenomics.com; held by Foundation / ATP vesting contracts"
+    },
+    {
+     "bucket": "Future Incentives",
+     "pct": 4.88,
+     "vesting": "Locked in Future Incentives contract; 12-month cliff then linear (per Tokenomics.com)"
+    },
+    {
+     "bucket": "Uniswap v4 Liquidity Pool",
+     "pct": 2.64,
+     "vesting": "Unlocked at TGE"
+    },
+    {
+     "bucket": "Bilateral Sales",
+     "pct": 2.44,
+     "vesting": "Held by Foundation; schedule undisclosed"
+    },
+    {
+     "bucket": "Year-1 Network Rewards",
+     "pct": 2.41,
+     "vesting": "Rewards contract; released as block rewards"
+    },
+    {
+     "bucket": "Genesis Sequencer Sale",
+     "pct": 1.93,
+     "vesting": "12-month cliff then linear (per Tokenomics.com)"
+    }
+   ],
+   "vesting_summary": "Sale tokens non-transferable until the TGE governance vote (TGE 2026-02-12). Team and investor tokens: 12-month cliff then 24-month linear vesting; they cannot stake or vote for 12 months. Whitepaper allocation percentages from the official Aztec circulating-supply repo.",
+   "governance_type": "token_voting",
+   "governance_notes": "On-chain governance by staked/locked AZTEC; TGE itself triggered by a holder vote (quorum 100M tokens, 2/3 yes).",
+   "dao_url": null,
+   "treasury_controlled_by_dao": null,
+   "coingecko_id": "aztec",
+   "contract_address": "0xA27EC0006e59f245217Ff08CD52A7E8b169E62D2",
+   "current_status": "active",
+   "timeline": [
+    {
+     "date": "2025-11-13",
+     "event": "CCA auction contract live (Ethereum block 23,790,741)",
+     "source_url": "https://sale.aztec.network/auction?view=auction"
+    },
+    {
+     "date": "2025-12-02",
+     "event": "CCA auction opens; floor at $350M FDV",
+     "source_url": "https://www.theblock.co/news/ecosystems/2025-12-07-aztec-network-raises-over-60-million-in-eth-with-community-first-token-sale-testing-new-auction-model-381618"
+    },
+    {
+     "date": "2025-12-06",
+     "event": "Auction closes 63% above floor: 19,388.46 ETH ($59.1M at $3,050/ETH) from 16,741 bidders; clearing price 0.00001551 ETH ($0.0473)",
+     "source_url": "https://sale.aztec.network/auction?view=auction"
+    },
+    {
+     "date": "2026-02-12",
+     "event": "TGE after governance vote; trading opens",
+     "source_url": "https://aztec.network/blog/aztec-tge-next-steps"
+    }
+   ],
+   "sources": [
+    "https://www.theblock.co/news/ecosystems/2025-12-07-aztec-network-raises-over-60-million-in-eth-with-community-first-token-sale-testing-new-auction-model-381618",
+    "https://blog.uniswap.org/aztec-cca",
+    "https://docs.aztec.network/participate/token",
+    "https://aztec.network/blog/the-aztec-tge-vote-what-you-need-to-know",
+    "https://aztec.network/blog/aztec-tge-next-steps",
+    "https://sale.aztec.network/auction?view=auction",
+    "https://api.coingecko.com/api/v3/coins/aztec",
+    "https://github.com/AztecProtocol/circulating-supply-api",
+    "https://app.tokenomics.com/tokenomics/aztec",
+    "https://iq.wiki/wiki/aztec",
+    "https://aztec-labs.com/team"
+   ],
+   "last_verified": "2026-12-02",
+   "confidence": "medium",
+   "_collector": "curated",
+   "sale_price_kind": "clearing",
+   "data_notes": [
+    "Sale ran from block 23,790,741 (2025-11-13) to 23,955,276 (2025-12-06); the public bidding phase opened 2025-12-02. USD values use the final ETH price of the sale ($3,050).",
+    "In a continuous clearing auction bids are filled block by block, so many bidders paid less than the final clearing price; raise / clearing price (≈1.25B) is lower than the ~1.5B AZTEC sold."
+   ],
+   "_derived": {
+    "year": 2025,
+    "days_since_sale": 361,
+    "chain_main": "Ethereum",
+    "launchpad_main": null,
+    "has_prices": true,
+    "current_price_usd": 0.008624325984045271,
+    "price_as_of": "2026-12-02",
+    "roi_x": 0.182332,
+    "ath_usd": 0.03487871497302517,
+    "ath_roi_x": 0.737394,
+    "price_points": 294,
+    "fdv_at_sale_usd": 489660000,
+    "supply_changed": false,
+    "completeness": 0.96,
+    "missing": [
+     "treasury_controlled_by_dao"
+    ]
    }
   },
   {
@@ -3499,7 +3685,7 @@
      "x_or_linkedin": null
     }
    ],
-   "chain": "Ethereum",
+   "chain": "Base",
    "token_chains": [
     "Base"
    ],
@@ -3586,10 +3772,14 @@
    "last_verified": "2026-12-02",
    "confidence": "low",
    "_collector": "curated",
+   "data_notes": [
+    "Price and FDV are CoinList terms ($0.075 vested, $0.085 unlocked) while the raise ($900,481) is the Legion round (13,333,333 TRUST, ~$0.0675). Vesting for the Foundation and Labs buckets differs in the project filing on Blockworks Token Transparency; that page could not be reopened, so the record is unchanged."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2025,
     "days_since_sale": 392,
-    "chain_main": "Ethereum",
+    "chain_main": "Base",
     "launchpad_main": "Legion / Kraken Launch",
     "has_prices": true,
     "current_price_usd": 0.055597603036097544,
@@ -3598,124 +3788,8 @@
     "ath_usd": 0.3879925777613157,
     "ath_roi_x": 5.17323,
     "price_points": 390,
-    "completeness": 0.93,
-    "missing": [
-     "sale_start",
-     "treasury_controlled_by_dao"
-    ]
-   }
-  },
-  {
-   "slug": "momentum",
-   "name": "Momentum",
-   "token_symbol": "MMT",
-   "summary_pt": "Momentum é uma DEX de liquidez concentrada e plataforma DeFi na rede Sui, originada da equipe MSafe. Sua oferta comunitária na Buidlpad, em outubro de 2025, vendeu 1,5% da oferta a US$ 0,30 (FDV de US$ 300 milhões), captando US$ 4,5 milhões. A venda recebeu mais de US$ 82 milhões em demanda.",
-   "summary_en": "Momentum is a concentrated-liquidity DEX and DeFi platform on Sui, from the MSafe team. Its October 2025 Buidlpad community offering sold 1.5% of supply at $0.30 ($300M FDV), raising $4.5M against $82M+ of demand.",
-   "category": "DeFi",
-   "website": "https://www.mmt.finance/",
-   "x_handle": "MMTFinance",
-   "founders": [
-    {
-     "name": "Wendy Fu (ChefWEN)",
-     "role": "Founder",
-     "x_or_linkedin": null
-    },
-    {
-     "name": "Jacky Wang (YanXiang Wang)",
-     "role": "Co-founder and CTO",
-     "x_or_linkedin": null
-    }
-   ],
-   "chain": "Sui",
-   "token_chains": [
-    "Sui"
-   ],
-   "launchpad": "Buidlpad",
-   "launchpad_url": "https://buidlpad.com",
-   "sale_type": "fixed price, pro-rata",
-   "sale_start": null,
-   "sale_end": "2025-10-28",
-   "tge_date": "2025-11-04",
-   "raise_target_usd": 4500000,
-   "raise_amount_usd": 4500000,
-   "sale_price_usd": 0.3,
-   "fdv_at_sale_usd": 300000000,
-   "tokens_sold": 15000000,
-   "total_supply": 1000000000,
-   "tokenomics": [
-    {
-     "bucket": "Community growth (incl. airdrops)",
-     "pct": 42.72,
-     "vesting": "9.91% of supply unlocked at TGE; unlocks over 60 months; part of airdrops may be locked under ve(3,3)"
-    },
-    {
-     "bucket": "Investors (early backers)",
-     "pct": 24.78,
-     "vesting": "0% at TGE; 12-month lock, then unlocks over 48 months (certain tranches 12-month lock + 24-month linear)"
-    },
-    {
-     "bucket": "Team",
-     "pct": 18,
-     "vesting": "0% at TGE; fully locked for 48 months"
-    },
-    {
-     "bucket": "Ecosystem",
-     "pct": 13,
-     "vesting": "9% of supply unlocked at TGE; unlocks over 24 months"
-    },
-    {
-     "bucket": "Public sale (Buidlpad)",
-     "pct": 1.5,
-     "vesting": "100% unlocked at TGE"
-    }
-   ],
-   "vesting_summary": "Total supply 1B MMT; 20.41% unlocked at TGE (11.41% from public sale and community allocations). No team or investor supply unlocked at TGE: investors vest over 48 months after a 12-month cliff, team fully locked for 48 months.",
-   "governance_type": "token_voting",
-   "governance_notes": "Model stated in the documentation and the Terms: MMT holders lock into veMMT and vote on proposals, parameters and emissions (ve(3,3)). No active vote is documented yet: the ve(3,3) DEX is on testnet, with mainnet planned for January 2027, and the documentation identifies neither a forum, nor Snapshot, nor who controls the upgrade keys. Classification is based on the stated model.",
-   "dao_url": null,
-   "treasury_controlled_by_dao": null,
-   "coingecko_id": "momentum-3",
-   "contract_address": "0x35169bc93e1fddfcf3a82a9eae726d349689ed59e4b065369af8789fe59f8608::mmt::MMT",
-   "current_status": "active",
-   "timeline": [
-    {
-     "date": "2025-10-28",
-     "event": "Buidlpad sale ends ($4.5M raised)",
-     "source_url": "https://icodrops.com/msafe/"
-    },
-    {
-     "date": "2025-11-04",
-     "event": "MMT TGE",
-     "source_url": "https://decrypt.co/343773/momentum-ignites-the-next-wave-of-defi-on-sui-mmt-community-offering-goes-live-on-buidlpad"
-    }
-   ],
-   "sources": [
-    "https://decrypt.co/343773/momentum-ignites-the-next-wave-of-defi-on-sui-mmt-community-offering-goes-live-on-buidlpad",
-    "https://icodrops.com/msafe/",
-    "https://www.binance.com/my-MM/research/projects/momentum",
-    "https://www.blockmedia.co.kr/archives/998441",
-    "https://app.tokenomics.com/tokenomics/momentum",
-    "https://api.coingecko.com/api/v3/coins/momentum-3",
-    "https://docs.mmt.finance/overview/vemmt-token",
-    "https://docs.mmt.finance/overview/mmt-token",
-    "https://docs.mmt.finance/legal/terms-of-service",
-    "https://docs.mmt.finance/overview/mmt-token.md"
-   ],
-   "last_verified": "2026-12-02",
-   "confidence": "medium",
-   "_collector": "curated",
-   "_derived": {
-    "year": 2025,
-    "days_since_sale": 400,
-    "chain_main": "Sui",
-    "launchpad_main": "Buidlpad",
-    "has_prices": true,
-    "current_price_usd": 0.11963549422062746,
-    "price_as_of": "2026-12-02",
-    "roi_x": 0.398785,
-    "ath_usd": 2.64,
-    "ath_roi_x": 8.8,
-    "price_points": 393,
+    "fdv_at_sale_usd": 75000000,
+    "supply_changed": false,
     "completeness": 0.93,
     "missing": [
      "sale_start",
@@ -3734,6 +3808,11 @@
    "x_handle": "megaeth",
    "founders": [
     {
+     "name": "Yilong Li",
+     "role": "Co-founder & CEO",
+     "x_or_linkedin": null
+    },
+    {
      "name": "Lei Yang",
      "role": "Co-founder & CTO",
      "x_or_linkedin": null
@@ -3744,7 +3823,7 @@
      "x_or_linkedin": null
     }
    ],
-   "chain": "Ethereum",
+   "chain": "MegaETH",
    "token_chains": [
     "Ethereum",
     "MegaETH"
@@ -3841,13 +3920,15 @@
     "https://megaeth-co.gitbook.io/mega-docs/introduction/megalabs",
     "https://api.coingecko.com/api/v3/coins/megaeth"
    ],
-   "last_verified": "2026-12-01",
+   "last_verified": "2026-12-02",
    "confidence": "high",
    "_collector": "curated",
+   "sale_chain": "Ethereum",
+   "sale_price_kind": "clearing",
    "_derived": {
     "year": 2025,
     "days_since_sale": 398,
-    "chain_main": "Ethereum",
+    "chain_main": "MegaETH",
     "launchpad_main": "Sonar",
     "has_prices": true,
     "current_price_usd": 0.038409566962313124,
@@ -3856,9 +3937,146 @@
     "ath_usd": 0.21638953362589203,
     "ath_roi_x": 2.16606,
     "price_points": 217,
+    "fdv_at_sale_usd": 999000000,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "governance_notes"
+    ]
+   }
+  },
+  {
+   "slug": "momentum",
+   "name": "Momentum",
+   "token_symbol": "MMT",
+   "summary_pt": "Momentum é uma DEX de liquidez concentrada e plataforma DeFi na rede Sui, originada da equipe MSafe. Sua oferta comunitária na Buidlpad, em outubro de 2025, vendeu 1,5% da oferta a US$ 0,30 (FDV de US$ 300 milhões), captando US$ 4,5 milhões. A venda recebeu mais de US$ 82 milhões em demanda.",
+   "summary_en": "Momentum is a concentrated-liquidity DEX and DeFi platform on Sui, from the MSafe team. Its October 2025 Buidlpad community offering sold 1.5% of supply at $0.30 ($300M FDV), raising $4.5M against $82M+ of demand.",
+   "category": "DeFi",
+   "website": "https://www.mmt.finance/",
+   "x_handle": "MMTFinance",
+   "founders": [
+    {
+     "name": "Wendy Fu (ChefWEN)",
+     "role": "Founder",
+     "x_or_linkedin": null
+    },
+    {
+     "name": "Jacky Wang (YanXiang Wang)",
+     "role": "Co-founder and CTO",
+     "x_or_linkedin": null
+    }
+   ],
+   "chain": "Sui",
+   "token_chains": [
+    "Sui"
+   ],
+   "launchpad": "Buidlpad",
+   "launchpad_url": "https://buidlpad.com",
+   "sale_type": "fixed price, pro-rata",
+   "sale_start": "2025-10-27",
+   "sale_end": "2025-10-28",
+   "tge_date": "2025-11-04",
+   "raise_target_usd": 4500000,
+   "raise_amount_usd": 4500000,
+   "sale_price_usd": 0.3,
+   "fdv_at_sale_usd": 300000000,
+   "tokens_sold": 15000000,
+   "total_supply": 1000000000,
+   "tokenomics": [
+    {
+     "bucket": "Community growth (incl. airdrops)",
+     "pct": 42.72,
+     "vesting": "9.91% of supply unlocked at TGE; unlocks over 60 months; part of airdrops may be locked under ve(3,3)"
+    },
+    {
+     "bucket": "Investors (early backers)",
+     "pct": 24.78,
+     "vesting": "0% at TGE; 12-month lock, then unlocks over 48 months (certain tranches 12-month lock + 24-month linear)"
+    },
+    {
+     "bucket": "Team",
+     "pct": 18,
+     "vesting": "0% at TGE; fully locked for 48 months"
+    },
+    {
+     "bucket": "Ecosystem",
+     "pct": 13,
+     "vesting": "9% of supply unlocked at TGE; unlocks over 24 months"
+    },
+    {
+     "bucket": "Public sale (Buidlpad)",
+     "pct": 1.5,
+     "vesting": "100% unlocked at TGE"
+    }
+   ],
+   "vesting_summary": "Total supply 1B MMT; 20.41% unlocked at TGE (11.41% from public sale and community allocations). No team or investor supply unlocked at TGE: investors vest over 48 months after a 12-month cliff, team fully locked for 48 months.",
+   "governance_type": "token_voting",
+   "governance_notes": "Model stated in the documentation and the Terms: MMT holders lock into veMMT and vote on proposals, parameters and emissions (ve(3,3)). No active vote is documented yet: the ve(3,3) DEX is on testnet, with mainnet planned for January 2027, and the documentation identifies neither a forum, nor Snapshot, nor who controls the upgrade keys. Classification is based on the stated model.",
+   "dao_url": null,
+   "treasury_controlled_by_dao": null,
+   "coingecko_id": "momentum-3",
+   "contract_address": "0x35169bc93e1fddfcf3a82a9eae726d349689ed59e4b065369af8789fe59f8608::mmt::MMT",
+   "current_status": "active",
+   "timeline": [
+    {
+     "date": "2025-10-28",
+     "event": "Buidlpad sale ends ($4.5M raised)",
+     "source_url": "https://icodrops.com/msafe/"
+    },
+    {
+     "date": "2025-11-04",
+     "event": "MMT TGE",
+     "source_url": "https://decrypt.co/343773/momentum-ignites-the-next-wave-of-defi-on-sui-mmt-community-offering-goes-live-on-buidlpad"
+    }
+   ],
+   "sources": [
+    "https://decrypt.co/343773/momentum-ignites-the-next-wave-of-defi-on-sui-mmt-community-offering-goes-live-on-buidlpad",
+    "https://icodrops.com/msafe/",
+    "https://www.binance.com/my-MM/research/projects/momentum",
+    "https://www.blockmedia.co.kr/archives/998441",
+    "https://app.tokenomics.com/tokenomics/momentum",
+    "https://api.coingecko.com/api/v3/coins/momentum-3",
+    "https://docs.mmt.finance/overview/vemmt-token",
+    "https://docs.mmt.finance/overview/mmt-token",
+    "https://docs.mmt.finance/legal/terms-of-service",
+    "https://docs.mmt.finance/overview/mmt-token.md"
+   ],
+   "last_verified": "2026-12-02",
+   "confidence": "medium",
+   "_collector": "curated",
+   "sale_price_kind": "derived",
+   "sale_price_alt": [
+    {
+     "kind": "fixed",
+     "usd": 0.25,
+     "note": "Tier 1 ($250M FDV, Buidlpad HODL stakers)"
+    },
+    {
+     "kind": "fixed",
+     "usd": 0.35,
+     "note": "Tier 2 ($350M FDV, all verified users)"
+    }
+   ],
+   "data_notes": [
+    "The $0.30 sale price is a blended figure used by trackers; the official offering had two tiers, $0.25 (Tier 1) and $0.35 (Tier 2). Governance is listed as token voting, but the ve(3,3) voting system was not live at the last check."
+   ],
+   "_derived": {
+    "year": 2025,
+    "days_since_sale": 400,
+    "chain_main": "Sui",
+    "launchpad_main": "Buidlpad",
+    "has_prices": true,
+    "current_price_usd": 0.11963549422062746,
+    "price_as_of": "2026-12-02",
+    "roi_x": 0.398785,
+    "ath_usd": 2.64,
+    "ath_roi_x": 8.8,
+    "price_points": 393,
+    "fdv_at_sale_usd": 300000000,
+    "supply_changed": false,
+    "completeness": 0.96,
+    "missing": [
+     "treasury_controlled_by_dao"
     ]
    }
   },
@@ -3883,7 +4101,7 @@
     "Solana"
    ],
    "launchpad": "MetaDAO",
-   "launchpad_url": "https://icodrops.com/paystream/",
+   "launchpad_url": "https://metadao.fi/companies/paystream",
    "sale_type": "futarchy raise (capped USDC commitment, pro-rata allocation, excess refunded)",
    "sale_start": "2025-10-23",
    "sale_end": "2025-10-27",
@@ -3951,10 +4169,15 @@
     "https://www.01resolved.com/paystream/overview",
     "https://www.01resolved.com/ai/projects/paystream.md",
     "https://docs.paystream.finance/paystream-dao",
-    "https://cryptopress.site/articles/unruggable-icos-metadao-and-the-5-million-exemption/"
+    "https://cryptopress.site/articles/unruggable-icos-metadao-and-the-5-million-exemption/",
+    "https://metadao.fi/companies/paystream"
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "data_notes": [
+    "After the 2026-09-08 liquidation the price series is noisy (7x day-to-day swings) and ends 2026-10-15; treat post-liquidation prices as indicative only."
+   ],
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2025,
     "days_since_sale": 401,
@@ -3967,6 +4190,8 @@
     "ath_usd": 0.12206807530088083,
     "ath_roi_x": 1.62757,
     "price_points": 290,
+    "fdv_at_sale_usd": 1856435.62,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -3982,8 +4207,8 @@
    "x_handle": "ZKLSOL",
    "founders": [
     {
-     "name": "Ohad Dahan",
-     "role": "Founder",
+     "name": "Shift Boss (pseudonym)",
+     "role": "Founder (project later rebranded Turbine Cash, then Zinc)",
      "x_or_linkedin": null
     }
    ],
@@ -4020,7 +4245,7 @@
    "governance_notes": "Raised USDC goes to a DAO treasury governed by MetaDAO decision markets (futarchy): proposals pass only if the conditional \"pass\" market TWAP beats \"fail\". The team draws a fixed monthly allowance; larger spends, new mints or liquidation require a market-approved proposal. Committed: $14,886,359; contributors: 2,290.",
    "dao_url": "https://www.01resolved.com/zklsol/proposals",
    "treasury_controlled_by_dao": true,
-   "coingecko_id": "zklsol",
+   "coingecko_id": null,
    "contract_address": "ZKFHiLAfAFMTcDAuCtjNW54VzpERvoe7PBF9mYgmeta",
    "current_status": "liquidated",
    "timeline": [
@@ -4080,10 +4305,21 @@
     "https://www.01resolved.com/zklsol/overview",
     "https://www.01resolved.com/ai/projects/zklsol.md",
     "https://solanafloor.com/news/zinc-and-zkfg-at-war-over-ownership-and-governance-rights",
-    "https://www.blocmates.com/articles/metadao-projects-distilled"
+    "https://www.blocmates.com/articles/metadao-projects-distilled",
+    "https://api.coingecko.com/api/v3/coins/zklsol",
+    "https://coins.llama.fi/prices/first/solana:ZKFHiLAfAFMTcDAuCtjNW54VzpERvoe7PBF9mYgmeta"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "price_source": {
+    "provider": "llama",
+    "key": "solana:ZKFHiLAfAFMTcDAuCtjNW54VzpERvoe7PBF9mYgmeta",
+    "note": "CoinGecko id \"zklsol\" returns 404; DefiLlama prices the ZKFG mint directly"
+   },
+   "data_notes": [
+    "ZKLSOL raised $969K in a MetaDAO ICO in October 2025 (ticker ZKFG), later rebranded to Turbine Cash and then Zinc (April 2026). The founder is known only by the pseudonym Shift Boss."
+   ],
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2025,
     "days_since_sale": 404,
@@ -4096,6 +4332,8 @@
     "ath_usd": 0.15772461616843772,
     "ath_roi_x": 1.627,
     "price_points": 325,
+    "fdv_at_sale_usd": 1250541.81,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -4213,6 +4451,7 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2025,
     "days_since_sale": 406,
@@ -4225,6 +4464,8 @@
     "ath_usd": 0.35304888052702965,
     "ath_roi_x": 1.4122,
     "price_points": 401,
+    "fdv_at_sale_usd": 5244388.5,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -4356,11 +4597,16 @@
     "https://docs.yieldbasis.com/user/governance/veyb",
     "https://docs.yieldbasis.com/pdf/mica-whitepaper.pdf",
     "https://alearesearch.substack.com/p/yieldbasis-eliminating-amm-impermanent",
-    "https://api.coingecko.com/api/v3/coins/yield-basis"
+    "https://api.coingecko.com/api/v3/coins/yield-basis",
+    "https://support.kraken.com/articles/yield-basis-token-sale-details"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "data_notes": [
+    "Kraken Launch tranche opened 2025-10-01 14:00 UTC (Kraken support page); the Legion merit presale start (reported as 2025-09-29) is not confirmed by a primary page."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2025,
     "days_since_sale": 426,
@@ -4373,6 +4619,8 @@
     "ath_usd": 0.6702,
     "ath_roi_x": 3.351,
     "price_points": 413,
+    "fdv_at_sale_usd": 200000000,
+    "supply_changed": false,
     "completeness": 0.93,
     "missing": [
      "sale_start",
@@ -4388,7 +4636,7 @@
    "summary_en": "Avici is a crypto neobank offering spend cards, an internet-native trust score and, on its roadmap, unsecured loans and onchain mortgages. It raised $3.5M on MetaDAO in October 2025, with $34.2M committed by over 7,000 wallets.",
    "category": "consumer",
    "website": "https://avici.money/",
-   "x_handle": "AviciMoney",
+   "x_handle": "avici",
    "founders": [
     {
      "name": "Sitaram Kakarlamudi",
@@ -4464,10 +4712,12 @@
     "https://www.01resolved.com/avici/overview",
     "https://www.01resolved.com/ai/projects/avici.md",
     "https://blockworks.com/token-transparency/filing/avici",
-    "https://metadao.com/companies/avici"
+    "https://metadao.com/companies/avici",
+    "https://api.coingecko.com/api/v3/coins/avici"
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2025,
     "days_since_sale": 410,
@@ -4480,6 +4730,8 @@
     "ath_usd": 7.359197836744132,
     "ath_roi_x": 21.0263,
     "price_points": 409,
+    "fdv_at_sale_usd": 4514963.95,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -4617,6 +4869,7 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2025,
     "days_since_sale": 418,
@@ -4629,6 +4882,8 @@
     "ath_usd": 2.153012589836835,
     "ath_roi_x": 7.17671,
     "price_points": 418,
+    "fdv_at_sale_usd": 8549444.4,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -4733,6 +4988,10 @@
    "last_verified": "2026-12-02",
    "confidence": "high",
    "_collector": "curated",
+   "data_notes": [
+    "XPL is the native gas token of the Plasma chain, so there is no contract address. The sale ended 2025-07-28 after deposits opened in June 2025; the exact start date is not confirmed."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2025,
     "days_since_sale": 492,
@@ -4745,6 +5004,8 @@
     "ath_usd": 1.629,
     "ath_roi_x": 32.58,
     "price_points": 433,
+    "fdv_at_sale_usd": 500000000,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "sale_start"
@@ -4759,7 +5020,7 @@
    "summary_en": "Falcon Finance is universal collateral infrastructure minting the USDf synthetic dollar against many assets including RWAs. Its September 2025 Buidlpad community sale offered $4M of FF at $0.035 ($350M FDV) for Tier-1 users and $0.045 for others, receiving $112.8M in commitments (~28x).",
    "category": "DeFi",
    "website": "https://falcon.finance/",
-   "x_handle": "FalconStable",
+   "x_handle": "falconfinance",
    "founders": [
     {
      "name": "Andrei Grachev",
@@ -4767,7 +5028,7 @@
      "x_or_linkedin": null
     }
    ],
-   "chain": "Ethereum / BNB Chain (Buidlpad)",
+   "chain": "Ethereum",
    "token_chains": [
     "Ethereum"
    ],
@@ -4797,7 +5058,7 @@
     {
      "bucket": "Team & early contributors",
      "pct": 20,
-     "vesting": null
+     "vesting": "1-year cliff, then 3-year vesting"
     },
     {
      "bucket": "Community airdrops & launchpad sale",
@@ -4812,12 +5073,12 @@
     {
      "bucket": "Investors",
      "pct": 4.5,
-     "vesting": null
+     "vesting": "1-year cliff, then 3-year vesting"
     }
    ],
    "vesting_summary": "Sale tokens 100% unlocked at TGE; 2.34B FF circulating at TGE.",
    "governance_type": "foundation",
-   "governance_notes": null,
+   "governance_notes": "FF is the governance token; sFF holder governance (proposals and voting) is marked \"Coming Soon\" in the docs, so no token voting is live.",
    "dao_url": null,
    "treasury_controlled_by_dao": null,
    "coingecko_id": "falcon-finance-ff",
@@ -4850,11 +5111,25 @@
     "https://chainwire.org/2025/09/24/falcon-finance-sets-community-sale-record-on-buidlpad-with-113m-ff-token-commitment/",
     "https://chainwire.org/2025/09/10/falcon-finance-announced-ff-and-community-sale-on-buidlpad/",
     "https://docs.falcon.finance/ff-token/ff-tokenomics/",
-    "https://api.coingecko.com/api/v3/coins/falcon-finance-ff"
+    "https://api.coingecko.com/api/v3/coins/falcon-finance-ff",
+    "https://falcon.finance/",
+    "https://docs.falcon.finance/sff-token/governance/"
    ],
-   "last_verified": "2026-12-01",
+   "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "sale_price_alt": [
+    {
+     "kind": "fixed",
+     "usd": 0.045,
+     "note": "Tier 2 ($450M FDV, all KYC-verified users)"
+    }
+   ],
+   "data_notes": [
+    "Sale had two tiers: $0.035 (Tier 1, $350M FDV) and $0.045 (Tier 2, $450M FDV); price, FDV and ROI use Tier 1."
+   ],
+   "sale_chain": "BNB Chain / Ethereum (Buidlpad)",
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2025,
     "days_since_sale": 435,
@@ -4867,9 +5142,10 @@
     "ath_usd": 0.28173,
     "ath_roi_x": 8.04943,
     "price_points": 429,
-    "completeness": 0.93,
+    "fdv_at_sale_usd": 350000000,
+    "supply_changed": false,
+    "completeness": 0.96,
     "missing": [
-     "governance_notes",
      "treasury_controlled_by_dao"
     ]
    }
@@ -4890,7 +5166,7 @@
      "x_or_linkedin": null
     }
    ],
-   "chain": "Ethereum / BNB Chain (Buidlpad; paid in USD, LBTC, BNB)",
+   "chain": "Ethereum",
    "token_chains": [
     "Ethereum"
    ],
@@ -4902,7 +5178,7 @@
    "tge_date": "2025-09-18",
    "raise_target_usd": 6750000,
    "raise_amount_usd": 6750000,
-   "sale_price_usd": 0.675,
+   "sale_price_usd": 0.45,
    "fdv_at_sale_usd": 450000000,
    "tokens_sold": 15000000,
    "total_supply": 1000000000,
@@ -4959,11 +5235,17 @@
     "https://www.theblock.co/news/deals/2025-08-19-bitcoin-lombard-bard-token-sale-450-million-valuation-buidlpad-367548",
     "https://docs.lombard.finance/learn/tokenomics",
     "https://daysevent.com/speakers/jacob",
-    "https://api.coingecko.com/api/v3/coins/lombard-protocol"
+    "https://api.coingecko.com/api/v3/coins/lombard-protocol",
+    "https://www.lombard.finance/blog/lombard-announces-bard-and-pre-launch-community-sale/"
    ],
-   "last_verified": "2026-12-01",
+   "last_verified": "2026-12-02",
    "confidence": "high",
    "_collector": "curated",
+   "sale_price_kind": "fixed",
+   "sale_chain": "BNB Chain / Ethereum (Buidlpad; paid in USD1, BNB, LBTC)",
+   "data_notes": [
+    "Official terms: $6.75M round, 1.5% of supply (15M BARD), $450M FDV, which gives $0.45 per BARD; the earlier $0.675 came from an aggregator."
+   ],
    "_derived": {
     "year": 2025,
     "days_since_sale": 449,
@@ -4972,10 +5254,12 @@
     "has_prices": true,
     "current_price_usd": 0.07072199132568432,
     "price_as_of": "2026-12-02",
-    "roi_x": 0.104773,
+    "roi_x": 0.15716,
     "ath_usd": 1.6907650163245256,
-    "ath_roi_x": 2.50484,
+    "ath_roi_x": 3.75726,
     "price_points": 440,
+    "fdv_at_sale_usd": 450000000,
+    "supply_changed": false,
     "completeness": 0.93,
     "missing": [
      "sale_start",
@@ -5009,7 +5293,7 @@
      "x_or_linkedin": "https://x.com/BrianRetford"
     }
    ],
-   "chain": "Base",
+   "chain": "Ethereum",
    "token_chains": [
     "Ethereum",
     "Base"
@@ -5096,15 +5380,22 @@
     "https://bingx.com/en/learn/article/what-is-boundless-network-zkc-and-how-does-it-work",
     "https://www.panews.io/articles/f0fb4c27-1739-402e-add5-62f5c89a3c99",
     "https://app.tokenomics.com/tokenomics/boundless",
-    "https://fundraisingfox.com/companies/risc-zero"
+    "https://fundraisingfox.com/companies/risc-zero",
+    "https://www.blockmedia.co.kr/archives/971679"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "tokens_offered": 13790000,
+   "sale_chain": "Base",
+   "data_notes": [
+    "The $4M / 13.79M ZKC figures are the original offer. Blockmedia reported $71.5M committed and the sale expanded about 3.4x to over $13.7M (~47.2M ZKC at $0.29); the final figure is not confirmed by the project, so raise and tokens sold keep the original offer."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2025,
     "days_since_sale": 457,
-    "chain_main": "Base",
+    "chain_main": "Ethereum",
     "launchpad_main": "Kaito Capital Launchpad",
     "has_prices": true,
     "current_price_usd": 0.021491644379863912,
@@ -5113,6 +5404,8 @@
     "ath_usd": 0.9394,
     "ath_roi_x": 3.23931,
     "price_points": 443,
+    "fdv_at_sale_usd": 290000000,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -5207,7 +5500,7 @@
    "treasury_controlled_by_dao": null,
    "coingecko_id": "almanak",
    "contract_address": "0xdefa1d21c5f1cbeac00eeb54b44c7d86467cc3a3",
-   "current_status": "active",
+   "current_status": "sunset",
    "timeline": [
     {
      "date": "2025-08-21",
@@ -5238,11 +5531,16 @@
     "https://app.tokenomics.com/tokenomics/almanak/unlocks",
     "https://www.coindesk.com/price/almanak",
     "https://www.rootdata.com/projects/detail/Almanak?k=NTk4Nw%3D%3D",
-    "https://app.dealroom.co/companies/almanak_1"
+    "https://app.dealroom.co/companies/almanak_1",
+    "https://app.almanak.co/sunset"
    ],
    "last_verified": "2026-12-02",
    "confidence": "low",
    "_collector": "curated",
+   "data_notes": [
+    "The Almanak platform was sunset: Edge, Build and Strategy deployments are no longer active and users withdraw funds from their own Safe wallets; the token still trades. Founder name spellings (Michal Herzyk, Lukasz Napiorkowski per the Swiss commercial register) were not re-confirmed here."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2025,
     "days_since_sale": 461,
@@ -5255,6 +5553,8 @@
     "ath_usd": 0.17134017445443475,
     "ath_roi_x": 1.90378,
     "price_points": 332,
+    "fdv_at_sale_usd": 90000000,
+    "supply_changed": false,
     "completeness": 0.93,
     "missing": [
      "governance_type",
@@ -5293,7 +5593,7 @@
      "x_or_linkedin": null
     }
    ],
-   "chain": "Base",
+   "chain": "Ethereum",
    "token_chains": [
     "Ethereum",
     "Base"
@@ -5303,7 +5603,7 @@
    "sale_type": "fixed price, curated allocation",
    "sale_start": "2025-07-25",
    "sale_end": null,
-   "tge_date": null,
+   "tge_date": "2025-12-16",
    "raise_target_usd": 2000000,
    "raise_amount_usd": null,
    "sale_price_usd": 0.075,
@@ -5361,10 +5661,15 @@
    "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "sale_chain": "Base",
+   "data_notes": [
+    "Recorded contract 0xaffbe…8b99 is the Ethereum deployment; the Base contract is 0x0b2558bdbc7ffec0f327fb3579c23dabd1699706. A secondary source says the sale was expanded from $2M to $3M after >$78M pledges (that would mean 40M THQ sold); not confirmed by Kaito or Theoriq."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2025,
     "days_since_sale": 495,
-    "chain_main": "Base",
+    "chain_main": "Ethereum",
     "launchpad_main": "Kaito Capital Launchpad",
     "has_prices": true,
     "current_price_usd": 0.006716532269781624,
@@ -5373,9 +5678,10 @@
     "ath_usd": 0.14191776804733913,
     "ath_roi_x": 1.89224,
     "price_points": 352,
-    "completeness": 0.89,
+    "fdv_at_sale_usd": 75000000,
+    "supply_changed": false,
+    "completeness": 0.93,
     "missing": [
-     "tge_date",
      "raise_amount_usd",
      "treasury_controlled_by_dao"
     ]
@@ -5407,7 +5713,7 @@
      "x_or_linkedin": "https://x.com/benediktbuenz"
     }
    ],
-   "chain": "Base",
+   "chain": "Ethereum",
    "token_chains": [
     "Ethereum"
    ],
@@ -5419,9 +5725,9 @@
    "tge_date": "2026-02-12",
    "raise_target_usd": 4000000,
    "raise_amount_usd": 4000000,
-   "sale_price_usd": null,
-   "fdv_at_sale_usd": null,
-   "tokens_sold": null,
+   "sale_price_usd": 0.1114,
+   "fdv_at_sale_usd": 400000000,
+   "tokens_sold": 35900000,
    "total_supply": 3590000000,
    "tokenomics": [
     {
@@ -5467,7 +5773,7 @@
    ],
    "vesting_summary": "Contributors and investors: 4-year linear vesting with 1-year cliff (25% after one year, then 1/48 per month). Kaito community-sale tokens: 50% one year after TGE then monthly over the following year. Airdrop and liquidity unlocked at TGE; Foundation and future-incentive pools unlock linearly over 6 years. Initial supply 3.59B with no fixed maximum (staking rewards mint ESP).",
    "governance_type": "foundation",
-   "governance_notes": null,
+   "governance_notes": "The Espresso Foundation decides on the 24.81% future-incentives allocation and runs the 15% foundation-operations bucket; no token voting is described.",
    "dao_url": null,
    "treasury_controlled_by_dao": null,
    "coingecko_id": "espresso",
@@ -5504,22 +5810,27 @@
    "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "sale_price_kind": "derived",
+   "sale_chain": "Base",
+   "data_notes": [
+    "Sale price derived from the official example ($7,000 allocation = 62,825 ESP, i.e. $0.1114, about $400M FDV on 3.59B supply); tokens sold = $4M / $0.1114."
+   ],
    "_derived": {
     "year": 2025,
     "days_since_sale": 483,
-    "chain_main": "Base",
+    "chain_main": "Ethereum",
     "launchpad_main": "Kaito Capital Launchpad",
     "has_prices": true,
     "current_price_usd": 0.07942701374633135,
     "price_as_of": "2026-12-02",
-    "roi_x": null,
+    "roi_x": 0.712989,
     "ath_usd": 0.1802729249646984,
-    "ath_roi_x": null,
+    "ath_roi_x": 1.61825,
     "price_points": 294,
-    "completeness": 0.89,
+    "fdv_at_sale_usd": 400000000,
+    "supply_changed": false,
+    "completeness": 0.96,
     "missing": [
-     "sale_price_usd",
-     "governance_notes",
      "treasury_controlled_by_dao"
     ]
    }
@@ -5555,7 +5866,7 @@
    "sale_price_usd": 0.1118102,
    "fdv_at_sale_usd": 1341776.07,
    "tokens_sold": 10000000,
-   "total_supply": 12000480,
+   "total_supply": 13799973,
    "tokenomics": [
     {
      "bucket": "Public Sale/ICO",
@@ -5623,10 +5934,16 @@
     "https://www.01resolved.com/omnipair/overview",
     "https://www.01resolved.com/ai/projects/omnipair.md",
     "https://www.rootdata.com/projects/detail/omnipair?k=MTg5MzI%3D",
-    "https://cryptopress.site/articles/unruggable-icos-metadao-and-the-5-million-exemption/"
+    "https://cryptopress.site/articles/unruggable-icos-metadao-and-the-5-million-exemption/",
+    "https://api.mainnet-beta.solana.com"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "supply_at_sale": 12000480,
+   "data_notes": [
+    "Supply grew from 12,000,480 at launch to 13,799,973 (Solana getTokenSupply, 2026-12-02) after a later strategic mint; tokenomics percentages are launch-time. Price history before 2025-08-20 (first 3 weeks of trading) is not available from a free source."
+   ],
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2025,
     "days_since_sale": 492,
@@ -5639,6 +5956,8 @@
     "ath_usd": 1.7749505023971448,
     "ath_roi_x": 15.8747,
     "price_points": 468,
+    "fdv_at_sale_usd": 1341776.07,
+    "supply_changed": true,
     "completeness": 1,
     "missing": []
    }
@@ -5680,10 +5999,10 @@
    "sale_end": "2025-07-12",
    "tge_date": "2025-07-12",
    "raise_target_usd": 600000000,
-   "raise_amount_usd": 600000000,
+   "raise_amount_usd": 500000000,
    "sale_price_usd": 0.004,
    "fdv_at_sale_usd": 4000000000,
-   "tokens_sold": 150000000000,
+   "tokens_sold": 125000000000,
    "total_supply": 1000000000000,
    "tokenomics": [
     {
@@ -5757,11 +6076,17 @@
     "https://www.coindesk.com/markets/2025/07/12/pumpfun-swiftly-raises-500m-in-public-sale-at-4b-fully-diluted-valuation",
     "https://blockworks.com/token-transparency/filing/pump",
     "https://www.coindesk.com/markets/2025/07/09/pumpfun-to-launch-pump-token-via-ico-on-july-12",
-    "https://api.coingecko.com/api/v3/coins/pump-fun"
+    "https://api.coingecko.com/api/v3/coins/pump-fun",
+    "https://www.dlnews.com/articles/markets/pumpfun-ico-raise-500m-minutes-token-allocation-scale-back/"
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
    "_collector": "curated",
+   "tokens_offered": 150000000000,
+   "data_notes": [
+    "Pump.fun had announced 150B PUMP for the public sale at $0.004 ($600M); the live dashboard showed 125B sold for $500M (DL News). Some outlets report $600M, which likely includes exchange partner sales."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2025,
     "days_since_sale": 508,
@@ -5774,6 +6099,8 @@
     "ath_usd": 0.008627,
     "ath_roi_x": 2.15675,
     "price_points": 506,
+    "fdv_at_sale_usd": 4000000000,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -5799,7 +6126,7 @@
      "x_or_linkedin": null
     }
    ],
-   "chain": "BNB Chain / Ethereum (Buidlpad)",
+   "chain": "Ethereum",
    "token_chains": [
     "Ethereum",
     "BNB Chain"
@@ -5866,13 +6193,18 @@
     "https://coinlaunch.space/launchpads/buidlpad/",
     "https://api.coingecko.com/api/v3/coins/sahara-ai"
    ],
-   "last_verified": "2026-12-01",
+   "last_verified": "2026-12-02",
    "confidence": "medium",
    "_collector": "curated",
+   "sale_chain": "BNB Chain / Ethereum (Buidlpad)",
+   "data_notes": [
+    "The 1.4167% Buidlpad sale sits inside the Community & ecosystem bucket; there is no separate public-sale bucket."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2025,
     "days_since_sale": 536,
-    "chain_main": "BNB Chain",
+    "chain_main": "Ethereum",
     "launchpad_main": "Buidlpad",
     "has_prices": true,
     "current_price_usd": 0.004520753659284805,
@@ -5881,137 +6213,13 @@
     "ath_usd": 0.14783,
     "ath_roi_x": 2.46383,
     "price_points": 524,
+    "fdv_at_sale_usd": 600000000,
+    "supply_changed": false,
     "completeness": 0.89,
     "missing": [
      "sale_start",
      "governance_notes",
      "treasury_controlled_by_dao"
-    ]
-   }
-  },
-  {
-   "slug": "overlay-protocol",
-   "name": "Overlay Protocol",
-   "token_symbol": "OVL",
-   "summary_pt": "Overlay é um protocolo de mercados perpétuos sobre fluxos de dados (data streams) liquidados por oráculo, sem pools de liquidez tradicionais. Vendeu cerca de 2,46 milhões de OVL na Fjord Foundry em janeiro de 2025, arrecadando ~US$ 690 mil. O token caiu mais de 98% desde a venda, servindo como caso de insucesso.",
-   "summary_en": "Overlay is a protocol for perpetual markets on oracle-settled data streams without traditional liquidity pools. It sold about 2.46M OVL on Fjord Foundry in January 2025, raising ~$690K. The token has fallen more than 98% since the sale, making it a failure case.",
-   "category": "DeFi",
-   "website": "https://overlay.market",
-   "x_handle": "OverlayProtocol",
-   "founders": [
-    {
-     "name": "Michael Feldman",
-     "role": "Co-founder and CEO",
-     "x_or_linkedin": null
-    },
-    {
-     "name": "Adam Kay",
-     "role": "Co-founder",
-     "x_or_linkedin": null
-    },
-    {
-     "name": "Wesley Kay",
-     "role": "Co-founder",
-     "x_or_linkedin": null
-    }
-   ],
-   "chain": null,
-   "token_chains": [
-    "BNB Chain"
-   ],
-   "launchpad": "Fjord Foundry",
-   "launchpad_url": "https://app.fjordfoundry.com/token-sales/0xBF11E95DF120eb0D613d8A4Ac61721467EC49b67",
-   "sale_type": null,
-   "sale_start": null,
-   "sale_end": "2025-01-16",
-   "tge_date": "2025-04-30",
-   "raise_target_usd": null,
-   "raise_amount_usd": 690420,
-   "sale_price_usd": 0.281,
-   "fdv_at_sale_usd": 25000000,
-   "tokens_sold": 2455000,
-   "total_supply": 88888888,
-   "tokenomics": [
-    {
-     "bucket": "Ecosystem (DAO, IDO participants, R&D reserves, community programs)",
-     "pct": 42,
-     "vesting": "Released over a 4-year schedule; DAO decides deployment after TGE"
-    },
-    {
-     "bucket": "Strategic partners (investors)",
-     "pct": 28,
-     "vesting": "No liquid tokens at launch; 12-month cliff, then linear unlock"
-    },
-    {
-     "bucket": "Overlay Foundation (team, advisors, angels)",
-     "pct": 13,
-     "vesting": "No liquid tokens at launch; 12-month cliff, then linear unlock"
-    },
-    {
-     "bucket": "Airdrops",
-     "pct": 9,
-     "vesting": null
-    },
-    {
-     "bucket": "Marketing",
-     "pct": 8,
-     "vesting": null
-    }
-   ],
-   "vesting_summary": "Initial supply 88,888,888 OVL (official docs; max listed 1B but supply is minted/burned by protocol accounting). Official allocation: ecosystem 42%, strategic partners 28%, foundation 13%, airdrops 9%, marketing 8%. Team and investor tokens locked 12 months then unlock linearly; full release over about 4 years. Tokenomics.com shows a later, more granular split after the Binance Alpha changes (DAO 30.33%, pre-seed/seed 28.10%, foundation 22.48%, CEX 6.67%, public 4.62%, users 4.19%, KOL 3.61%).",
-   "governance_type": "foundation",
-   "governance_notes": "No token-voting DAO with treasury control was verified.",
-   "dao_url": null,
-   "treasury_controlled_by_dao": false,
-   "coingecko_id": "overlay-protocol",
-   "contract_address": "0x1f34c87ded863fe3a3cd76fac8ada9608137c8c3",
-   "current_status": "active",
-   "timeline": [
-    {
-     "date": "2021-03-17",
-     "event": "MetaCartel Ventures invests",
-     "source_url": "https://metacartelventuresdao.medium.com/why-metacartel-ventures-dao-invested-in-overlay-dade16ff32b"
-    },
-    {
-     "date": "2025-01-16",
-     "event": "Fjord Foundry sale ends (~US$690K)",
-     "source_url": "https://coinlaunch.space/events-rounds/overlay-protocol-ido-round-on-fjord-foundry/"
-    },
-    {
-     "date": "2025-04-30",
-     "event": "TGE",
-     "source_url": "https://icodrops.com/overlay/"
-    }
-   ],
-   "sources": [
-    "https://coinlaunch.space/events-rounds/overlay-protocol-ido-round-on-fjord-foundry/",
-    "https://icodrops.com/overlay/",
-    "https://www.reddit.com/r/Chainlink/comments/nxkyzo/id_like_to_raise_awareness_for_overlay_protocol_a/",
-    "https://docs.overlay.market/whitepaper.pdf",
-    "https://www.coingecko.com/en/coins/overlay-protocol",
-    "https://docs.overlay.market/Concepts%20Explained/OVL",
-    "https://web.archive.org/web/2025/https://overlayprotocol.medium.com/overlay-tokenomics-5b7a3d591694",
-    "https://app.tokenomics.com/tokenomics/overlay-protocol"
-   ],
-   "last_verified": "2026-12-02",
-   "confidence": "medium",
-   "_derived": {
-    "year": 2025,
-    "days_since_sale": 685,
-    "chain_main": "BNB Chain",
-    "launchpad_main": "Fjord Foundry",
-    "has_prices": true,
-    "current_price_usd": 0.005376860329204983,
-    "price_as_of": "2026-12-02",
-    "roi_x": 0.0191347,
-    "ath_usd": 0.313021,
-    "ath_roi_x": 1.11395,
-    "price_points": 348,
-    "completeness": 0.89,
-    "missing": [
-     "chain",
-     "sale_type",
-     "sale_start"
     ]
    }
   },
@@ -6133,10 +6341,16 @@
     "http://www.rootdata.com/projects/detail/mtnCapital?k=MTczNjE%3D",
     "https://solanafloor.com/news/mtn-capital-raises-5-7-m-to-bootstrap-futarchy-investment-dao",
     "https://app.blockworks.com/report/meta-dao-self-enforced-tokenholder-rights",
-    "https://linkedin.com/in/edgarpavlovsky"
+    "https://linkedin.com/in/edgarpavlovsky",
+    "https://www.panews.io/articles/57tggm69"
    ],
    "last_verified": "2026-12-02",
-   "confidence": "high",
+   "confidence": "medium",
+   "data_notes": [
+    "Open conflict on supply: the mtnDAO announcement relayed by PANews (2025-03-20) says 10M MTN sold plus 1M minted to the treasury for liquidity (11M), while the record and 01Resolved use the later MetaDAO template (12,899,897; 77.52%/22.48%). Not changed until the on-chain mint history is checked. On-chain supply today is 5,490,484 after redemptions. The announcement gave a Mar 31 to Apr 6, 2025 window; the recorded dates follow 01Resolved.",
+    "Price chart covers only May 7 to Jun 8, 2025 (GeckoTerminal pools); earlier and later trading is not available from a free source."
+   ],
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2025,
     "days_since_sale": 602,
@@ -6149,6 +6363,8 @@
     "ath_usd": 0.5739661323415031,
     "ath_roi_x": 0.996648,
     "price_points": 19,
+    "fdv_at_sale_usd": 7429004.24,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -6164,18 +6380,18 @@
    "x_handle": null,
    "founders": [
     {
-     "name": "Caesar Julius",
-     "role": "Co-founder and CEO",
+     "name": "Caesar Julius (pseudonym)",
+     "role": "Co-founder & CEO",
      "x_or_linkedin": "https://x.com/CaesarJulius0"
     },
     {
-     "name": "Ulvi Cihan Dağdeviren",
-     "role": "Co-founder",
-     "x_or_linkedin": "https://www.linkedin.com/posts/ulvicihanda%C4%9Fdeviren_thats-a-big-step-for-the-future-of-stable-activity-7201964634193481729-KZdn"
+     "name": "Sextus (pseudonym)",
+     "role": "Co-founder (twin brother of Caesar)",
+     "x_or_linkedin": null
     },
     {
-     "name": "Solomon (Suleyman H.)",
-     "role": "Co-founder and CTO",
+     "name": "Solomon (pseudonym)",
+     "role": "Co-founder",
      "x_or_linkedin": null
     }
    ],
@@ -6275,6 +6491,10 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "low",
+   "data_notes": [
+    "JACK also sold at $0.20 on Finceptor (1.25M) and Fjord Foundry (6.25M) per ICO Drops; the record covers the Seedify round only. Real names of the founders are not confirmed by a primary source."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2025,
     "days_since_sale": 614,
@@ -6287,6 +6507,8 @@
     "ath_usd": null,
     "ath_roi_x": null,
     "price_points": 0,
+    "fdv_at_sale_usd": 20000000,
+    "supply_changed": false,
     "completeness": 0.89,
     "missing": [
      "website",
@@ -6385,6 +6607,7 @@
    "last_verified": "2026-12-01",
    "confidence": "high",
    "_collector": "curated",
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2025,
     "days_since_sale": 684,
@@ -6397,10 +6620,144 @@
     "ath_usd": 3.274,
     "ath_roi_x": 9.35429,
     "price_points": 659,
+    "fdv_at_sale_usd": 350000000,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "treasury_controlled_by_dao"
     ]
+   }
+  },
+  {
+   "slug": "overlay-protocol",
+   "name": "Overlay Protocol",
+   "token_symbol": "OVL",
+   "summary_pt": "Overlay é um protocolo de mercados perpétuos sobre fluxos de dados (data streams) liquidados por oráculo, sem pools de liquidez tradicionais. Vendeu cerca de 2,46 milhões de OVL na Fjord Foundry em janeiro de 2025, arrecadando ~US$ 690 mil. O token caiu mais de 98% desde a venda, servindo como caso de insucesso.",
+   "summary_en": "Overlay is a protocol for perpetual markets on oracle-settled data streams without traditional liquidity pools. It sold about 2.46M OVL on Fjord Foundry in January 2025, raising ~$690K. The token has fallen more than 98% since the sale, making it a failure case.",
+   "category": "DeFi",
+   "website": "https://overlay.market",
+   "x_handle": "OverlayProtocol",
+   "founders": [
+    {
+     "name": "Michael Feldman",
+     "role": "Co-founder and CEO",
+     "x_or_linkedin": null
+    },
+    {
+     "name": "Adam Kay",
+     "role": "Co-founder",
+     "x_or_linkedin": null
+    },
+    {
+     "name": "Wesley Kay",
+     "role": "Co-founder",
+     "x_or_linkedin": null
+    }
+   ],
+   "chain": "BNB Chain",
+   "token_chains": [
+    "BNB Chain"
+   ],
+   "launchpad": "Fjord Foundry",
+   "launchpad_url": "https://app.fjordfoundry.com/token-sales/0xBF11E95DF120eb0D613d8A4Ac61721467EC49b67",
+   "sale_type": "LBP",
+   "sale_start": "2025-01-13",
+   "sale_end": "2025-01-16",
+   "tge_date": "2025-08-14",
+   "raise_target_usd": null,
+   "raise_amount_usd": 690420,
+   "sale_price_usd": 0.281,
+   "fdv_at_sale_usd": 25000000,
+   "tokens_sold": 2455000,
+   "total_supply": 88888888,
+   "tokenomics": [
+    {
+     "bucket": "Ecosystem (DAO, IDO participants, R&D reserves, community programs)",
+     "pct": 42,
+     "vesting": "Released over a 4-year schedule; DAO decides deployment after TGE"
+    },
+    {
+     "bucket": "Strategic partners (investors)",
+     "pct": 28,
+     "vesting": "No liquid tokens at launch; 12-month cliff, then linear unlock"
+    },
+    {
+     "bucket": "Overlay Foundation (team, advisors, angels)",
+     "pct": 13,
+     "vesting": "No liquid tokens at launch; 12-month cliff, then linear unlock"
+    },
+    {
+     "bucket": "Airdrops",
+     "pct": 9,
+     "vesting": null
+    },
+    {
+     "bucket": "Marketing",
+     "pct": 8,
+     "vesting": null
+    }
+   ],
+   "vesting_summary": "Initial supply 88,888,888 OVL (official docs; max listed 1B but supply is minted/burned by protocol accounting). Official allocation: ecosystem 42%, strategic partners 28%, foundation 13%, airdrops 9%, marketing 8%. Team and investor tokens locked 12 months then unlock linearly; full release over about 4 years. Tokenomics.com shows a later, more granular split after the Binance Alpha changes (DAO 30.33%, pre-seed/seed 28.10%, foundation 22.48%, CEX 6.67%, public 4.62%, users 4.19%, KOL 3.61%).",
+   "governance_type": "foundation",
+   "governance_notes": "No token-voting DAO with treasury control was verified.",
+   "dao_url": null,
+   "treasury_controlled_by_dao": false,
+   "coingecko_id": "overlay-protocol",
+   "contract_address": "0x1f34c87ded863fe3a3cd76fac8ada9608137c8c3",
+   "current_status": "active",
+   "timeline": [
+    {
+     "date": "2021-03-17",
+     "event": "MetaCartel Ventures invests",
+     "source_url": "https://metacartelventuresdao.medium.com/why-metacartel-ventures-dao-invested-in-overlay-dade16ff32b"
+    },
+    {
+     "date": "2025-01-16",
+     "event": "Fjord Foundry sale ends (~US$690K)",
+     "source_url": "https://coinlaunch.space/events-rounds/overlay-protocol-ido-round-on-fjord-foundry/"
+    },
+    {
+     "date": "2025-04-30",
+     "event": "TGE",
+     "source_url": "https://icodrops.com/overlay/"
+    }
+   ],
+   "sources": [
+    "https://coinlaunch.space/events-rounds/overlay-protocol-ido-round-on-fjord-foundry/",
+    "https://icodrops.com/overlay/",
+    "https://www.reddit.com/r/Chainlink/comments/nxkyzo/id_like_to_raise_awareness_for_overlay_protocol_a/",
+    "https://docs.overlay.market/whitepaper.pdf",
+    "https://www.coingecko.com/en/coins/overlay-protocol",
+    "https://docs.overlay.market/Concepts%20Explained/OVL",
+    "https://web.archive.org/web/2025/https://overlayprotocol.medium.com/overlay-tokenomics-5b7a3d591694",
+    "https://app.tokenomics.com/tokenomics/overlay-protocol",
+    "https://app.fjordfoundry.com/token-sales/0x8c5718a7ea0B91385e674fae8Be9161A6d8d27bF",
+    "https://api.geckoterminal.com/api/v2/networks/bsc/tokens/0x1f34c87ded863fe3a3cd76fac8ada9608137c8c3"
+   ],
+   "last_verified": "2026-12-02",
+   "confidence": "medium",
+   "sale_chain": "Arbitrum",
+   "data_notes": [
+    "TGE 2025-08-14 per Tokenomics.com, consistent with the CoinGecko ATH date and the start of the price series. Tokenomics buckets follow the whitepaper and differ from the post-TGE breakdown on Tokenomics.com; not changed until the project publishes final figures.",
+    "$0.281 is the LBP closing price on Fjord (Arbitrum pool 0x8c57…, $704,228 raised); the record raise ($690,420) and launchpad link point to another Fjord pool, not reconciled."
+   ],
+   "sale_price_kind": "lbp_close",
+   "_derived": {
+    "year": 2025,
+    "days_since_sale": 685,
+    "chain_main": "BNB Chain",
+    "launchpad_main": "Fjord Foundry",
+    "has_prices": true,
+    "current_price_usd": 0.005376860329204983,
+    "price_as_of": "2026-12-02",
+    "roi_x": 0.0191347,
+    "ath_usd": 0.313021,
+    "ath_roi_x": 1.11395,
+    "price_points": 348,
+    "fdv_at_sale_usd": 25000000,
+    "supply_changed": false,
+    "completeness": 1,
+    "missing": []
    }
   },
   {
@@ -6410,8 +6767,8 @@
    "summary_pt": "Earn'M é um app de recompensas mobile (mystery boxes) que paga usuários em tokens. Fez IDO na Polkastarter em novembro de 2024 (US$ 200 mil a US$ 0,01) e também no ChainGPT Pad e outros pads. O token caiu cerca de 99,5% desde a venda.",
    "summary_en": "Earn'M is a mobile rewards app (mystery boxes) that pays users in tokens. It held a Polkastarter IDO in November 2024 ($200K at $0.01), plus ChainGPT Pad and other pads. The token is down about 99.5% since the sale.",
    "category": "consumer",
-   "website": null,
-   "x_handle": null,
+   "website": "https://www.earnm.com/",
+   "x_handle": "earnmrewards",
    "founders": [
     {
      "name": "Dan Novaes",
@@ -6424,8 +6781,13 @@
      "x_or_linkedin": null
     }
    ],
-   "chain": null,
-   "token_chains": [],
+   "chain": "Polygon",
+   "token_chains": [
+    "Polygon",
+    "Ethereum",
+    "Base",
+    "Arbitrum"
+   ],
    "launchpad": "Polkastarter",
    "launchpad_url": "https://polkastarter.com/projects/earnm",
    "sale_type": "fixed price",
@@ -6476,7 +6838,7 @@
    "dao_url": null,
    "treasury_controlled_by_dao": false,
    "coingecko_id": null,
-   "contract_address": null,
+   "contract_address": "0xaeb3DD897Ade187B9F9e4c491Bc7A81F69F7093E",
    "current_status": "unknown",
    "timeline": [
     {
@@ -6501,27 +6863,34 @@
     "https://app.tokenomics.com/tokenomics/earnm",
     "https://legacy.earnm.com/tokenomics",
     "https://www.sec.gov/Archives/edgar/data/1748441/000164117225024991/ex-99.pdf",
-    "https://cryptototem.com/earn%27m-earnm/"
+    "https://cryptototem.com/earn%27m-earnm/",
+    "https://blog.earnm.com/all-posts/staying-safe-with-official-earnm-links-addresses",
+    "https://coins.llama.fi/prices/first/polygon:0xaeb3DD897Ade187B9F9e4c491Bc7A81F69F7093E"
    ],
    "last_verified": "2026-12-02",
    "confidence": "low",
+   "price_source": {
+    "provider": "llama",
+    "key": "polygon:0xaeb3DD897Ade187B9F9e4c491Bc7A81F69F7093E",
+    "note": "no CoinGecko listing; DefiLlama prices the Polygon contract"
+   },
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2024,
     "days_since_sale": 761,
-    "chain_main": null,
+    "chain_main": "Polygon",
     "launchpad_main": "Polkastarter",
-    "has_prices": false,
-    "current_price_usd": null,
-    "price_as_of": null,
-    "roi_x": null,
-    "ath_usd": null,
-    "ath_roi_x": null,
-    "price_points": 0,
-    "completeness": 0.85,
+    "has_prices": true,
+    "current_price_usd": 0.00008000408895952696,
+    "price_as_of": "2026-03-11",
+    "roi_x": 0.00800041,
+    "ath_usd": 0.02844015,
+    "ath_roi_x": 2.84402,
+    "price_points": 434,
+    "fdv_at_sale_usd": 50000000,
+    "supply_changed": false,
+    "completeness": 0.96,
     "missing": [
-     "website",
-     "x_handle",
-     "chain",
      "sale_start"
     ]
    }
@@ -6642,6 +7011,10 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "data_notes": [
+    "The official tokenomics table sums to 50,833,333 WELF (101.66%) against a 50M max supply: Strategic/KOL is listed as 1,666,666.67. Secondary sources give 833,333 (1.67%), which would sum to exactly 50M. The record keeps the official figures. The public round totals 972,222 WELF across Polkastarter and Ape Terminal; tokens sold here count Polkastarter only."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2024,
     "days_since_sale": 713,
@@ -6654,6 +7027,8 @@
     "ath_usd": 4.87,
     "ath_roi_x": 13.5278,
     "price_points": 697,
+    "fdv_at_sale_usd": 18000000,
+    "supply_changed": false,
     "completeness": 0.93,
     "missing": [
      "sale_start",
@@ -6775,6 +7150,7 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "low",
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2024,
     "days_since_sale": 744,
@@ -6787,6 +7163,8 @@
     "ath_usd": null,
     "ath_roi_x": null,
     "price_points": 0,
+    "fdv_at_sale_usd": 60000000,
+    "supply_changed": false,
     "completeness": 0.85,
     "missing": [
      "website",
@@ -6829,7 +7207,7 @@
    "sale_type": "fixed price",
    "sale_start": "2024-11-15",
    "sale_end": "2024-11-22",
-   "tge_date": null,
+   "tge_date": "2024-11-26",
    "raise_target_usd": 650000,
    "raise_amount_usd": 650000,
    "sale_price_usd": 0.214,
@@ -6929,10 +7307,12 @@
     "https://www.crunchbase.com/organization/kima-0c84",
     "https://app.tokenomics.com/tokenomics/kima-network",
     "https://dropstab.com/coins/kima/vesting",
-    "https://cryptorank.io/price/kimafinance/vesting"
+    "https://cryptorank.io/price/kimafinance/vesting",
+    "https://ourcryptotalk.com/news/kima-network-announces-tge-on-november-26th"
    ],
    "last_verified": "2026-12-02",
    "confidence": "low",
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2024,
     "days_since_sale": 740,
@@ -6945,11 +7325,12 @@
     "ath_usd": null,
     "ath_roi_x": null,
     "price_points": 0,
-    "completeness": 0.89,
+    "fdv_at_sale_usd": 44940000,
+    "supply_changed": false,
+    "completeness": 0.93,
     "missing": [
      "x_handle",
-     "chain",
-     "tge_date"
+     "chain"
     ]
    }
   },
@@ -6980,10 +7361,10 @@
    "sale_end": "2024-10-15",
    "tge_date": "2024-10-16",
    "raise_target_usd": 200000,
-   "raise_amount_usd": null,
+   "raise_amount_usd": 200000,
    "sale_price_usd": 0.012,
    "fdv_at_sale_usd": 12000000,
-   "tokens_sold": 16670000,
+   "tokens_sold": 16666667,
    "total_supply": 1000000000,
    "tokenomics": [
     {
@@ -7058,10 +7439,12 @@
     "https://www.coingecko.com/en/coins/storm-trade",
     "https://hackernoon.com/pioneering-telegram-integrated-defi-an-interview-with-storm-trade-co-founder-denis-vasin",
     "https://naut.so/projects/storm-trade",
-    "https://cryptototem.com/storm-trade/"
+    "https://cryptototem.com/storm-trade/",
+    "https://pad.chaingpt.org/pools/storm-trade"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2024,
     "days_since_sale": 778,
@@ -7074,10 +7457,11 @@
     "ath_usd": 0.04070171,
     "ath_roi_x": 3.39181,
     "price_points": 745,
-    "completeness": 0.93,
+    "fdv_at_sale_usd": 12000000,
+    "supply_changed": false,
+    "completeness": 0.96,
     "missing": [
-     "sale_start",
-     "raise_amount_usd"
+     "sale_start"
     ]
    }
   },
@@ -7116,7 +7500,7 @@
    "raise_amount_usd": 2870000,
    "sale_price_usd": 0.025,
    "fdv_at_sale_usd": 250000000,
-   "tokens_sold": 200000000,
+   "tokens_sold": 114800000,
    "total_supply": 10000000000,
    "tokenomics": [
     {
@@ -7185,6 +7569,12 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "tokens_offered": 200000000,
+   "data_notes": [
+    "The Alpha Vault offered 200M DBR at $0.025; deposits of $2.87M (57% of the pool) mean about 114.8M DBR sold, with unused tokens returned to the Community & Launch bucket.",
+    "The launch post describes DBR as the governance token, with DBR staking for DAO votes to come later and the Ecosystem bucket held in a governance multisig."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2024,
     "days_since_sale": 776,
@@ -7197,6 +7587,8 @@
     "ath_usd": 0.054,
     "ath_roi_x": 2.16,
     "price_points": 777,
+    "fdv_at_sale_usd": 250000000,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -7319,6 +7711,8 @@
     "ath_usd": 0.2436,
     "ath_roi_x": null,
     "price_points": 457,
+    "fdv_at_sale_usd": null,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "sale_price_usd"
@@ -7451,6 +7845,10 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "data_notes": [
+    "FDV at sale ($20.8M) does not equal sale price × total supply ($0.65 × 30M = $19.5M); the source of the gap is unconfirmed. Community bucket vesting (5 vs 6 years) is unconfirmed by an official page."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2024,
     "days_since_sale": 793,
@@ -7463,6 +7861,8 @@
     "ath_usd": null,
     "ath_roi_x": null,
     "price_points": 0,
+    "fdv_at_sale_usd": 20800000,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "website"
@@ -7520,7 +7920,7 @@
    "sale_price_usd": 0.15,
    "fdv_at_sale_usd": 150000000,
    "tokens_sold": 50000000,
-   "total_supply": 1000000000,
+   "total_supply": 729960752,
    "tokenomics": [
     {
      "bucket": "Community reserve",
@@ -7594,10 +7994,16 @@
     "https://meteoraag.medium.com/dlmm-case-study-the-cloud-launch-08eaa5ab3b9c",
     "https://naut.so/projects/sanctum",
     "https://blockworks.com/token-transparency/filing/cloud",
-    "https://sanctum.so/blog/introducing-cloud-sanctum-governance-token"
+    "https://sanctum.so/blog/introducing-cloud-sanctum-governance-token",
+    "https://api.coingecko.com/api/v3/coins/sanctum-2"
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "data_notes": [
+    "The token launched as CLOUD (still CLOUD on GeckoTerminal); CoinGecko now shows the symbol SANC. CoinGecko total supply is 729.96M versus 1B at launch after burns."
+   ],
+   "supply_at_sale": 1000000000,
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2024,
     "days_since_sale": 867,
@@ -7610,6 +8016,8 @@
     "ath_usd": 0.6144,
     "ath_roi_x": 4.096,
     "price_points": 868,
+    "fdv_at_sale_usd": 150000000,
+    "supply_changed": true,
     "completeness": 1,
     "missing": []
    }
@@ -7651,8 +8059,8 @@
    "tge_date": "2024-06-17",
    "raise_target_usd": null,
    "raise_amount_usd": 974800,
-   "sale_price_usd": 0.21765,
-   "fdv_at_sale_usd": 21010000,
+   "sale_price_usd": 0.1788,
+   "fdv_at_sale_usd": 21765000,
    "tokens_sold": 5452944,
    "total_supply": 100000000,
    "tokenomics": [
@@ -7719,10 +8127,23 @@
     "https://tracxn.com/d/companies/nostra/__YZdPp0MmwDu2cCnAlm61L6wWTxHnXmKbdoUsq6WGwbo",
     "https://linkedin.com/in/davidgarai",
     "https://linkedin.com/in/mijovic88",
-    "http://www.rootdata.com/projects/detail/Nostra?k=MzExMA%3D%3D"
+    "http://www.rootdata.com/projects/detail/Nostra?k=MzExMA%3D%3D",
+    "https://app.fjordfoundry.com/token-sales/0xe9C6FACC1205565d0625407EB55d0236B411730d"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "sale_price_kind": "lbp_average",
+   "sale_price_alt": [
+    {
+     "kind": "lbp_close",
+     "usd": 0.21765,
+     "note": "LBP closing price (Fjord lastPrice)"
+    }
+   ],
+   "supply_at_sale": 100000000,
+   "data_notes": [
+    "Sale price is the LBP average ($974,796 raised / 5,452,944 NSTR); FDV at sale uses the LBP closing price of $0.21765. The public LBP tokens came out of the Treasury bucket, so there is no separate public-sale bucket. The price series starts 2024-06-14, three days before the recorded TGE."
+   ],
    "_derived": {
     "year": 2024,
     "days_since_sale": 902,
@@ -7731,10 +8152,12 @@
     "has_prices": true,
     "current_price_usd": 0.004078981735163006,
     "price_as_of": "2026-12-01",
-    "roi_x": 0.018741,
+    "roi_x": 0.0228131,
     "ath_usd": 0.182317,
-    "ath_roi_x": 0.837661,
+    "ath_roi_x": 1.01967,
     "price_points": 605,
+    "fdv_at_sale_usd": 21765000,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -7844,6 +8267,11 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "data_notes": [
+    "UPT launched 2024-05-30 at $0.04; the price series starts 2024-06-10 because no free source covers the first 11 days. Raise not confirmed by a primary source (Alpha Vault cap $5M).",
+    "Governance type not determined from a primary source."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2024,
     "days_since_sale": 916,
@@ -7856,6 +8284,8 @@
     "ath_usd": 0.03619359,
     "ath_roi_x": 0.90484,
     "price_points": 887,
+    "fdv_at_sale_usd": null,
+    "supply_changed": false,
     "completeness": 0.93,
     "missing": [
      "raise_amount_usd",
@@ -7898,7 +8328,7 @@
    "tge_date": null,
    "raise_target_usd": null,
    "raise_amount_usd": 5280000,
-   "sale_price_usd": 0.209,
+   "sale_price_usd": 0.106,
    "fdv_at_sale_usd": 209040000,
    "tokens_sold": 49820000,
    "total_supply": 1000000000,
@@ -7906,7 +8336,7 @@
     {
      "bucket": "Ecosystem Growth Fund",
      "pct": 40,
-     "vesting": "2 months after TGE, then linear over 60 months"
+     "vesting": "2% initial unlock, no lock-up, 60 months vesting"
     },
     {
      "bucket": "Private Seed Raise (VC)",
@@ -7929,7 +8359,7 @@
      "vesting": "20% initial unlock, 3 months lock-up, variable vesting"
     },
     {
-     "bucket": "Token Generation Event (public LBP on Fjord Foundry)",
+     "bucket": "Token Generation Event (incl. the 5% Fjord LBP)",
      "pct": 6,
      "vesting": "Variable; LBP tokens fully unlocked at TGE, unsold LBP tokens returned to the Ecosystem Growth Fund"
     },
@@ -7975,10 +8405,22 @@
     "https://icodrops.com/lightlink/",
     "https://www.coingecko.com/en/coins/lightlink",
     "https://lightlink.io/token",
-    "https://lightlink.io/blog/lightlink-tokenomics"
+    "https://lightlink.io/blog/lightlink-tokenomics",
+    "https://blockapex.io/lightlink-case-study/"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "sale_price_kind": "lbp_average",
+   "sale_price_alt": [
+    {
+     "kind": "lbp_close",
+     "usd": 0.209,
+     "note": "final on-chain LBP price"
+    }
+   ],
+   "data_notes": [
+    "Sale price is the LBP average ($5.28M raised / 49.82M LL ≈ $0.106); the LBP closed at ~$0.209, and FDV at sale ($209M) uses the closing price. The price series has gaps of 89 and 29 days."
+   ],
    "_derived": {
     "year": 2024,
     "days_since_sale": 953,
@@ -7987,10 +8429,12 @@
     "has_prices": true,
     "current_price_usd": 0.0006692590404580585,
     "price_as_of": "2026-12-02",
-    "roi_x": 0.0032022,
+    "roi_x": 0.00631376,
     "ath_usd": 0.123908,
-    "ath_roi_x": 0.592861,
+    "ath_roi_x": 1.16894,
     "price_points": 814,
+    "fdv_at_sale_usd": 209040000,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "tge_date"
@@ -8131,6 +8575,10 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "lbp_close",
+   "data_notes": [
+    "$2.32 is the LBP closing price; raise / tokens gives about $2.05, and DL News reports buyers paid $2.36 to $5.99 on average, so 7.5M may be the offered amount. The price series has gaps (2025-06 to 2026-07)."
+   ],
    "_derived": {
     "year": 2024,
     "days_since_sale": 957,
@@ -8143,6 +8591,8 @@
     "ath_usd": 2.62,
     "ath_roi_x": 1.12931,
     "price_points": 552,
+    "fdv_at_sale_usd": 232000000,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
    }
@@ -8281,6 +8731,11 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "low",
+   "sale_price_kind": "curve_floor",
+   "data_notes": [
+    "The $1.06 sale price comes only from CoinCarp; the token never traded near it on tracked venues (CoinGecko ATH $0.52). The 1% public bucket conflicts with the 5M (5%) LFG launch pool, which may sit in the liquidity bucket.",
+    "Governance type not determined from a primary source."
+   ],
    "_derived": {
     "year": 2024,
     "days_since_sale": 961,
@@ -8293,6 +8748,8 @@
     "ath_usd": 0.509158,
     "ath_roi_x": 0.480338,
     "price_points": 945,
+    "fdv_at_sale_usd": null,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "governance_type"
@@ -8335,7 +8792,7 @@
    "raise_target_usd": null,
    "raise_amount_usd": 500000,
    "sale_price_usd": 0.04,
-   "fdv_at_sale_usd": null,
+   "fdv_at_sale_usd": 40000000,
    "tokens_sold": 12500000,
    "total_supply": 1000000000,
    "tokenomics": [
@@ -8430,6 +8887,10 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "data_notes": [
+    "FDV at sale = $0.04 × 1B supply. @GAM3Sgg_ was not found on X. The price series has gaps and a 6x one-day drop on 2026-07-14 after a gap."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2024,
     "days_since_sale": 967,
@@ -8442,6 +8903,8 @@
     "ath_usd": 0.24593,
     "ath_roi_x": 6.14825,
     "price_points": 668,
+    "fdv_at_sale_usd": 40000000,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "sale_start"
@@ -8563,6 +9026,18 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "sale_price_kind": "curve_floor",
+   "sale_price_alt": [
+    {
+     "kind": "curve_floor",
+     "usd": 0.85,
+     "note": "price-curve ceiling of the LFG launch pool"
+    }
+   ],
+   "data_notes": [
+    "Sold through a Jupiter LFG launch pool on a price curve from $0.30 to $0.85 with 50M ZEUS available; $0.30 is the floor, so ROI is measured against the floor price. The $27.5M raise is not confirmed by a primary source.",
+    "Governance type not determined from a primary source."
+   ],
    "_derived": {
     "year": 2024,
     "days_since_sale": 972,
@@ -8575,6 +9050,8 @@
     "ath_usd": 0.96668,
     "ath_roi_x": 3.22227,
     "price_points": 928,
+    "fdv_at_sale_usd": null,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "governance_type"
@@ -8607,7 +9084,7 @@
    "launchpad": "DAO Maker",
    "launchpad_url": "https://daomaker.com/company/patex",
    "sale_type": "fixed price",
-   "sale_start": null,
+   "sale_start": "2024-02-28",
    "sale_end": "2024-03-04",
    "tge_date": "2024-03-12",
    "raise_target_usd": null,
@@ -8691,10 +9168,15 @@
     "https://pad.chaingpt.org/blog/post/patex-ido-coming-to-chaingpt-pad-latin-americas-blockchain-powerhouse-gets-ready-to-launch",
     "https://blog.binstarter.io/patex-private-sales/",
     "https://www.kucoin.com/blog/kucoin-ama-with-patex-patex-a-unified-approach-to-regulation-in-the-latam-region",
-    "https://coinmarketcap.com/currencies/patex/"
+    "https://coinmarketcap.com/currencies/patex/",
+    "https://daomaker.com/company/patex"
    ],
    "last_verified": "2026-12-02",
    "confidence": "low",
+   "data_notes": [
+    "Website, X handle, chain and contract were not found in a primary source; no price feed."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2024,
     "days_since_sale": 1003,
@@ -8707,12 +9189,13 @@
     "ath_usd": null,
     "ath_roi_x": null,
     "price_points": 0,
-    "completeness": 0.85,
+    "fdv_at_sale_usd": 7600000,
+    "supply_changed": false,
+    "completeness": 0.89,
     "missing": [
      "website",
      "x_handle",
-     "chain",
-     "sale_start"
+     "chain"
     ]
    }
   },
@@ -8748,7 +9231,7 @@
    "raise_target_usd": 2000000,
    "raise_amount_usd": 8310000,
    "sale_price_usd": 0.222,
-   "fdv_at_sale_usd": null,
+   "fdv_at_sale_usd": 222000000,
    "tokens_sold": null,
    "total_supply": 1000000000,
    "tokenomics": [
@@ -8806,6 +9289,18 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "lbp_average",
+   "sale_price_alt": [
+    {
+     "kind": "fixed",
+     "usd": 0.247,
+     "note": "LBP starting price"
+    }
+   ],
+   "tokens_offered": 40000000,
+   "data_notes": [
+    "Official: LBP started with 40M SHU, raised 8.31M USDC from 1,996 participants at an average 0.222 USDC; tokens actually sold are not stated. FDV = average price × 1B supply."
+   ],
    "_derived": {
     "year": 2024,
     "days_since_sale": 1011,
@@ -8818,6 +9313,8 @@
     "ath_usd": 0.364967,
     "ath_roi_x": 1.644,
     "price_points": 797,
+    "fdv_at_sale_usd": 222000000,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "tge_date"
@@ -8860,7 +9357,7 @@
    "sale_price_usd": 0.4032,
    "fdv_at_sale_usd": null,
    "tokens_sold": 250000000,
-   "total_supply": 10000000000,
+   "total_supply": 6861485487,
    "tokenomics": [
     {
      "bucket": "Community airdrops (\"Jupuary\", 4 rounds)",
@@ -8914,10 +9411,16 @@
     "https://discuss.jup.ag/t/retrospective-2-lfg/22111",
     "http://meow.bio/jup-1.html",
     "https://docs.jup.ag/user-docs/more/jup-token/tokenomics",
-    "https://www.coingecko.com/learn/what-is-jupiter-crypto-solana"
+    "https://www.coingecko.com/learn/what-is-jupiter-crypto-solana",
+    "https://api.coingecko.com/api/v3/coins/jupiter-exchange-solana"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "supply_at_sale": 10000000000,
+   "sale_price_kind": "curve_floor",
+   "data_notes": [
+    "JUP was sold through a single-sided DLMM launch pool with prices from $0.4032 to $0.6987; $0.4032 is the floor. Total supply was cut from 10B to ~6.86B by community vote. No primary source states the USDC total taken in by the pool."
+   ],
    "_derived": {
     "year": 2024,
     "days_since_sale": 1036,
@@ -8930,6 +9433,8 @@
     "ath_usd": 1.7415,
     "ath_roi_x": 4.3192,
     "price_points": 1037,
+    "fdv_at_sale_usd": null,
+    "supply_changed": true,
     "completeness": 0.96,
     "missing": [
      "raise_amount_usd"
@@ -8978,7 +9483,7 @@
    "sale_price_usd": 0.1,
    "fdv_at_sale_usd": 10000000,
    "tokens_sold": 1000000,
-   "total_supply": 100000000,
+   "total_supply": 39720896,
    "tokenomics": [
     {
      "bucket": "Ecosystem rewards",
@@ -9062,10 +9567,16 @@
     "https://dropstab.com/coins/spartadex/vesting",
     "https://web.archive.org/web/2025/https://spartadex.medium.com/the-troy-event-the-transition-to-sparta-3-0-bc04f9db49c8",
     "https://forum.arbitrum.foundation/t/spartadex-ltipp-application-final/21997",
-    "https://forum.arbitrum.foundation/t/spartadex-final-stip-round-1/16709"
+    "https://forum.arbitrum.foundation/t/spartadex-final-stip-round-1/16709",
+    "https://api.coingecko.com/api/v3/coins/spartadex"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "data_notes": [
+    "The SPARTA contract 0x11f98…ce9a8 trades on Arbitrum (GeckoTerminal SPARTA/USDC pool); CoinGecko labels the same address as Linea. In Aug 2024 the Troy Event burned 60.25M unvested tokens, leaving ~37.85M. The price series has long gaps (2025-02 to 2025-06, 2025-08 to 2026-07) from thin trading. The $0.10 IDO price comes from aggregators."
+   ],
+   "supply_at_sale": 100000000,
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2023,
     "days_since_sale": 1242,
@@ -9078,6 +9589,8 @@
     "ath_usd": 1.24,
     "ath_roi_x": 12.4,
     "price_points": 499,
+    "fdv_at_sale_usd": 10000000,
+    "supply_changed": true,
     "completeness": 0.96,
     "missing": [
      "sale_start"
@@ -9199,6 +9712,8 @@
     "ath_usd": 7.74,
     "ath_roi_x": null,
     "price_points": 1160,
+    "fdv_at_sale_usd": null,
+    "supply_changed": false,
     "completeness": 0.93,
     "missing": [
      "tge_date",
@@ -9332,6 +9847,10 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "data_notes": [
+    "The docs describe a DAO Governance section with CGPTvp voting power from staking and a 9% DAO bucket (54-month vesting); whether token voting controls the treasury is unconfirmed."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2023,
     "days_since_sale": 1334,
@@ -9344,6 +9863,8 @@
     "ath_usd": 0.523262,
     "ath_roi_x": 65.4077,
     "price_points": 1177,
+    "fdv_at_sale_usd": 8000000,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "sale_start"
@@ -9461,6 +9982,10 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "low",
+   "data_notes": [
+    "Price data stops on 2025-02-20 and the token is no longer listed on CoinGecko; status left as unknown."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2023,
     "days_since_sale": 1387,
@@ -9473,6 +9998,8 @@
     "ath_usd": 0.233965,
     "ath_roi_x": 2.92456,
     "price_points": 646,
+    "fdv_at_sale_usd": null,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "sale_start"
@@ -9580,7 +10107,7 @@
    "treasury_controlled_by_dao": false,
    "coingecko_id": "camelot-token",
    "contract_address": "0x3d9907f9a368ad0a51be60f7da3b97cf940982d8",
-   "current_status": "active",
+   "current_status": "merged",
    "timeline": [
     {
      "date": "2022-11-29",
@@ -9591,6 +10118,11 @@
      "date": "2022-12-05",
      "event": "Public sale ends, ~US$3.8M raised",
      "source_url": "https://vorpaxis.substack.com/p/a-look-into-camelot"
+    },
+    {
+     "date": "2026-09-22",
+     "event": "Camelot and Cypher merge under the Frontier brand, moving to Uniswap v4 infrastructure",
+     "source_url": "https://www.kucoin.com/news/flash/camelot-and-cypher-merge-as-frontier-shift-to-uniswap-v4-infrastructure"
     }
    ],
    "sources": [
@@ -9600,10 +10132,15 @@
     "https://vorpaxis.substack.com/p/a-look-into-camelot",
     "https://www.coingecko.com/en/coins/camelot-token",
     "https://naut.so/projects/camelot",
-    "https://forum.arbitrum.foundation/t/camelot-final-stip-round-1/17200"
+    "https://forum.arbitrum.foundation/t/camelot-final-stip-round-1/17200",
+    "https://www.kucoin.com/news/flash/camelot-and-cypher-merge-as-frontier-shift-to-uniswap-v4-infrastructure"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "data_notes": [
+    "Camelot merged with Cypher into Frontier in September 2026 (@camelotdex now points to @FrontierLaunch). The price series has a 21-day gap from 2026-09-21 around the migration."
+   ],
+   "sale_price_kind": "derived",
    "_derived": {
     "year": 2022,
     "days_since_sale": 1458,
@@ -9616,6 +10153,8 @@
     "ath_usd": 4119.75,
     "ath_roi_x": 16.2061,
     "price_points": 1304,
+    "fdv_at_sale_usd": 25400000,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "tge_date"
@@ -9725,6 +10264,10 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "low",
+   "data_notes": [
+    "Sale figures come only from ICO Drops; no official site, chain, contract or price feed was found."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2022,
     "days_since_sale": 1687,
@@ -9737,6 +10280,8 @@
     "ath_usd": null,
     "ath_roi_x": null,
     "price_points": 0,
+    "fdv_at_sale_usd": 20000000,
+    "supply_changed": false,
     "completeness": 0.85,
     "missing": [
      "website",
@@ -9876,10 +10421,15 @@
     "https://dropstab.com/coins/rss3/fundraising",
     "https://www.chaincatcher.com/article/2070129",
     "https://thenewstack.io/rss3-syndication-feeds-web3/",
-    "https://www.coingecko.com/en/coins/rss3"
+    "https://www.coingecko.com/en/coins/rss3",
+    "https://app.fjordfoundry.com/token-sales/0x02b67e19eec23c4ef40f95735aa522f63c254cd8"
    ],
    "last_verified": "2026-12-02",
    "confidence": "high",
+   "sale_price_kind": "lbp_average",
+   "data_notes": [
+    "LBP ran 2022-02-12 to 2022-02-15 14:00 UTC (Fjord); $13,427,394 raised for 37,760,163 RSS3 = $0.356 average. The recorded TGE (2022-02-14) is before the LBP close because tokens bought in the LBP were tradable during it."
+   ],
    "_derived": {
     "year": 2022,
     "days_since_sale": 1751,
@@ -9892,130 +10442,10 @@
     "ath_usd": 0.579528,
     "ath_roi_x": 1.6098,
     "price_points": 1587,
+    "fdv_at_sale_usd": 360000000,
+    "supply_changed": false,
     "completeness": 1,
     "missing": []
-   }
-  },
-  {
-   "slug": "kingdomx",
-   "name": "KingdomX",
-   "token_symbol": "KT",
-   "summary_pt": "KingdomX é um jogo metaverso medieval GameFi na BNB Chain. Fez venda pública na DAO Maker no início de 2022, a US$ 0,012 por KT (FDV de US$ 12 milhões). O token perdeu praticamente todo o valor, típico dos projetos GameFi da época.",
-   "summary_en": "KingdomX is a medieval metaverse GameFi game on BNB Chain. It held a DAO Maker public sale in early 2022 at $0.012 per KT ($12M FDV). The token lost virtually all its value, typical of GameFi projects of that era.",
-   "category": "gaming",
-   "website": "https://kingdomx.co",
-   "x_handle": "KingdomXGame",
-   "founders": [
-    {
-     "name": "Wilson (surname not disclosed)",
-     "role": "COO (public spokesperson; founders not publicly named)",
-     "x_or_linkedin": null
-    }
-   ],
-   "chain": "BNB Chain",
-   "token_chains": [
-    "BNB Chain"
-   ],
-   "launchpad": "DAO Maker",
-   "launchpad_url": "https://daomaker.com/company/kingdomx",
-   "sale_type": "fixed price",
-   "sale_start": null,
-   "sale_end": "2022-02",
-   "tge_date": "2022-02-09",
-   "raise_target_usd": null,
-   "raise_amount_usd": 260400,
-   "sale_price_usd": 0.012,
-   "fdv_at_sale_usd": 12000000,
-   "tokens_sold": 21700000,
-   "total_supply": 1000000000,
-   "tokenomics": [
-    {
-     "bucket": "Staking Reward",
-     "pct": 25,
-     "vesting": "Vesting for 5 years based on community voting"
-    },
-    {
-     "bucket": "Private Sale",
-     "pct": 21,
-     "vesting": "25% unlocked 14 days after TGE, then every 90 days for 12 months"
-    },
-    {
-     "bucket": "Play to Earn",
-     "pct": 21,
-     "vesting": "Not specified"
-    },
-    {
-     "bucket": "Team & Advisor",
-     "pct": 14,
-     "vesting": "6-month cliff, then 18 months vesting"
-    },
-    {
-     "bucket": "Ecosystem Fund",
-     "pct": 8,
-     "vesting": "6-month cliff, then 24 months vesting"
-    },
-    {
-     "bucket": "Liquidity & Marketing",
-     "pct": 5,
-     "vesting": "20% at day 0, 3-month cliff, then 20 months vesting"
-    },
-    {
-     "bucket": "Seed",
-     "pct": 4,
-     "vesting": "15% unlocked 14 days after TGE, then every 90 days for 12 months"
-    },
-    {
-     "bucket": "IGO / IEO (DAO Maker, Huobi, Gate.io)",
-     "pct": 1,
-     "vesting": "33% at TGE, 3-month cliff, then 6 months vesting"
-    },
-    {
-     "bucket": "Airdrop",
-     "pct": 1,
-     "vesting": "Not specified"
-    }
-   ],
-   "vesting_summary": "Public IGO (DAO Maker): 33% at TGE, 3-month cliff, then 6 months vesting. Private sale 25% at TGE+14 days then quarterly for 12 months; team and advisors 6-month cliff + 18 months; staking rewards over 5 years. Allocation as published by the project on HTX (Feb 2022); replaces earlier partial list from ICO Drops.",
-   "governance_type": "foundation",
-   "governance_notes": "Company-led.",
-   "dao_url": null,
-   "treasury_controlled_by_dao": false,
-   "coingecko_id": "kingdomx",
-   "contract_address": "0x52da44b5e584f730005dac8d2d2acbdee44d4ba3",
-   "current_status": "active",
-   "timeline": [
-    {
-     "date": "2022-02-09",
-     "event": "TGE after DAO Maker public sale",
-     "source_url": "https://icodrops.com/kingdomx/"
-    }
-   ],
-   "sources": [
-    "https://icodrops.com/kingdomx/",
-    "https://daomaker.com/company/kingdomx",
-    "https://www.coingecko.com/en/coins/kingdomx",
-    "https://www.htx.com/support/104898392219274/",
-    "https://www.coincarp.com/currencies/kingdomx/project-info/",
-    "https://synapsenetwork.medium.com/kingdomx-ama-summary-761339e140a1"
-   ],
-   "last_verified": "2026-12-02",
-   "confidence": "low",
-   "_derived": {
-    "year": 2022,
-    "days_since_sale": 1765,
-    "chain_main": "BNB Chain",
-    "launchpad_main": "DAO Maker",
-    "has_prices": true,
-    "current_price_usd": 0.000005073801307701388,
-    "price_as_of": "2026-11-25",
-    "roi_x": 0.000422817,
-    "ath_usd": 0.05734242308807674,
-    "ath_roi_x": 4.77854,
-    "price_points": 835,
-    "completeness": 0.96,
-    "missing": [
-     "sale_start"
-    ]
    }
   },
   {
@@ -10048,9 +10478,9 @@
    "tge_date": null,
    "raise_target_usd": null,
    "raise_amount_usd": 5520000,
-   "sale_price_usd": 2.208,
-   "fdv_at_sale_usd": null,
-   "tokens_sold": 2500000,
+   "sale_price_usd": 5.29,
+   "fdv_at_sale_usd": 514000000,
+   "tokens_sold": null,
    "total_supply": 65902270,
    "tokenomics": [
     {
@@ -10140,10 +10570,26 @@
     "https://icodrops.com/minterest/",
     "https://minterest.com/blog/minterest-is-moving-forward/",
     "https://www.coingecko.com/en/coins/minterest",
-    "https://docs.minterest.com/minterest-faq/updated-tokenomics-april-2024.md"
+    "https://docs.minterest.com/minterest-faq/updated-tokenomics-april-2024.md",
+    "https://minterest.com/blog/minterest-allocation-event-concluded/",
+    "https://api.coingecko.com/api/v3/coins/minterest"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "sale_price_kind": "lbp_average",
+   "sale_price_alt": [
+    {
+     "kind": "fixed",
+     "usd": 3.21,
+     "note": "Community allocation event (CAE) participants received MNT at the lowest average price of $3.21"
+    }
+   ],
+   "tokens_offered": 2500000,
+   "supply_at_sale": 100000000,
+   "data_notes": [
+    "Sold as MNT in the Feb 2022 LBP (2.5M MNT pool = 2.5% of a 100M supply); CoinGecko now lists the token as MINTY with a 65.9M max supply. The earlier $2.208 sale price (raise divided by pool size) was not a project figure and was replaced by the official LBP average of $5.29.",
+    "No free price history: CoinGecko and DefiLlama return no prices for this token, so there is no chart or ROI."
+   ],
    "_derived": {
     "year": 2022,
     "days_since_sale": 1756,
@@ -10156,6 +10602,8 @@
     "ath_usd": null,
     "ath_roi_x": null,
     "price_points": 0,
+    "fdv_at_sale_usd": 514000000,
+    "supply_changed": true,
     "completeness": 0.96,
     "missing": [
      "tge_date"
@@ -10223,7 +10671,7 @@
    "sale_price_usd": null,
    "fdv_at_sale_usd": null,
    "tokens_sold": null,
-   "total_supply": null,
+   "total_supply": 16899186900,
    "tokenomics": [
     {
      "bucket": "Contributors to the Juicebox raise (pro rata to ETH contributed)",
@@ -10233,7 +10681,7 @@
    ],
    "vesting_summary": "JUSTICE was issued during the Feb 2022 Juicebox raise pro rata to ETH contributed; none was reserved for founders and no more can be minted (official site). No vesting schedule documented.",
    "governance_type": "hybrid",
-   "governance_notes": "Funds held by the DAO and used to bid on the Pak x Assange NFT; JUSTICE described as governance token. Exact governance stack (Snapshot/multisig) not verified in sources reviewed. Raise counted in ETH (17,422 ETH); USD is the press-reported value at close.",
+   "governance_notes": "JUSTICE holders vote on Snapshot after forum discussion; the treasury is a Safe (assangedao.eth, 0x7BE99ca4E6893ef57cf349ab56307628100feA00). Funds raised were used for the winning bid on the Pak x Assange \"Clock\" NFT and went to the Wau Holland Foundation for Julian Assange's defence.",
    "dao_url": "https://old.juicebox.money/p/assangedao",
    "treasury_controlled_by_dao": true,
    "coingecko_id": "assangedao",
@@ -10249,6 +10697,11 @@
      "date": "2022-02-09",
      "event": "Fundraise concludes with 17,422 ETH from ~10,000 contributors",
      "source_url": "https://cryptopotato.com/assangedao-concludes-fundraise-after-securing-17422-eth-54-million/"
+    },
+    {
+     "date": "2022-02-09",
+     "event": "Wins the Pak x Assange \"Clock\" NFT auction with a 16,593 ETH bid (~$52.85M)",
+     "source_url": "https://assangedao.org/"
     }
    ],
    "sources": [
@@ -10257,10 +10710,14 @@
     "https://blockworks.com/news/assangedao-raises-55m-in-six-days-to-help-liberate-wikileaks-founder",
     "https://assangedao.org/",
     "https://news.artnet.com/market/pak-julian-assange-nft-54-million-2070993",
-    "https://assangedao.substack.com/p/assangedao-and-pak-nft-auction"
+    "https://assangedao.substack.com/p/assangedao-and-pak-nft-auction",
+    "https://etherscan.io/token/0x59d1e836f7b7210a978b25a855085cc46fd090b5"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "data_notes": [
+    "Raise of ~$54M is the 17,422 ETH collected (press); the official site gives 16,593 ETH (~$52.85M) as the winning Clock bid. Issuance was 1,000,000 JUSTICE per ETH, so there is no USD sale price. Current supply 16,899,186,900 JUSTICE (on-chain totalSupply, 2026-12-02). The thin market produces isolated price spikes."
+   ],
    "_derived": {
     "year": 2022,
     "days_since_sale": 1757,
@@ -10273,12 +10730,140 @@
     "ath_usd": 0.0021145971594112418,
     "ath_roi_x": null,
     "price_points": 1545,
-    "completeness": 0.89,
+    "fdv_at_sale_usd": null,
+    "supply_changed": false,
+    "completeness": 0.93,
     "missing": [
      "tge_date",
-     "sale_price_usd",
-     "total_supply"
+     "sale_price_usd"
     ]
+   }
+  },
+  {
+   "slug": "kingdomx",
+   "name": "KingdomX",
+   "token_symbol": "KT",
+   "summary_pt": "KingdomX é um jogo metaverso medieval GameFi na BNB Chain. Fez venda pública na DAO Maker no início de 2022, a US$ 0,012 por KT (FDV de US$ 12 milhões). O token perdeu praticamente todo o valor, típico dos projetos GameFi da época.",
+   "summary_en": "KingdomX is a medieval metaverse GameFi game on BNB Chain. It held a DAO Maker public sale in early 2022 at $0.012 per KT ($12M FDV). The token lost virtually all its value, typical of GameFi projects of that era.",
+   "category": "gaming",
+   "website": "https://kingdomx.co",
+   "x_handle": "KingdomXGame",
+   "founders": [
+    {
+     "name": "Wilson (surname not disclosed)",
+     "role": "COO (public spokesperson; founders not publicly named)",
+     "x_or_linkedin": null
+    }
+   ],
+   "chain": "BNB Chain",
+   "token_chains": [
+    "BNB Chain"
+   ],
+   "launchpad": "DAO Maker",
+   "launchpad_url": "https://daomaker.com/company/kingdomx",
+   "sale_type": "fixed price",
+   "sale_start": "2022-02-02",
+   "sale_end": "2022-02-06",
+   "tge_date": "2022-02-09",
+   "raise_target_usd": null,
+   "raise_amount_usd": 150000,
+   "sale_price_usd": 0.012,
+   "fdv_at_sale_usd": 12000000,
+   "tokens_sold": 12500000,
+   "total_supply": 1000000000,
+   "tokenomics": [
+    {
+     "bucket": "Staking Reward",
+     "pct": 25,
+     "vesting": "Vesting for 5 years based on community voting"
+    },
+    {
+     "bucket": "Private Sale",
+     "pct": 21,
+     "vesting": "25% unlocked 14 days after TGE, then every 90 days for 12 months"
+    },
+    {
+     "bucket": "Play to Earn",
+     "pct": 21,
+     "vesting": "Not specified"
+    },
+    {
+     "bucket": "Team & Advisor",
+     "pct": 14,
+     "vesting": "6-month cliff, then 18 months vesting"
+    },
+    {
+     "bucket": "Ecosystem Fund",
+     "pct": 8,
+     "vesting": "6-month cliff, then 24 months vesting"
+    },
+    {
+     "bucket": "Liquidity & Marketing",
+     "pct": 5,
+     "vesting": "20% at day 0, 3-month cliff, then 20 months vesting"
+    },
+    {
+     "bucket": "Seed",
+     "pct": 4,
+     "vesting": "15% unlocked 14 days after TGE, then every 90 days for 12 months"
+    },
+    {
+     "bucket": "IGO / IEO (DAO Maker, Huobi, Gate.io)",
+     "pct": 1,
+     "vesting": "33% at TGE, 3-month cliff, then 6 months vesting"
+    },
+    {
+     "bucket": "Airdrop",
+     "pct": 1,
+     "vesting": "Not specified"
+    }
+   ],
+   "vesting_summary": "Public IGO (DAO Maker): 33% at TGE, 3-month cliff, then 6 months vesting. Private sale 25% at TGE+14 days then quarterly for 12 months; team and advisors 6-month cliff + 18 months; staking rewards over 5 years. Allocation as published by the project on HTX (Feb 2022); replaces earlier partial list from ICO Drops.",
+   "governance_type": "foundation",
+   "governance_notes": "Company-led.",
+   "dao_url": null,
+   "treasury_controlled_by_dao": false,
+   "coingecko_id": "kingdomx",
+   "contract_address": "0x52da44b5e584f730005dac8d2d2acbdee44d4ba3",
+   "current_status": "active",
+   "timeline": [
+    {
+     "date": "2022-02-09",
+     "event": "TGE after DAO Maker public sale",
+     "source_url": "https://icodrops.com/kingdomx/"
+    }
+   ],
+   "sources": [
+    "https://icodrops.com/kingdomx/",
+    "https://daomaker.com/company/kingdomx",
+    "https://www.coingecko.com/en/coins/kingdomx",
+    "https://www.htx.com/support/104898392219274/",
+    "https://www.coincarp.com/currencies/kingdomx/project-info/",
+    "https://synapsenetwork.medium.com/kingdomx-ama-summary-761339e140a1",
+    "https://medium.com/@kingdomxgame/announcing-sho-on-dao-maker-and-igo-on-gamestarter-f7e4398cce3d"
+   ],
+   "last_verified": "2026-12-02",
+   "confidence": "low",
+   "data_notes": [
+    "Official allocation: 12.5M KT at $0.012 across DAO Maker ($115K + $5K community round, merit round Feb 2-4, 2022) and Gamestarter ($30K, IGO Feb 5-6, 2022). The price series has gaps of 384 and 323 days."
+   ],
+   "sale_price_kind": "fixed",
+   "_derived": {
+    "year": 2022,
+    "days_since_sale": 1760,
+    "chain_main": "BNB Chain",
+    "launchpad_main": "DAO Maker",
+    "has_prices": true,
+    "current_price_usd": 0.000005073801307701388,
+    "price_as_of": "2026-11-25",
+    "roi_x": 0.000422817,
+    "ath_usd": 0.05734242308807674,
+    "ath_roi_x": 4.77854,
+    "price_points": 835,
+    "fdv_at_sale_usd": 12000000,
+    "supply_changed": false,
+    "completeness": 1,
+    "missing": []
    }
   },
   {
@@ -10293,7 +10878,7 @@
    "founders": [
     {
      "name": "Ado (single name)",
-     "role": "Founder (pseudonymous; leads business and marketing)",
+     "role": "Marketing & Partnership (core team; no founder title on the team page)",
      "x_or_linkedin": null
     },
     {
@@ -10337,7 +10922,7 @@
     {
      "bucket": "Team",
      "pct": 20,
-     "vesting": null
+     "vesting": "6-month lock-up, then 36 months vesting"
     },
     {
      "bucket": "Seed round",
@@ -10372,7 +10957,7 @@
     {
      "bucket": "Advisory",
      "pct": 1.5,
-     "vesting": null
+     "vesting": "6-month lock-up, then 36 months vesting"
     }
    ],
    "vesting_summary": "IDO: 25% at TGE, 3 months vesting.",
@@ -10400,10 +10985,16 @@
     "https://polkastarter.com/projects/galaxy-fight-club",
     "https://www.coingecko.com/en/coins/galaxy-fight-club",
     "https://whitepaper.galaxyfightclub.com/team",
-    "https://galaxyfightclub.medium.com/galaxy-fight-club-raises-7m-to-build-the-first-cross-ip-pvp-game-for-the-nft-metaverse-4f10bad2a341"
+    "https://galaxyfightclub.medium.com/galaxy-fight-club-raises-7m-to-build-the-first-cross-ip-pvp-game-for-the-nft-metaverse-4f10bad2a341",
+    "https://whitepaper.galaxyfightclub.com/economy/usdgcoin/tokenomics",
+    "https://whitepaper.galaxyfightclub.com/team"
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "data_notes": [
+    "The whitepaper lists 6,000,000 GCOIN offered in the public sale at $0.50; the record (4M, $2M) may cover the Polkastarter round only. The price series has gaps of 40, 344 and 323 days."
+   ],
+   "sale_price_kind": "fixed",
    "_derived": {
     "year": 2022,
     "days_since_sale": 1790,
@@ -10416,6 +11007,8 @@
     "ath_usd": 2.117777156204092,
     "ath_roi_x": 4.23555,
     "price_points": 835,
+    "fdv_at_sale_usd": 75000000,
+    "supply_changed": false,
     "completeness": 0.96,
     "missing": [
      "sale_start"
@@ -10433,12 +11026,12 @@
    "x_handle": "OfficialMoonDAO",
    "founders": [
     {
-     "name": "Pablo (first name as cited)",
+     "name": "Pablo Moncada-Larrotiz",
      "role": "Co-founder",
      "x_or_linkedin": null
     },
     {
-     "name": "Kori (first name as cited)",
+     "name": "Kori Rogers",
      "role": "Co-founder",
      "x_or_linkedin": null
     }
@@ -10450,11 +11043,11 @@
    "launchpad": "Juicebox",
    "launchpad_url": "https://docs.juicebox.money/blog/moondao-config/",
    "sale_type": "Juicebox funding cycle (1 ETH = 1,000,000 MOONEY: 50% to contributor, 50% reserved)",
-   "sale_start": "2021-12",
-   "sale_end": null,
+   "sale_start": "2021-12-17",
+   "sale_end": "2022-01",
    "tge_date": null,
    "raise_target_usd": null,
-   "raise_amount_usd": 8300000,
+   "raise_amount_usd": 8100000,
    "sale_price_usd": null,
    "fdv_at_sale_usd": null,
    "tokens_sold": null,
@@ -10492,9 +11085,12 @@
    ],
    "last_verified": "2026-12-02",
    "confidence": "medium",
+   "data_notes": [
+    "Juicebox: over 2,600 ETH (~$8.1M) raised by the end of January 2022; the project was created on December 17, 2021."
+   ],
    "_derived": {
     "year": 2021,
-    "days_since_sale": 1827,
+    "days_since_sale": 1796,
     "chain_main": "Ethereum",
     "launchpad_main": "Juicebox",
     "has_prices": true,
@@ -10504,6 +11100,8 @@
     "ath_usd": 0.08540462923425628,
     "ath_roi_x": null,
     "price_points": 1597,
+    "fdv_at_sale_usd": null,
+    "supply_changed": false,
     "completeness": 0.89,
     "missing": [
      "tge_date",

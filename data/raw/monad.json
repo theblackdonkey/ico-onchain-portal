@@ -24,7 +24,7 @@
    "x_or_linkedin": null
   }
  ],
- "chain": "Coinbase (USDC, custodial platform; tokens distributed on Monad)",
+ "chain": "Monad",
  "token_chains": [
   "Monad"
  ],
@@ -110,7 +110,12 @@
   "https://www.coindesk.com/tech/2025/11/24/monad-blockchain-goes-live-with-100b-token-supply-and-airdrop",
   "https://api.coingecko.com/api/v3/coins/monad"
  ],
- "last_verified": "2026-12-01",
+ "last_verified": "2026-12-02",
  "confidence": "high",
- "_collector": "curated"
+ "_collector": "curated",
+ "sale_chain": "Coinbase Token Sales (custodial USDC platform)",
+ "data_notes": [
+  "Tokenomics buckets sum to 99.95% because of rounding in the official breakdown."
+ ],
+ "sale_price_kind": "fixed"
 }

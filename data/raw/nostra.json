@@ -35,8 +35,8 @@
  "tge_date": "2024-06-17",
  "raise_target_usd": null,
  "raise_amount_usd": 974800,
- "sale_price_usd": 0.21765,
- "fdv_at_sale_usd": 21010000,
+ "sale_price_usd": 0.1788,
+ "fdv_at_sale_usd": 21765000,
  "tokens_sold": 5452944,
  "total_supply": 100000000,
  "tokenomics": [
@@ -103,8 +103,21 @@
   "https://tracxn.com/d/companies/nostra/__YZdPp0MmwDu2cCnAlm61L6wWTxHnXmKbdoUsq6WGwbo",
   "https://linkedin.com/in/davidgarai",
   "https://linkedin.com/in/mijovic88",
-  "http://www.rootdata.com/projects/detail/Nostra?k=MzExMA%3D%3D"
+  "http://www.rootdata.com/projects/detail/Nostra?k=MzExMA%3D%3D",
+  "https://app.fjordfoundry.com/token-sales/0xe9C6FACC1205565d0625407EB55d0236B411730d"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "sale_price_kind": "lbp_average",
+ "sale_price_alt": [
+  {
+   "kind": "lbp_close",
+   "usd": 0.21765,
+   "note": "LBP closing price (Fjord lastPrice)"
+  }
+ ],
+ "supply_at_sale": 100000000,
+ "data_notes": [
+  "Sale price is the LBP average ($974,796 raised / 5,452,944 NSTR); FDV at sale uses the LBP closing price of $0.21765. The public LBP tokens came out of the Treasury bucket, so there is no separate public-sale bucket. The price series starts 2024-06-14, three days before the recorded TGE."
+ ]
 }

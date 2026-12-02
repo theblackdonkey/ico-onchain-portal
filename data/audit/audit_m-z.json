@@ -1,0 +1,1310 @@
+[
+ {
+  "slug": "megaeth",
+  "field": "chain",
+  "current_value": "Ethereum",
+  "verified_value": "MegaETH (token contract); sale settled on Ethereum via Sonar",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://api.coingecko.com/api/v3/coins/megaeth",
+  "note": "contract_address 0x28b7...1c29861 is listed by CoinGecko on the MegaETH chain, not Ethereum mainnet; GeckoTerminal eth lookup 404. Chain/contract pairing should say MegaETH."
+ },
+ {
+  "slug": "megaeth",
+  "field": "founders",
+  "current_value": "Lei Yang (CTO), Shuyao Kong (CBO)",
+  "verified_value": "Yilong Li (Co-founder & CEO), Lei Yang (CTO), Shuyao Kong (CBO)",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://megaeth-co.gitbook.io/mega-docs/introduction/megalabs",
+  "note": "CEO and co-founder Yilong Li missing from founders list (MegaLabs docs)."
+ },
+ {
+  "slug": "megaeth",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "minterest",
+  "field": "sale_price_usd",
+  "current_value": 2.208,
+  "verified_value": null,
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://minterest.com/blog/minterest-allocation-event-concluded/",
+  "note": "2.208 = raise/2.5M pool size (ICO Drops figure), not a real price. Official: LBP started at $5.88 and ended at an average price of $5.29 per MNT; CAE participants got lowest average $3.21. Not all 2.5M pool tokens were necessarily sold, so price per token sold is unverifiable; $2.208 is not supported by the project."
+ },
+ {
+  "slug": "minterest",
+  "field": "tokens_sold",
+  "current_value": 2500000,
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "medium",
+  "source_url": "https://minterest.com/blog/minterest-lbp-token-event/",
+  "note": "2,500,000 is the LBP pool size (initial MNT liquidity), not confirmed tokens sold."
+ },
+ {
+  "slug": "minterest",
+  "field": "total_supply",
+  "current_value": 65902270,
+  "verified_value": 100000000,
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://minterest.com/blog/minterest-lbp-token-event/",
+  "note": "At sale the official post states 2,500,000 MNT = 2.5% of total supply (100M). 65,902,270 is CoinGecko's current max supply (post-change). Record should state which; FDV at sale per official = $514M."
+ },
+ {
+  "slug": "minterest",
+  "field": "fdv_at_sale_usd",
+  "current_value": null,
+  "verified_value": 514000000,
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://minterest.com/blog/minterest-post-lbp-announcement/",
+  "note": "Official press release (14 Feb 2022): 'fully diluted valuation stands at $514M' after the LBP."
+ },
+ {
+  "slug": "minterest",
+  "field": "token_symbol",
+  "current_value": "MINTY",
+  "verified_value": "MNT (at sale), MINTY (current)",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://minterest.com/blog/minterest-lbp-token-event/",
+  "note": "Token was MNT at the 2022 LBP; CoinGecko now lists MINTY. Mention former ticker."
+ },
+ {
+  "slug": "minterest",
+  "field": "tge_date",
+  "current_value": null,
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://minterest.com/blog/minterest-allocation-event-concluded/",
+  "note": "Planned 'end of Q1 2022' on Moonbeam, later moved to Ethereum first; exact date not confirmed."
+ },
+ {
+  "slug": "minterest",
+  "field": "price_series",
+  "current_value": "empty",
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "medium",
+  "source_url": "https://api.coingecko.com/api/v3/coins/minterest",
+  "note": "data/prices/minterest.json is empty; CoinGecko has no current price for minterest. Portal chart will be blank."
+ },
+ {
+  "slug": "minterest",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 7,
+  "high": 1
+ },
+ {
+  "slug": "momentum",
+  "field": "sale_start",
+  "current_value": null,
+  "verified_value": "2025-10-27",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://decrypt.co/343773/momentum-ignites-the-next-wave-of-defi-on-sui-mmt-community-offering-goes-live-on-buidlpad",
+  "note": "Contribution window Oct 27-28, 2025."
+ },
+ {
+  "slug": "momentum",
+  "field": "sale_price_usd",
+  "current_value": 0.3,
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://decrypt.co/343773/momentum-ignites-the-next-wave-of-defi-on-sui-mmt-community-offering-goes-live-on-buidlpad",
+  "note": "Two tiers: Tier 1 at $250M FDV ($0.25), Tier 2 at $350M FDV ($0.35). $0.30/$300M is the blended figure used by Tokenomics.com/ICO Drops; note tiering."
+ },
+ {
+  "slug": "momentum",
+  "field": "governance_type",
+  "current_value": "token_voting",
+  "verified_value": "planned token_voting (ve(3,3) not live)",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": null,
+  "note": "governance_notes state no active vote and ve(3,3) DEX still on testnet; a category like 'foundation' (current) with planned token voting would be more accurate."
+ },
+ {
+  "slug": "momentum",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 3,
+  "high": 0
+ },
+ {
+  "slug": "monad",
+  "field": "chain",
+  "current_value": "Coinbase (USDC, custodial platform; tokens distributed on Monad)",
+  "verified_value": "Monad",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://www.coinbase.com/token-sales/monad",
+  "note": "Field holds prose instead of a chain name; structural."
+ },
+ {
+  "slug": "monad",
+  "field": "tokenomics",
+  "current_value": "sum 99.95%",
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://www.theblock.co/news/business/2025-11-24-monad-token-climbs-after-early-dip-coinbase-sale-buyers-receive-allocations-380246",
+  "note": "Buckets sum to 99.95% (rounding in official breakdown); acceptable but note."
+ },
+ {
+  "slug": "monad",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "moondao",
+  "field": "founders",
+  "current_value": "Pablo (first name as cited); Kori (first name as cited)",
+  "verified_value": "Pablo Moncada-Larrotiz; Kori Rogers",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://docs.juicebox.money/blog/moondao-highlight/",
+  "note": "Full names confirmed by Juicebox official blog."
+ },
+ {
+  "slug": "moondao",
+  "field": "raise_amount_usd",
+  "current_value": 8300000,
+  "verified_value": 8100000,
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://docs.juicebox.money/blog/moondao-highlight/",
+  "note": "Juicebox official: 'over 2,600 ETH (~$8.1 million)' by end of January 2022; $8.3M appears in Hackernoon. Prefer 2,600+ ETH (~$8.1M)."
+ },
+ {
+  "slug": "moondao",
+  "field": "sale_start",
+  "current_value": "2021-12",
+  "verified_value": "2021-12-17",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://docs.juicebox.money/blog/moondao-highlight/",
+  "note": "Juicebox project created December 17, 2021; raise ran to end of January 2022 (sale_end null could be 2022-01)."
+ },
+ {
+  "slug": "moondao",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 3,
+  "high": 0
+ },
+ {
+  "slug": "mori-finance",
+  "field": "coingecko_id",
+  "current_value": null,
+  "verified_value": "mori-finance-2",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://api.coingecko.com/api/v3/coins/mori-finance-2",
+  "note": "CoinGecko coin mori-finance-2 has Solana platform = MoR1whCWjcLiUqAan4GHLRcn8wK4Jktk2DyDryNmeta (exact match)."
+ },
+ {
+  "slug": "mori-finance",
+  "field": "website",
+  "current_value": null,
+  "verified_value": "https://mori.finance/",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://api.coingecko.com/api/v3/coins/mori-finance-2",
+  "note": "Homepage per CoinGecko listing for the matching contract."
+ },
+ {
+  "slug": "mori-finance",
+  "field": "x_handle",
+  "current_value": null,
+  "verified_value": "morifinance_",
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://api.coingecko.com/api/v3/coins/mori-finance-2",
+  "note": "CoinGecko lists twitter morifinance_; not confirmed on an official page."
+ },
+ {
+  "slug": "mori-finance",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 3,
+  "high": 0
+ },
+ {
+  "slug": "mtncapital",
+  "field": "total_supply",
+  "current_value": 12899897,
+  "verified_value": 11000000,
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://www.panews.io/articles/57tggm69",
+  "note": "12,899,897 comes from the later MetaDAO template (77.52%/22.48%). mtnCapital used the earlier launchpad terms: PANews (Mar 20 2025, relaying mtnDAO announcement) says 10M MTN sold plus 1M MTN minted to the treasury for liquidity = 11,000,000; RootData/Solana Compass also state fixed 11,000,000. Note v1.metadao.fi generic T&C text says '+2,000,000 tokens paired in a liquidity pool', so on-chain mint history is the final arbiter; current on-chain supply is 5,490,484 after redemptions (Solana RPC getTokenSupply)."
+ },
+ {
+  "slug": "mtncapital",
+  "field": "tokenomics",
+  "current_value": "Public 77.52% / Liquidity 22.48%",
+  "verified_value": "Public ~90.9% / Treasury-liquidity ~9.1% (if 11M)",
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://www.panews.io/articles/57tggm69",
+  "note": "Buckets copied from the 2025-H2 MetaDAO template and contradict the 10M+1M announcement. 01Resolved shows 77.52/22.48 but that page applies the template to all projects; treat as unverified."
+ },
+ {
+  "slug": "mtncapital",
+  "field": "fdv_at_sale_usd",
+  "current_value": 7429004.24,
+  "verified_value": 6334860,
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://www.panews.io/articles/57tggm69",
+  "note": "With 11,000,000 supply x $0.5758964 = $6,334,860. Depends on supply resolution."
+ },
+ {
+  "slug": "mtncapital",
+  "field": "sale_start/sale_end",
+  "current_value": "2025-04-02 / 2025-04-09",
+  "verified_value": "2025-03-31 / 2025-04-06 (announced); trading 2025-04-09",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://www.panews.io/articles/57tggm69",
+  "note": "Announcement: 7-day uncapped sale Mar 31 to Apr 6, 2025; RootData: concluded April 6, trading live April 9. 01Resolved shows 'ICO date (sale closed)' 2025-04-09. Record's 2025-04-02 start is unsupported."
+ },
+ {
+  "slug": "mtncapital",
+  "field": "price_series",
+  "current_value": "starts 2025-05-07, 19 points to 2025-06-08",
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://www.01resolved.com/mtncapital/overview",
+  "note": "Token traded from 2025-04-09 (LBank listing Apr 15) until redemption Sep 2025; series covers only one month (May 7 to Jun 8, gap May 22-Jun 1). Chart misleading; no coingecko_id."
+ },
+ {
+  "slug": "mtncapital",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 5,
+  "high": 2
+ },
+ {
+  "slug": "nostra",
+  "field": "sale_price_usd",
+  "current_value": 0.21765,
+  "verified_value": 0.1788,
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://app.fjordfoundry.com/token-sales/0xe9C6FACC1205565d0625407EB55d0236B411730d",
+  "note": "0.21765 is the LBP closing price; average price = $974,800 / 5,452,944 = $0.1788. Label which one, raise != price*sold otherwise."
+ },
+ {
+  "slug": "nostra",
+  "field": "fdv_at_sale_usd",
+  "current_value": 21010000,
+  "verified_value": 21765000,
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://app.fjordfoundry.com/token-sales/0xe9C6FACC1205565d0625407EB55d0236B411730d",
+  "note": "0.21765 x 100M = $21.77M; $21.01M (reported by news) does not equal price x supply."
+ },
+ {
+  "slug": "nostra",
+  "field": "price_series",
+  "current_value": "starts 2024-06-14",
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://api.coingecko.com/api/v3/coins/nostra",
+  "note": "Series starts 2024-06-14, 3 days before recorded tge_date 2024-06-17. One of them is off; check the TGE/claim date."
+ },
+ {
+  "slug": "nostra",
+  "field": "sale_type/tokenomics",
+  "current_value": "no public-sale bucket",
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": null,
+  "note": "Tokenomics has no bucket for the 5.45% sold on Fjord (buckets: investors, team, treasury, airdrops). Public sale share not represented."
+ },
+ {
+  "slug": "nostra",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 4,
+  "high": 0
+ },
+ {
+  "slug": "okletsplay",
+  "field": "website/x_handle/chain",
+  "current_value": null,
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "medium",
+  "source_url": "https://icodrops.com/okletsplay/",
+  "note": "Only aggregator (ICO Drops) data; no official site, chain, contract or coingecko_id recorded. Sale numbers ($0.02, $1.25M, 62.5M, 6.25%) consistent internally but not confirmed by a primary source. Record confidence low; consider exclusion or flag."
+ },
+ {
+  "slug": "okletsplay",
+  "field": "price_series",
+  "current_value": "no file",
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": null,
+  "note": "No coingecko_id/contract; no price chart possible. Same for patex and stable-jack."
+ },
+ {
+  "slug": "okletsplay",
+  "field": "_record",
+  "verdict": "unverifiable",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "omnipair",
+  "field": "total_supply",
+  "current_value": 12000480,
+  "verified_value": "12,000,480 at launch; 13,799,973 now (on-chain)",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://api.mainnet-beta.solana.com",
+  "note": "On-chain supply grew to 13.8M after a later OTC/strategic mint (OMFG-005). Tokenomics 83.33/16.67 is launch-time only."
+ },
+ {
+  "slug": "omnipair",
+  "field": "price_series",
+  "current_value": "starts 2025-08-20",
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": null,
+  "note": "Token tradable from 2025-07-28; first 3 weeks missing (CoinGecko listing later)."
+ },
+ {
+  "slug": "omnipair",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "openmind",
+  "field": "raise_amount_usd",
+  "current_value": null,
+  "verified_value": 2000000,
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://topicdigg.com/x/FabricFND/2019653215516823671",
+  "note": "50M ROBO x $0.04 = $2.0M; sale oversubscribed, so accepted amount = cap. Secondary sources (KuCoin, Coinlaunch) agree."
+ },
+ {
+  "slug": "openmind",
+  "field": "chain/contract_address",
+  "current_value": "Base / 0x32b4...f36e",
+  "verified_value": "Ethereum for 0x32b4...f36e; Base contract is 0x407a5fb66cb1b3d50004f7091c08a27b42ba6d6f",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://api.coingecko.com/api/v3/coins/robo-token-2",
+  "note": "Recorded contract is the Ethereum deployment while chain says Base. GeckoTerminal on Base resolves that address to an unrelated token 'FAB'."
+ },
+ {
+  "slug": "openmind",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "ordr-trade",
+  "field": "_record",
+  "verdict": "ok",
+  "checked_fields_count": 32,
+  "issues": 0,
+  "high": 0
+ },
+ {
+  "slug": "overlay-protocol",
+  "field": "tge_date",
+  "current_value": "2025-04-30",
+  "verified_value": "2025-08-14",
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://app.tokenomics.com/tokenomics/overlay-protocol",
+  "note": "Tokenomics.com TGE August 14, 2025; CoinGecko ATH dated 2025-08-14 and price series starts 2025-08-15. 2025-04-30 unsupported."
+ },
+ {
+  "slug": "overlay-protocol",
+  "field": "sale_start",
+  "current_value": null,
+  "verified_value": "2025-01-13",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://app.fjordfoundry.com/token-sales/0x8c5718a7ea0B91385e674fae8Be9161A6d8d27bF",
+  "note": "Fjord sale Jan 13-16, 2025."
+ },
+ {
+  "slug": "overlay-protocol",
+  "field": "chain",
+  "current_value": null,
+  "verified_value": "BNB Chain",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://api.geckoterminal.com/api/v2/networks/bsc/tokens/0x1f34c87ded863fe3a3cd76fac8ada9608137c8c3",
+  "note": "Token contract resolves on BSC (OVL)."
+ },
+ {
+  "slug": "overlay-protocol",
+  "field": "tokenomics",
+  "current_value": "Ecosystem 42 / partners 28 / foundation 13 / airdrops 9 / marketing 8",
+  "verified_value": "DAO 30.33 / Pre-seed&seed 28.10 / Foundation 22.48 / CEX 6.67 / Public 4.62 / Users 4.19 / KOL 3.61 (Tokenomics.com)",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://app.tokenomics.com/tokenomics/overlay-protocol",
+  "note": "Record buckets (from whitepaper) do not match the post-TGE breakdown on Tokenomics.com; public sale 4.62% vs tokens_sold 2.76%. Needs the official final tokenomics."
+ },
+ {
+  "slug": "overlay-protocol",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 4,
+  "high": 1
+ },
+ {
+  "slug": "p2p-protocol",
+  "field": "x_handle",
+  "current_value": "P2Pdotme",
+  "verified_value": "p2pdotfound",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://api.coingecko.com/api/v3/coins/p2p-protocol",
+  "note": "CoinGecko and the MetaDAO project page point to @p2pdotfound (P2P Foundation); @P2Pdotme is the product/app account. Use the foundation handle for the token issuer, keep p2p.me as product."
+ },
+ {
+  "slug": "p2p-protocol",
+  "field": "founders",
+  "current_value": "Sheldon, Bytes, Gitchad, Donkey (pseudonyms)",
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://solana.com/podcasts/ownership/episodes/ownership-podcast-s1-e5-sheldon-p2p-me-e3gs8a3",
+  "note": "Sheldon confirmed as P2P.me founder/CEO (Solana Ownership podcast). Other pseudonyms/roles not confirmed in a primary source."
+ },
+ {
+  "slug": "p2p-protocol",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "patex",
+  "field": "website/x_handle/chain/coingecko_id",
+  "current_value": null,
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://daomaker.com/company/patex",
+  "note": "Core sale data ($0.95, $600K, 631,579 tokens, 8M supply, DAO Maker Feb 28-Mar 4 2024) confirmed by DAO Maker page/Chainwire; but website, X handle, chain (Patex is an L2 on Ethereum OP stack) and contract are all null. sale_start null could be 2024-02-28."
+ },
+ {
+  "slug": "patex",
+  "field": "price_series",
+  "current_value": "no file",
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": null,
+  "note": "No coingecko_id/contract; no price chart."
+ },
+ {
+  "slug": "patex",
+  "field": "_record",
+  "verdict": "unverifiable",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "paystream",
+  "field": "price_series",
+  "current_value": "last 0.0063 (2026-10-15); oscillates 0.006<->0.048 in Sept 2026",
+  "verified_value": null,
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/PAYZP1W3UmdEsNLJwmH61TNqACYJTvhXy8SCN4Tmeta",
+  "note": "GeckoTerminal and CoinGecko both show ~$0.0435 now; series ends Oct 15 at 0.0063 and flips 7x day-to-day after liquidation (2026-09-08). Also first point 0.122 on 2025-10-27 vs CoinGecko ATH $0.0825 (2025-11-05). Treat post-liquidation data as noise; annotate."
+ },
+ {
+  "slug": "paystream",
+  "field": "launchpad_url",
+  "current_value": "https://icodrops.com/paystream/",
+  "verified_value": "https://metadao.fi/companies/paystream",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://metadao.fi/companies/paystream",
+  "note": "launchpad_url points to an aggregator instead of the MetaDAO sale page."
+ },
+ {
+  "slug": "paystream",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "plasma",
+  "field": "sale_start",
+  "current_value": null,
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://www.plasma.org/company/blog/announcing-the-xpl-public-sale-using-sonar-by-echo",
+  "note": "Core fields verified ($0.05, 1B XPL = 10%, $50M cap, $373M committed, TGE 2025-09-25). sale_start left null; deposits opened June 2025 and the sale itself ran ~10 days to 2025-07-28 per The Block."
+ },
+ {
+  "slug": "plasma",
+  "field": "contract_address",
+  "current_value": null,
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://api.coingecko.com/api/v3/coins/plasma",
+  "note": "XPL is the native gas token of Plasma chain, so null contract is acceptable; note it."
+ },
+ {
+  "slug": "plasma",
+  "field": "_record",
+  "verdict": "unverifiable",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "pump-fun",
+  "field": "raise_amount_usd/tokens_sold",
+  "current_value": "600,000,000 / 150,000,000,000",
+  "verified_value": "500,000,000 / 125,000,000,000 (on-chain public dashboard)",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://www.dlnews.com/articles/markets/pumpfun-ico-raise-500m-minutes-token-allocation-scale-back/",
+  "note": "Pump.fun had announced 150B public at $0.004 ($600M), but the live dashboard showed 125B sold for $500M (DL News, CoinDesk). Other outlets report $600M in 12 min (likely incl. CEX partner sales). Record should note both or use the confirmed public figure; ICO total incl. private (33%) is ~$1.32B."
+ },
+ {
+  "slug": "pump-fun",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 1,
+  "high": 0
+ },
+ {
+  "slug": "ranger-finance",
+  "field": "sale_end/tge_date",
+  "current_value": "2026-01-06 / 2026-01-06",
+  "verified_value": "2026-01-10",
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://en.theblockbeats.news/news/60817",
+  "note": "Public sale launched January 6 and ran until January 10, 2026 (Foresight/BlockBeats). Price series starts 2026-01-10. 01Resolved 'ICO date' 2026-01-06 reflects the open date."
+ },
+ {
+  "slug": "ranger-finance",
+  "field": "total_supply",
+  "current_value": 25627883,
+  "verified_value": 25625000,
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://en.theblockbeats.news/news/60817",
+  "note": "Announced total supply 25,625,000 (10M ICO, 4,356,250 investors, 7.6M team, 768,750 ambassadors, 2.9M liquidity)."
+ },
+ {
+  "slug": "ranger-finance",
+  "field": "tokenomics",
+  "current_value": "Investor 20%",
+  "verified_value": "Investors 17.0% (4,356,250) + Ambassadors/ecosystem 3.0% (768,750)",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://en.theblockbeats.news/news/60817",
+  "note": "Bucket merges investors and ambassadors."
+ },
+ {
+  "slug": "ranger-finance",
+  "field": "coingecko_id",
+  "current_value": "ranger",
+  "verified_value": null,
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://api.coingecko.com/api/v3/coins/ranger",
+  "note": "CoinGecko returns 404 for 'ranger'; search finds no RNGR coin. Price series must come from GeckoTerminal; refresh job will fail on this id."
+ },
+ {
+  "slug": "ranger-finance",
+  "field": "price_series",
+  "current_value": "gap 2026-03-04 to 2026-05-07; 0.726 then 0.123",
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": null,
+  "note": "Liquidation approved 2026-03-05; post-liquidation trading is residual. Chart shows a 6x cliff across a 2-month gap; annotate or truncate at liquidation."
+ },
+ {
+  "slug": "ranger-finance",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 5,
+  "high": 1
+ },
+ {
+  "slug": "rip-cars",
+  "field": "total_supply",
+  "current_value": 25799794,
+  "verified_value": "25,799,794 at launch; 38,699,547 now",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://www.01resolved.com/rip-cars/overview",
+  "note": "On-chain supply now 38.7M after approved proposal 'Sell up to 12.9M CARS at market price or premium' (2026-09-28). FDV/tokenomics on page are launch-time only; note dilution."
+ },
+ {
+  "slug": "rip-cars",
+  "field": "x_handle",
+  "current_value": null,
+  "verified_value": "ripcarsio",
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://api.coingecko.com/api/v3/coins/rip-cars",
+  "note": "CoinGecko lists twitter ripcarsio."
+ },
+ {
+  "slug": "rip-cars",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "rss3",
+  "field": "tge_date",
+  "current_value": "2022-02-14",
+  "verified_value": "sale_end 2022-02-15 later than TGE",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://app.fjordfoundry.com/token-sales/0x02b67e19eec23c4ef40f95735aa522f63c254cd8",
+  "note": "tge_date precedes sale_end. Price series starts 2022-02-14 and CoinGecko ATH 2022-02-15. Either sale_end is 2022-02-14 or the LBP ended 02-15; fix ordering. Raise $13.43M / 37.76M = $0.356 avg consistent with $0.36."
+ },
+ {
+  "slug": "rss3",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 1,
+  "high": 0
+ },
+ {
+  "slug": "sahara-ai",
+  "field": "sale_start",
+  "current_value": null,
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://ourcryptotalk.com/news/sahara-ai-token-sale-8-june",
+  "note": "Core fields ok: 1.4167% of 10B = 141.67M at $0.06 ($600M FDV), $8.5M cap, ~$74.5M committed. Sale window reported as starting June 8 2025 (secondary)."
+ },
+ {
+  "slug": "sahara-ai",
+  "field": "tokenomics",
+  "current_value": "no public-sale bucket",
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": null,
+  "note": "Buidlpad 1.4167% sale not represented as a bucket (sits inside Community & ecosystem 64.25%)."
+ },
+ {
+  "slug": "sahara-ai",
+  "field": "chain",
+  "current_value": "BNB Chain / Ethereum (Buidlpad)",
+  "verified_value": "Ethereum (contract 0xfdff...1111, also on BNB Chain)",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://api.coingecko.com/api/v3/coins/sahara-ai",
+  "note": "Prose in chain field; structural."
+ },
+ {
+  "slug": "sahara-ai",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 3,
+  "high": 0
+ },
+ {
+  "slug": "sanctum",
+  "field": "token_symbol",
+  "current_value": "CLOUD",
+  "verified_value": "CLOUD (CoinGecko now shows 'SANC')",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://api.coingecko.com/api/v3/coins/sanctum-2",
+  "note": "Sale/launch ticker was CLOUD (GeckoTerminal still CLOUD); CoinGecko symbol currently 'sanc'. On-chain supply 729.96M vs 1B recorded (burns). Note rename/burn."
+ },
+ {
+  "slug": "sanctum",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 1,
+  "high": 0
+ },
+ {
+  "slug": "sharky",
+  "field": "sale_price_usd",
+  "current_value": 1.06,
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "medium",
+  "source_url": "https://www.coincarp.com/currencies/sharky/project-info/",
+  "note": "$1.06 only from CoinCarp (aggregator). CoinGecko ATH is $0.52 on 2024-04-16 and the series starts at $0.509, i.e. the token never traded near $1.06 on tracked venues. raise $5.3M = 5M x 1.06 is derived, not reported by Sharky/Jupiter."
+ },
+ {
+  "slug": "sharky",
+  "field": "tokenomics vs tokens_sold",
+  "current_value": "Public 1% vs tokens_sold 5,000,000 (5%)",
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": null,
+  "note": "Tokenomics 'Public' bucket 1% contradicts 5M (5%) sold in the LFG launch pool; 'Liquidity (DEX & CEX)' 17% may contain the pool."
+ },
+ {
+  "slug": "sharky",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "shutter",
+  "field": "tokens_sold",
+  "current_value": null,
+  "verified_value": 39710000,
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://blog.shutter.network/liquidity-bootstrapping-pool-by-shutter-dao-0x36-has-closed-the-numbers/",
+  "note": "Official blog: LBP started with 40,000,000 SHU; ~39.71M sold; average purchase price 0.222 USDC, starting price 0.247; 8.31M USDC raised; 1,996 participants."
+ },
+ {
+  "slug": "shutter",
+  "field": "fdv_at_sale_usd",
+  "current_value": null,
+  "verified_value": 222000000,
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://blog.shutter.network/liquidity-bootstrapping-pool-by-shutter-dao-0x36-has-closed-the-numbers/",
+  "note": "Average price 0.222 x 1B supply."
+ },
+ {
+  "slug": "shutter",
+  "field": "sale_end/tge_date",
+  "current_value": "2024-02-25 / null",
+  "verified_value": "LBP lasted 4.5 days; blog of 2024-02-28 reports it closed",
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://blog.shutter.network/liquidity-bootstrapping-pool-by-shutter-dao-0x36-has-closed-the-numbers/",
+  "note": "Record sale_end 2024-02-25; series starts 2024-02-28; CoinGecko ATH dated 2024-02-27 (bad data, $6.7M). tge_date null."
+ },
+ {
+  "slug": "shutter",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 3,
+  "high": 0
+ },
+ {
+  "slug": "solayer",
+  "field": "_record",
+  "verdict": "ok",
+  "checked_fields_count": 32,
+  "issues": 0,
+  "high": 0
+ },
+ {
+  "slug": "solomon",
+  "field": "_record",
+  "verdict": "ok",
+  "checked_fields_count": 32,
+  "issues": 0,
+  "high": 0
+ },
+ {
+  "slug": "spartadex",
+  "field": "contract_address/chain",
+  "current_value": "0x11f98c7e...ce9a8 / Arbitrum",
+  "verified_value": "Contract is on Linea per CoinGecko",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://api.coingecko.com/api/v3/coins/spartadex",
+  "note": "CoinGecko lists only a Linea platform for 0x11f98...; GeckoTerminal on Arbitrum shows $0 for it. The 2023 IDO token was on Arbitrum; record mixes the Arbitrum-era sale with a Linea contract. CoinGecko supply is 39.72M vs 100M recorded."
+ },
+ {
+  "slug": "spartadex",
+  "field": "price_series",
+  "current_value": "first 0.817 (8.2x sale), gaps up to 11 months",
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://api.coingecko.com/api/v3/coins/spartadex",
+  "note": "Series has long gaps (2025-02-02 to 2025-06-13; 2025-08-18 to 2026-07-19) and an 11x step across the gap. Likely stitched from two contracts/venues (Arbitrum then Linea). Flag chart as partial. IDO price $0.10 only from aggregators (ICO Drops/DropsTab)."
+ },
+ {
+  "slug": "spartadex",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "sport-fun",
+  "field": "tge_date",
+  "current_value": null,
+  "verified_value": "2026-01-15",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://www.theblock.co/news/markets/2026-01-15-footballdotfun-debuts-fun-token-385736",
+  "note": "FUN went live January 15, 2026 (The Block, Legion case study)."
+ },
+ {
+  "slug": "sport-fun",
+  "field": "tokens_sold",
+  "current_value": null,
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://www.kraken.com/launch/fun",
+  "note": "Public sale Dec 16-18 2025 at $0.06, $3M target, $4.5M hard cap (7.5% bucket = 75M = $4.5M). raise_amount 2,308,906 not confirmed by a primary page; if correct, tokens_sold = 38,481,767."
+ },
+ {
+  "slug": "sport-fun",
+  "field": "raise_amount_usd/summary",
+  "current_value": "$2.31M from 4,504 participants (Legion)",
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://legiondotcc.substack.com/p/when-reputation-is-the-filter-inside",
+  "note": "Legion's own case study: 3,463 Legion applicants filtered to 668 allocations. 4,504 participants not confirmed; $2.31M covers Legion only (Kraken Launch tranche missing), so raise_amount understates the total."
+ },
+ {
+  "slug": "sport-fun",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 3,
+  "high": 0
+ },
+ {
+  "slug": "squid",
+  "field": "tge_date",
+  "current_value": null,
+  "verified_value": "2026-08-04",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://www.squidrouter.com/blog/quid-officially-live-announcement",
+  "note": "Official: $QUID live August 4, 2026 13:00 UTC. Sale: 50M at $0.045, $2.25M cap, $26.67M pledged (11.9x)."
+ },
+ {
+  "slug": "squid",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 1,
+  "high": 0
+ },
+ {
+  "slug": "stable-jack",
+  "field": "founders",
+  "current_value": "Caesar Julius (CEO); Ulvi Cihan Dağdeviren; Solomon (Suleyman H.)",
+  "verified_value": "Caesar (pseudonym, CEO), Sextus (pseudonym, twin brother of Caesar), Solomon (pseudonym, CTO-type co-founder)",
+  "verdict": "unverifiable",
+  "severity": "medium",
+  "source_url": "https://blog.avalaunch.app/stable-jack-ama-project-overview-recap/",
+  "note": "Primary AMA: CEO uses pseudonym 'Caesar Julius'; co-founders are his twin 'Sextus' and 'Solomon'. Seedify blog (secondary to verify) is cited as naming Ulvi Kağan 'Caesar' Dağdeviren, Ulvi Cihan Dağdeviren and Suleyman 'Solomon' Hanyyev; record mixes a pseudonym with a real name and omits Sextus. Mapping of Ulvi Cihan to Sextus not confirmed by a primary source."
+ },
+ {
+  "slug": "stable-jack",
+  "field": "launchpad/tokens_sold",
+  "current_value": "Seedify / 1,460,000",
+  "verified_value": "Seedify 1.46M ($300K) + Finceptor 1.25M + Fjord public sale 6.25M, all at $0.20",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://icodrops.com/stable-jack/",
+  "note": "JACK had three public rounds at $0.20 (Seedify Mar 28, Finceptor Mar 29, Fjord Foundry ended Apr 1, 2025). Record covers only Seedify. Also $300K/$0.20 = 1.5M, not 1.46M."
+ },
+ {
+  "slug": "stable-jack",
+  "field": "website/x_handle",
+  "current_value": null,
+  "verified_value": "https://stablejack.xyz / StableJack_xyz",
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://icodrops.com/stable-jack/",
+  "note": "ICO Drops cites x.com/StableJack_xyz; website not confirmed on a primary page."
+ },
+ {
+  "slug": "stable-jack",
+  "field": "price_series/coingecko_id",
+  "current_value": "no file / null",
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": null,
+  "note": "JACK not found on CoinGecko search; no contract recorded, so no chart."
+ },
+ {
+  "slug": "stable-jack",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 4,
+  "high": 0
+ },
+ {
+  "slug": "storm-trade",
+  "field": "raise_amount_usd",
+  "current_value": null,
+  "verified_value": 200000,
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://pad.chaingpt.org/pools/storm-trade",
+  "note": "ChainGPT Pad pool: 16,666,666 STORM at $0.012 = $200,000 raised."
+ },
+ {
+  "slug": "storm-trade",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 1,
+  "high": 0
+ },
+ {
+  "slug": "superclaw",
+  "field": "_record",
+  "verdict": "ok",
+  "checked_fields_count": 32,
+  "issues": 0,
+  "high": 0
+ },
+ {
+  "slug": "the-inner-table",
+  "field": "_record",
+  "verdict": "ok",
+  "checked_fields_count": 32,
+  "issues": 0,
+  "high": 0
+ },
+ {
+  "slug": "the-syndicate",
+  "field": "price_series",
+  "current_value": "last 0.00088; drop 0.039 -> 0.0078 on 2026-10-27",
+  "verified_value": null,
+  "verdict": "wrong",
+  "severity": "high",
+  "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/syQqkspvb2PRr1meJ5pJDmhgxwc4hUou2TMjjrTmeta",
+  "note": "GeckoTerminal (same mint) and 01Resolved both show GANG at ~$0.032 on 2026-12-02 (mcap ~$412K). From 2026-10-27 the series follows CoinGecko 'the-syndicate', which reports ~$0.0008 (40x lower) with ATH $0.0083 on 2026-10-27; CoinGecko's feed for this coin is broken (homepage is the MetaDAO page, no twitter). Portal shows a false -98% collapse."
+ },
+ {
+  "slug": "the-syndicate",
+  "field": "coingecko_id",
+  "current_value": "the-syndicate",
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "high",
+  "source_url": "https://api.coingecko.com/api/v3/coins/the-syndicate",
+  "note": "Contract matches, but CoinGecko price is wrong by ~40x vs on-chain pools. Use GeckoTerminal for this token until CoinGecko fixes it."
+ },
+ {
+  "slug": "the-syndicate",
+  "field": "x_handle/website",
+  "current_value": "syndicategameHQ / thesyndicate.games",
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://colosseum.com/companies/the-syndicate",
+  "note": "CoinGecko has no twitter and homepage = MetaDAO page; founders Timothy Williams confirmed (MetaDAO/Blockworks); Jon and Joseph Williams not confirmed in sources found."
+ },
+ {
+  "slug": "the-syndicate",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 3,
+  "high": 2
+ },
+ {
+  "slug": "theoriq",
+  "field": "tge_date",
+  "current_value": null,
+  "verified_value": "2025-12-16",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://icodrops.com/theoriqai/",
+  "note": "TGE December 16, 2025 (ICO Drops); CoinGecko ATH dated 2025-12-16 and price series starts that day."
+ },
+ {
+  "slug": "theoriq",
+  "field": "raise_amount_usd/tokens_sold",
+  "current_value": "null / 26,670,000",
+  "verified_value": "sale expanded from $2M to $3M after >$78M pledges (secondary)",
+  "verdict": "unverifiable",
+  "severity": "medium",
+  "source_url": "https://web3.bitget.com/en/academy/what-is-theoriqai-thq-decentralized-ai-agennt-project-with-78m-raise-explained",
+  "note": "If expansion to $3M is correct, tokens_sold = 40M, not 26.67M. Needs Kaito/Theoriq primary confirmation."
+ },
+ {
+  "slug": "theoriq",
+  "field": "chain/contract_address",
+  "current_value": "Base / 0xaffbe9...8b99",
+  "verified_value": "Ethereum for 0xaffbe9...; Base contract 0x0b2558bdbc7ffec0f327fb3579c23dabd1699706",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://api.coingecko.com/api/v3/coins/theoriq",
+  "note": "Recorded contract is the Ethereum deployment while chain says Base."
+ },
+ {
+  "slug": "theoriq",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 3,
+  "high": 0
+ },
+ {
+  "slug": "umbra",
+  "field": "_record",
+  "verdict": "ok",
+  "checked_fields_count": 32,
+  "issues": 0,
+  "high": 0
+ },
+ {
+  "slug": "umia",
+  "field": "_record",
+  "verdict": "ok",
+  "checked_fields_count": 32,
+  "issues": 0,
+  "high": 0
+ },
+ {
+  "slug": "uprock",
+  "field": "price_series",
+  "current_value": "starts 2024-06-10",
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://solanafloor.com/news/up-rocks-upt-token-launches-may-30th-airdrop-checker-goes-live-today",
+  "note": "Token launched 2024-05-30 16:00 UTC at $0.04; series misses the first 11 days (CoinGecko coverage starts 2024-06-10). Backfill from GeckoTerminal/DefiLlama if possible."
+ },
+ {
+  "slug": "uprock",
+  "field": "raise_amount_usd",
+  "current_value": null,
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": "https://cryptorank.io/ico/uprock",
+  "note": "Alpha Vault cap $5M; CryptoRank reports $10.65M raised on LFG (aggregator only)."
+ },
+ {
+  "slug": "uprock",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "usd-ai",
+  "field": "tge_date",
+  "current_value": null,
+  "verified_value": "2026-04-21",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://usd.ai/blog/chip-is-live",
+  "note": "CHIP TGE April 21, 2026; price series starts that day."
+ },
+ {
+  "slug": "usd-ai",
+  "field": "tokens_sold",
+  "current_value": 700000000,
+  "verified_value": "~646,666,667 (if $19.4M raised at $0.03)",
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://www.tekedia.com/usd-ai-successfully-closed-its-chip-token-sale-raising-over-19-4m/",
+  "note": "700M is the allocation offered ($21M target); reported raise $19.4M implies ~646.7M sold. raise != price*sold."
+ },
+ {
+  "slug": "usd-ai",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "welf",
+  "field": "tokenomics",
+  "current_value": "sum 101.66% (Strategic/KOL 3.33%)",
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "medium",
+  "source_url": "https://docs.welf.com/welf-utility-token/tokenomics",
+  "note": "Official docs table itself sums to 50,833,333 WELF vs 50,000,000 max supply (Strategic/KOL 1,666,666.67). Secondary (ResearchHub/ICO Drops) give Strategic/KOL 833,333 (1.67%), which would make it sum exactly to 50M. Record faithfully copies the official typo; flag the conflict on the page rather than inventing a fix."
+ },
+ {
+  "slug": "welf",
+  "field": "tokens_sold",
+  "current_value": 277780,
+  "verified_value": "277,778 (Polkastarter) of 972,222 public total",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://docs.welf.com/welf-utility-token/tokenomics",
+  "note": "Public round total 972,222.22 WELF at $0.36 across Polkastarter + Ape Terminal; record only counts Polkastarter. raise_amount null could be $100K (Polkastarter) / $350K (all public)."
+ },
+ {
+  "slug": "welf",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "world-liberty-financial",
+  "field": "_record",
+  "verdict": "ok",
+  "checked_fields_count": 32,
+  "issues": 0,
+  "high": 0
+ },
+ {
+  "slug": "yieldbasis",
+  "field": "sale_start",
+  "current_value": null,
+  "verified_value": "2025-09-29",
+  "verdict": "wrong",
+  "severity": "low",
+  "source_url": "https://support.kraken.com/articles/yield-basis-token-sale-details",
+  "note": "Legion/Kraken sale Sep 29 to Oct 1, 2025 (merit presale then FCFS Oct 1). Record sale_end 2025-10-02 vs Oct 1 reported."
+ },
+ {
+  "slug": "yieldbasis",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 1,
+  "high": 0
+ },
+ {
+  "slug": "zama",
+  "field": "tokenomics/tokens_sold",
+  "current_value": "Public sale 12% vs 880M sold (8%)",
+  "verified_value": null,
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://www.zama.org/post/118m-committed-for-the-first-encrypted-ico-on-ethereum",
+  "note": "Auction sold 880M at $0.05 ($44M paid; $118M committed). 12% public bucket includes other sale tranches; explain gap. Core sale fields ok."
+ },
+ {
+  "slug": "zama",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 1,
+  "high": 0
+ },
+ {
+  "slug": "zeus-network",
+  "field": "sale_price_usd/raise_amount_usd",
+  "current_value": "0.30 / 27,500,000",
+  "verified_value": "price curve $0.30 to $0.855; 50M sold",
+  "verdict": "inconsistent",
+  "severity": "low",
+  "source_url": "https://www.techflowpost.com/en-US/newsletter/44878",
+  "note": "$0.30 is the curve floor; $27.5M implies average $0.55. Label sale_price as starting price. FDV at floor = $300M (null in record)."
+ },
+ {
+  "slug": "zeus-network",
+  "field": "governance_type",
+  "current_value": null,
+  "verified_value": null,
+  "verdict": "unverifiable",
+  "severity": "low",
+  "source_url": null,
+  "note": "governance_type null (also sharky, uprock). Portal filters by governance will drop these; consider 'foundation' with note or an explicit 'unknown' value."
+ },
+ {
+  "slug": "zeus-network",
+  "field": "_record",
+  "verdict": "inconsistent",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ },
+ {
+  "slug": "zklsol",
+  "field": "coingecko_id",
+  "current_value": "zklsol",
+  "verified_value": null,
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://api.coingecko.com/api/v3/coins/zklsol",
+  "note": "CoinGecko 404 for 'zklsol'; search finds no ZKFG coin."
+ },
+ {
+  "slug": "zklsol",
+  "field": "founders",
+  "current_value": "Ohad Dahan (Founder)",
+  "verified_value": "Founder pseudonym 'Shift Boss' (project rebranded as Zinc)",
+  "verdict": "wrong",
+  "severity": "medium",
+  "source_url": "https://solanafloor.com/news/zinc-and-zkfg-at-war-over-ownership-and-governance-rights",
+  "note": "The record's own cited source names 'Shift Boss' as founder of Zinc/ZKLSOL; 'Ohad Dahan' appears in no source found. Remove or source it."
+ },
+ {
+  "slug": "zklsol",
+  "field": "_record",
+  "verdict": "wrong",
+  "checked_fields_count": 32,
+  "issues": 2,
+  "high": 0
+ }
+]

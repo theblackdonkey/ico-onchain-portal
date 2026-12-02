@@ -102,5 +102,10 @@
   "https://www.coincarp.com/currencies/uprock/project-info/"
  ],
  "last_verified": "2026-12-02",
- "confidence": "medium"
+ "confidence": "medium",
+ "data_notes": [
+  "UPT launched 2024-05-30 at $0.04; the price series starts 2024-06-10 because no free source covers the first 11 days. Raise not confirmed by a primary source (Alpha Vault cap $5M).",
+  "Governance type not determined from a primary source."
+ ],
+ "sale_price_kind": "fixed"
 }

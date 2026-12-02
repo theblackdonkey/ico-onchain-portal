@@ -111,7 +111,11 @@
   "https://dune.com/zama_fhe/zama-public-auction",
   "https://api.coingecko.com/api/v3/coins/zama"
  ],
- "last_verified": "2026-12-01",
+ "last_verified": "2026-12-02",
  "confidence": "medium",
- "_collector": "curated"
+ "_collector": "curated",
+ "data_notes": [
+  "The auction sold 880M ZAMA (8% of supply) at $0.05; the 12% public-sale bucket also covers other sale tranches."
+ ],
+ "sale_price_kind": "clearing"
 }

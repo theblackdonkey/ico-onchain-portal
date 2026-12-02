@@ -27,7 +27,9 @@ All text shown on the site is English. Text fields in records (`summary_en`, `go
    ```
    - Free CoinGecko only returns 365 days per call. For that reason the script uses the **DefiLlama coins API** (`coins.llama.fi/chart/coingecko:<id>`) as a complement: it fills the history missing at the start of the series (the gap between the TGE and the first point) and the recent tail if CoinGecko fails. No paid plan is needed.
    - Merging is by UTC day. Existing points are never overwritten by DefiLlama (new CoinGecko points take priority). Before merging, the script compares DefiLlama with the existing series over the first 14 days of overlap and **refuses the backfill** if the median differs by more than 35%, logging the reason.
-   - Tokens without a `coingecko_id` are not updated automatically; fill in the id when the token is listed. IguVerse uses the old IGU token (series ended in Feb 2025, no id), because CoinGecko's `iguverse` id is now a different token (IGUP).
+   - Tokens without a `coingecko_id` are not updated automatically unless the record has a `price_source` override; fill in the id when the token is listed.
+   - `price_source` (optional, per record): `{"provider": "geckoterminal", "network": "solana", "pool": "<pool>", "from": "YYYY-MM-DD"}` uses a DEX pool instead of CoinGecko (180-day window on the free API); `{"provider": "llama", "key": "solana:<mint>"}` uses DefiLlama by contract; `{"provider": "none"}` freezes the series.
+   - `node scripts/price_sanity.mjs` compares each series' last point with the GeckoTerminal price of the same contract and writes `data/price_sanity.json`; the build lists deviations above 3x in `data/report.md` ("Price sanity check"). Check flagged tokens and add a `price_source` override when CoinGecko is the one that is wrong. IguVerse uses the old IGU token (series ended in Feb 2025, no id), because CoinGecko's `iguverse` id is now a different token (IGUP).
    - Record of what was done in the initial load: 12 series of 365 days were extended back to the TGE (Solomon, Avici, Umbra, Loyal, Omnipair, Zeus Network, Sharky, UpRock, AssangeDAO, MoonDAO, Intuition, ZKLSOL), all with a median deviation of 0.1% to 7% on the overlap.
    - The build keeps one point per UTC day (the latest) when a series contains an intraday point next to the day-start point.
 2. **Re-verify status** (semi-automatic / agent)
@@ -50,7 +52,7 @@ All text shown on the site is English. Text fields in records (`summary_en`, `go
 5. **Publish**: commit `data/` and `site/` to the `main` branch. The `.github/workflows/pages.yml` workflow rebuilds and publishes to GitHub Pages. Check the *Methodology* page: the "last updated" date comes from `generated_at`.
 
 ## Suggested automation
-- GitHub Actions (`.github/workflows/pages.yml`) with `schedule: cron: '0 9 1 * *'` (the 1st, 09:00 UTC = 06:00 in Brasília) runs `refresh_prices` → `build` → commit of prices and reports → deploy. The optional `COINGECKO_API_KEY` secret (Settings → Secrets and variables → Actions) speeds up collection from CoinGecko; without it the workflow uses DefiLlama only.
+- GitHub Actions (`.github/workflows/pages.yml`) with `schedule: cron: '0 9 1 * *'` (the 1st, 09:00 UTC = 06:00 in Brasília) runs `refresh_prices` → `price_sanity` → `build` → commit of prices and reports → deploy. The optional `COINGECKO_API_KEY` secret (Settings → Secrets and variables → Actions) speeds up collection from CoinGecko; without it the workflow uses DefiLlama only.
 - Steps 2 and 3 (status and new sales) require judgment; run an agent monthly that opens a PR with the changes in `data/raw/` for human review.
 
 ## Derived metrics (computed in `build_data.mjs`)

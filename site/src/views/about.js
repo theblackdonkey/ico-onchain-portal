@@ -53,8 +53,12 @@ const EN = `
 
 <h2>Fields and conventions</h2>
 <ul>
-<li><strong>Raised:</strong> amount actually sold on the named platform, not the total across platforms. When only the round size was disclosed, we filled in the target and left the raised amount empty (the project page then shows the target, labeled as such). Cases such as Flying Tulip (sum of all tranches, including the private seed) and Intuition (only the Legion stage) are explained in the record itself.</li>
-<li><strong>Chain:</strong> main chain of the sale or the token. For Kaito sales it is Base (the platform only accepts USDC on Base). Compound labels such as "Ethereum / BNB Chain" are reduced to the first chain in the filters.</li>
+<li><strong>Raised:</strong> amount actually sold on the named platform, not the total across platforms. When only the round size was disclosed, we filled in the target and left the raised amount empty (the project page then shows the target, labeled as such). Private and institutional tranches are excluded (Flying Tulip counts its community and public rounds only); Intuition (only the Legion stage) is explained in the record itself.</li>
+<li><strong>Tokens offered vs. tokens sold:</strong> "tokens offered" is the announced size of the sale (pool, vault or allocation); "tokens sold" is what buyers actually received. When only the offer is known, tokens sold is left empty.</li>
+<li><strong>Sale price type:</strong> each sale price is labelled: fixed price, LBP average (raise ÷ tokens bought), LBP closing price, curve floor (starting price of a launch-pool curve), auction clearing price, or raise ÷ tokens (futarchy raises). For LBPs the average price is used for ROI whenever the project or the LBP page gives it; other reference prices (closing price, tiers) are shown beside it.</li>
+<li><strong>Supply:</strong> "supply at sale" is the total supply when the sale ran and is the basis of FDV at sale; "current supply" is today's total supply. They differ for futarchy/MetaDAO tokens that minted after launch, for burns (Jupiter, SpartaDEX, Sanctum) and for redemptions.</li>
+<li><strong>Chain:</strong> the chain of the token contract shown on the page (a single, normalized name). When the sale settled elsewhere, that venue is shown separately as "sale settled on" (for example, Kaito sales take USDC on Base while several of those tokens live on Ethereum; Buidlpad and Binance Wallet sales settle on BNB Chain).</li>
+<li><strong>Data notes:</strong> each project page lists the open conflicts and caveats found in the record-by-record audit of December 2026 (for example, figures reported only by aggregators, or official tables that do not add up). Every correction made in that audit is logged with its source in data/audit/CHANGELOG.md in the repository.</li>
 <li><strong>An empty field</strong> means information not found, never zero. When sources disagree, the field is left empty rather than us choosing a value.</li>
 <li><strong>Current ROI</strong> = last price in the series ÷ sale price, only when both exist. For tokens whose series ended more than 45 days before the last database update (for example, liquidated projects), the table marks the ROI with an asterisk, since it reflects the last available price. <strong>Days since sale</strong> count from the end of the sale (or from the TGE, if missing). <strong>Completeness</strong> = share of key fields filled in.</li>
 <li><strong>Years</strong> in the filter and in the "raised per year" chart follow the sale start date (or the sale end or TGE date, if the start is missing).</li>
@@ -76,7 +80,8 @@ const EN = `
 <h2>Prices</h2>
 <ul>
 <li>Daily series in US$ (one point per UTC day). Main source: CoinGecko (last year) and DefiLlama (full history by CoinGecko id).</li>
-<li>For some tokens, history before the launch in the free APIs was completed with daily closes from Binance, Bybit or Gate.io (USDT pair, treated as USD), accepted only when they matched CoinGecko on the overlapping days. Tokens without a CoinGecko id use GeckoTerminal (main pool), which covers about six months.</li>
+<li>For some tokens, history before the launch in the free APIs was completed with daily closes from Binance, Bybit or Gate.io (USDT pair, treated as USD), accepted only when they matched CoinGecko on the overlapping days. Tokens without a CoinGecko id use DefiLlama by contract address or GeckoTerminal (main pool), which covers about six months.</li>
+<li>A record can override the price source when CoinGecko is wrong for a token (for example, The Syndicate, where CoinGecko is about 40x below the on-chain pools; its series uses the main GANG/USDC pool). Each month a sanity check compares the last price of every series with the current GeckoTerminal price for the same contract and flags deviations above 3x in the data report.</li>
 <li>Eight projects have no price series (no active listing or no verified id).</li>
 </ul>
 
