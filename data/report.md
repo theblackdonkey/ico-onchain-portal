@@ -1,6 +1,6 @@
 # Data quality report
 
-Generated at 2026-12-02T15:50:36.093Z
+Generated at 2027-01-01T17:20:32.290Z
 
 - Files read: 84
 - Valid records: 84
@@ -113,10 +113,9 @@ Generated at 2026-12-02T15:50:36.093Z
 
 ## Price sanity check (series vs GeckoTerminal, flag > 3x)
 
-Run at 2026-12-02T15:50:25.990Z. Compared: 67; flagged: 5; skipped (no DEX network/contract): 3; errors: 0.
+Run at 2027-01-01T17:20:30.509Z. Compared: 67; flagged: 4; skipped (no DEX network/contract): 3; errors: 1.
 
 - **earnm**: last series point 0.00008000408895952696 (2026-03-11, llama) vs GeckoTerminal 5.9843604461 → ratio 0.00001337 (series older than 45 days; deviation may reflect the gap)
-- **iguverse**: last series point 0.00348469 (2025-02-20, unknown) vs GeckoTerminal 0.000007820183261 → ratio 445.6 (series older than 45 days; deviation may reflect the gap)
-- **paystream**: last series point 0.0062643774159985245 (2026-10-15, coingecko/defillama) vs GeckoTerminal 0.04354522552 → ratio 0.1439 (series older than 45 days; deviation may reflect the gap)
-- **sahara-ai**: last series point 0.004520753659284805 (2026-12-02, coingecko/defillama) vs GeckoTerminal 0.01414427811 → ratio 0.3196
-- **theoriq**: last series point 0.006716532269781624 (2026-12-02, coingecko/defillama) vs GeckoTerminal 0.05668923936 → ratio 0.1185
+- **iguverse**: last series point 0.00348469 (2025-02-20, unknown) vs GeckoTerminal 0.00001252862682 → ratio 278.1 (series older than 45 days; deviation may reflect the gap)
+- **kingdomx**: last series point 0.000005073801307701388 (2026-11-25, coingecko/defillama) vs GeckoTerminal 4.245869618e-7 → ratio 11.95
+- **theoriq**: last series point 0.0016061840681604214 (2026-12-31, coingecko/defillama) vs GeckoTerminal 0.01190283183 → ratio 0.1349

@@ -1,6 +1,6 @@
 # On-chain ICO database summary
 
-Generated at 2026-12-02T15:50:36.093Z from `data/icos.json`. Regenerate: `node scripts/summary.mjs` (it also runs in `npm run build`).
+Generated at 2027-01-01T17:20:32.290Z from `data/icos.json`. Regenerate: `node scripts/summary.mjs` (it also runs in `npm run build`).
 
 ## Totals
 
@@ -9,7 +9,7 @@ Generated at 2026-12-02T15:50:36.093Z from `data/icos.json`. Regenerate: `node s
 - **Distinct launchpads/platforms:** 18 (plus direct sales with no launchpad: 5)
 - **With a price series:** 77 of 84
 - **With a computable ROI (current price ÷ sale price):** 73
-- **Median ROI:** 0.38×
+- **Median ROI:** 0.35×
 - **Confidence:** 29 high, 44 medium, 11 low
 
 ## Distributions
